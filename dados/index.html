@@ -129,7 +129,7 @@
     banco: [["Banco","Nubank (0260)"],["Instituição","Nu Pagamentos S.A."],["Agência","0001"],["Conta","579190697-5"],["Titular","107 STUDIOS LTDA"]],
     contato: [["WhatsApp","(47) 99668-5069"],["Site","https://107std.com"]]
   };
-  const PIX = '70.246.009/0001-62';
+  const PIX = '70246009000162'; // só números: os apps de banco aceitam a chave CNPJ sem pontuação
   const toast = document.getElementById('toast');
   let timer;
   const show = msg => { toast.textContent = msg; toast.classList.add('show'); clearTimeout(timer); timer = setTimeout(() => toast.classList.remove('show'), 2200); };
