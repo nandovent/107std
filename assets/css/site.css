@@ -532,3 +532,8 @@ html.locked body::before{z-index:101}
 /* email abaixo dos botões da chamada final */
 .cta-mail{margin:22px 0 0;font-size:15px;font-weight:700;color:var(--muted)}
 .cta-mail a{color:var(--fg);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+
+/* dados: download do cartão CNPJ */
+.doc-actions{display:grid;gap:12px;justify-items:start;margin-top:18px;padding-top:20px;border-top:1px solid var(--border)}
+.doc-link{font-size:13px;font-weight:800;color:var(--fg);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
+.doc-date{font-size:11px;letter-spacing:.06em;color:var(--muted);font-weight:700}
