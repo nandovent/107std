@@ -537,3 +537,7 @@ html.locked body::before{z-index:101}
 .doc-actions{display:grid;gap:12px;justify-items:start;margin-top:18px;padding-top:20px;border-top:1px solid var(--border)}
 .doc-link{font-size:13px;font-weight:800;color:var(--fg);text-decoration:underline;text-decoration-color:var(--orange);text-underline-offset:3px}
 .doc-date{font-size:11px;letter-spacing:.06em;color:var(--muted);font-weight:700}
+
+/* propostas: data e hora da última atualização */
+.updated{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--muted)}
+.updated::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}

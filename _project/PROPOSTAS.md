@@ -13,6 +13,7 @@ com o visual do site (`/assets/css/site.css` e `/assets/js/site.js`).
 - Sempre um bloco **"Você não se preocupa com nada"** listando o que está incluso
   (equipe, equipamentos, hospedagem, deslocamento, pedágios, alimentação…), quando valer para o projeto.
 - Na seção de prova (cases), sempre a frase **"Confira nossos cases mais recentes."** abaixo do título.
+- Sempre mostrar **"Última atualização: DD/MM/AAAA às HHhMM (horário de Brasília)"** abaixo dos fatos da capa e no rodapé. Atualizar a cada mudança publicada.
 - Imposto: valor final = subtotal ÷ (1 − alíquota). Com 8%: subtotal ÷ 0,92.
 
 ## Estrutura
