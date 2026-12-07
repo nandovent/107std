@@ -553,3 +553,17 @@ html.locked body::before{z-index:101}
 .fact .fact-sub{display:block;margin-top:6px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
 @media (max-width:640px){.fact-wide{grid-column:auto}}
 @media (min-width:900px){.facts.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
+/* proposta: vídeos do Drive com player no site */
+.drive-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px}
+.drive-card{position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;aspect-ratio:4/3;padding:20px;border:1px solid var(--border);border-radius:22px;overflow:hidden;background:radial-gradient(120% 90% at 100% 0%,rgba(239,67,29,.28),transparent 60%),var(--coal);color:var(--cream);text-align:left;font:inherit;cursor:pointer;transition:border-color .3s,transform .5s var(--ease)}
+.drive-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s var(--ease)}
+.drive-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(to top,rgba(10,10,10,.92),rgba(10,10,10,.15) 70%)}
+.drive-card:hover{border-color:var(--orange)}
+.drive-card:hover img{transform:scale(1.05)}
+.drive-card .play{position:absolute;top:18px;right:18px;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--orange);color:var(--black);transition:transform .4s var(--ease)}
+.drive-card .play svg{width:16px;height:16px;margin-left:3px}
+.drive-card:hover .play{transform:scale(1.1)}
+.drive-card small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--orange)}
+.drive-card strong{display:block;margin-top:6px;font-size:clamp(20px,1.8vw,26px);line-height:.95;letter-spacing:-.04em;text-transform:uppercase;font-weight:900}
+.drive-frame{position:relative;width:100%;aspect-ratio:16/9;max-height:78vh;border-radius:18px;overflow:hidden;background:#000}
+.drive-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
