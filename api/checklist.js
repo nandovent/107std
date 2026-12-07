@@ -1,0 +1,50 @@
+// Checklist compartilhado dos roteiros. O estado fica no branch "checklists",
+// que não gera deploy (ver vercel.json). A lista inicial vem de roteiros/<slug>/checklist.json.
+const OWNER=process.env.GITHUB_OWNER||'nandovent';
+const REPO=process.env.GITHUB_REPO||'107std';
+const BRANCH=process.env.GITHUB_BRANCH||'main';
+const STATE_BRANCH='checklists';
+const headers=()=>({'Accept':'application/vnd.github+json','Authorization':`Bearer ${process.env.GITHUB_TOKEN}`,'X-GitHub-Api-Version':'2022-11-28','User-Agent':'107std-checklist'});
+const fileUrl=path=>`https://api.github.com/repos/${OWNER}/${REPO}/contents/${path}`;
+async function read(path,ref){
+  const r=await fetch(`${fileUrl(path)}?ref=${ref}`,{headers:headers(),cache:'no-store'});
+  if(r.status===404)return null;if(!r.ok)throw new Error(`GitHub GET ${r.status}`);
+  const d=await r.json();return{sha:d.sha,data:JSON.parse(Buffer.from(d.content,'base64').toString('utf8'))};
+}
+function apply(state,body){
+  if(body.op==='toggle'){const item=state.items.find(i=>i.id===body.id);if(item)item.done=Boolean(body.done)}
+  else if(body.op==='remove')state.items=state.items.filter(i=>i.id!==body.id);
+  else if(body.op==='add'){
+    const text=String(body.text||'').trim().slice(0,120);
+    if(!text||!state.groups.includes(body.group)||state.items.length>=300)return false;
+    state.items.push({id:`a${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,group:body.group,text,done:false});
+  }else return false;
+  return true;
+}
+export default async function handler(req,res){
+  res.setHeader('Cache-Control','no-store');
+  if(req.headers['x-roteiro-senha']!=='107')return res.status(401).json({error:'Senha inválida.'});
+  const slug=String(req.query?.slug||'');
+  if(!/^[a-z0-9-]{3,80}$/.test(slug))return res.status(400).json({error:'Roteiro inválido.'});
+  if(!process.env.GITHUB_TOKEN)return res.status(500).json({error:'GITHUB_TOKEN não configurado.'});
+  const path=`data/checklists/${slug}.json`;
+  try{
+    // até 5 tentativas: se duas pessoas salvam juntas, relê e reaplica a mudança
+    for(let attempt=0;attempt<5;attempt++){
+      const saved=await read(path,STATE_BRANCH);
+      const base=saved||await read(`roteiros/${slug}/checklist.json`,BRANCH);
+      if(!base)return res.status(404).json({error:'Roteiro não encontrado.'});
+      if(req.method==='GET')return res.status(200).json(base.data);
+      if(req.method!=='POST')return res.status(405).json({error:'Método não permitido.'});
+      const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
+      if(!apply(base.data,body))return res.status(400).json({error:'Ação inválida.'});
+      const payload={message:`Checklist ${slug}`,branch:STATE_BRANCH,content:Buffer.from(JSON.stringify(base.data,null,1)).toString('base64')};
+      if(saved)payload.sha=saved.sha;
+      const put=await fetch(fileUrl(path),{method:'PUT',headers:{...headers(),'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      if(put.ok)return res.status(200).json(base.data);
+      if(put.status!==409&&put.status!==422)throw new Error(`GitHub PUT ${put.status}`);
+      await new Promise(ok=>setTimeout(ok,250*(attempt+1)));
+    }
+    return res.status(409).json({error:'Muita gente salvando ao mesmo tempo.'});
+  }catch(e){console.error(e);return res.status(500).json({error:'Não foi possível salvar o checklist.'})}
+}

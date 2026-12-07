@@ -1,0 +1,277 @@
+{
+ "groups": [
+  "Câmera e lentes",
+  "Luz (3 pontos)",
+  "Áudio",
+  "Edição",
+  "Geral",
+  "Planos para gravar",
+  "Confirmar com o cliente"
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "group": "Câmera e lentes",
+   "text": "Panasonic GH7 (principal)",
+   "done": false
+  },
+  {
+   "id": "i2",
+   "group": "Câmera e lentes",
+   "text": "Panasonic GH6 (reserva)",
+   "done": false
+  },
+  {
+   "id": "i3",
+   "group": "Câmera e lentes",
+   "text": "Lente 12-40",
+   "done": false
+  },
+  {
+   "id": "i4",
+   "group": "Câmera e lentes",
+   "text": "Lente 18-35",
+   "done": false
+  },
+  {
+   "id": "i5",
+   "group": "Câmera e lentes",
+   "text": "Lente 24-105 (palco e reações)",
+   "done": false
+  },
+  {
+   "id": "i6",
+   "group": "Câmera e lentes",
+   "text": "4 baterias GH7 + carregador",
+   "done": false
+  },
+  {
+   "id": "i7",
+   "group": "Câmera e lentes",
+   "text": "3 cartões SD 128GB",
+   "done": false
+  },
+  {
+   "id": "i8",
+   "group": "Câmera e lentes",
+   "text": "Tripé de câmera",
+   "done": false
+  },
+  {
+   "id": "i9",
+   "group": "Luz (3 pontos)",
+   "text": "Amaran 60XS (principal)",
+   "done": false
+  },
+  {
+   "id": "i10",
+   "group": "Luz (3 pontos)",
+   "text": "Nanlite (preenchimento)",
+   "done": false
+  },
+  {
+   "id": "i11",
+   "group": "Luz (3 pontos)",
+   "text": "Sokani X100 (contraluz)",
+   "done": false
+  },
+  {
+   "id": "i12",
+   "group": "Luz (3 pontos)",
+   "text": "2 tripés de luz 1,6 m",
+   "done": false
+  },
+  {
+   "id": "i13",
+   "group": "Luz (3 pontos)",
+   "text": "Baterias NP",
+   "done": false
+  },
+  {
+   "id": "i14",
+   "group": "Áudio",
+   "text": "Microfone Hollyland M2S (lapela) carregado",
+   "done": false
+  },
+  {
+   "id": "i15",
+   "group": "Áudio",
+   "text": "Gravação reserva (gravador ou mic na câmera)",
+   "done": false
+  },
+  {
+   "id": "i16",
+   "group": "Áudio",
+   "text": "Fone para monitorar",
+   "done": false
+  },
+  {
+   "id": "i17",
+   "group": "Áudio",
+   "text": "Cabo para a mesa de som",
+   "done": false
+  },
+  {
+   "id": "i18",
+   "group": "Edição",
+   "text": "MacBook M5 Pro + fonte",
+   "done": false
+  },
+  {
+   "id": "i19",
+   "group": "Edição",
+   "text": "Mouse MX Master 3S",
+   "done": false
+  },
+  {
+   "id": "i20",
+   "group": "Edição",
+   "text": "SSD 500GB + segundo backup",
+   "done": false
+  },
+  {
+   "id": "i21",
+   "group": "Edição",
+   "text": "Leitor de cartões",
+   "done": false
+  },
+  {
+   "id": "i22",
+   "group": "Edição",
+   "text": "Trilha licenciada baixada",
+   "done": false
+  },
+  {
+   "id": "i23",
+   "group": "Edição",
+   "text": "Logo e identidade do Trust Day",
+   "done": false
+  },
+  {
+   "id": "i24",
+   "group": "Edição",
+   "text": "Pendrive para o telão",
+   "done": false
+  },
+  {
+   "id": "i25",
+   "group": "Geral",
+   "text": "Extensões e cabo de energia 15 m",
+   "done": false
+  },
+  {
+   "id": "i26",
+   "group": "Geral",
+   "text": "Cabos USB-C",
+   "done": false
+  },
+  {
+   "id": "i27",
+   "group": "Geral",
+   "text": "Powerbank",
+   "done": false
+  },
+  {
+   "id": "i28",
+   "group": "Geral",
+   "text": "Fita gaffer",
+   "done": false
+  },
+  {
+   "id": "i29",
+   "group": "Planos para gravar",
+   "text": "Montagem: local vazio, decoração, marca, equipe",
+   "done": false
+  },
+  {
+   "id": "i30",
+   "group": "Planos para gravar",
+   "text": "Chegada: entrada, credenciamento, abraços",
+   "done": false
+  },
+  {
+   "id": "i31",
+   "group": "Planos para gravar",
+   "text": "Abertura: palco aberto, fala completa, aplausos",
+   "done": false
+  },
+  {
+   "id": "i32",
+   "group": "Planos para gravar",
+   "text": "Falas no palco: plano fixo e reações",
+   "done": false
+  },
+  {
+   "id": "i33",
+   "group": "Planos para gravar",
+   "text": "Entrevistas: todas as respostas, com lapela",
+   "done": false
+  },
+  {
+   "id": "i34",
+   "group": "Planos para gravar",
+   "text": "Dinâmicas: participação, risadas, mãos e objetos",
+   "done": false
+  },
+  {
+   "id": "i35",
+   "group": "Planos para gravar",
+   "text": "Intervalos: conversas, brindes, times",
+   "done": false
+  },
+  {
+   "id": "i36",
+   "group": "Planos para gravar",
+   "text": "Encerramento: foto oficial sendo feita",
+   "done": false
+  },
+  {
+   "id": "i37",
+   "group": "Planos para gravar",
+   "text": "Encerramento: plateia assistindo ao Same Day",
+   "done": false
+  },
+  {
+   "id": "i38",
+   "group": "Planos para gravar",
+   "text": "Extras verticais (9:16) para redes",
+   "done": false
+  },
+  {
+   "id": "i39",
+   "group": "Confirmar com o cliente",
+   "text": "Endereço do local",
+   "done": false
+  },
+  {
+   "id": "i40",
+   "group": "Confirmar com o cliente",
+   "text": "Horários dos atos e do encerramento",
+   "done": false
+  },
+  {
+   "id": "i41",
+   "group": "Confirmar com o cliente",
+   "text": "Prazo para fechar o filme",
+   "done": false
+  },
+  {
+   "id": "i42",
+   "group": "Confirmar com o cliente",
+   "text": "Quantos gestores e quando entrevistar",
+   "done": false
+  },
+  {
+   "id": "i43",
+   "group": "Confirmar com o cliente",
+   "text": "Sala de entrevista e mesa do editor",
+   "done": false
+  },
+  {
+   "id": "i44",
+   "group": "Confirmar com o cliente",
+   "text": "Formato do telão e horário do teste",
+   "done": false
+  }
+ ]
+}
