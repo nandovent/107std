@@ -541,3 +541,11 @@ html.locked body::before{z-index:101}
 /* propostas: data e hora da última atualização */
 .updated{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;font-size:12px;font-weight:700;letter-spacing:.02em;color:var(--muted)}
 .updated::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--orange)}
+/* proposta: serviços avulsos com preço */
+.offer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
+.offer{display:flex;flex-direction:column}
+.offer .offer-price{margin:0 0 4px;font-size:clamp(40px,4.6vw,60px);line-height:.9;letter-spacing:-.06em;font-weight:900;white-space:nowrap}
+.offer .offer-price small{font-size:.36em;letter-spacing:-.02em;vertical-align:.9em;margin-right:.12em}
+.offer .offer-sub{margin:0 0 18px;font-size:13px;font-weight:800;color:var(--muted)}
+.offer .svc{columns:1}
+.save{display:inline-block;margin-top:16px;padding:8px 14px;border-radius:999px;background:var(--black);color:var(--cream);font-size:13px;font-weight:800;letter-spacing:.01em}
