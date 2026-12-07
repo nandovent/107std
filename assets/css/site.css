@@ -565,5 +565,13 @@ html.locked body::before{z-index:101}
 .drive-card:hover .play{transform:scale(1.1)}
 .drive-card small{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--orange)}
 .drive-card strong{display:block;margin-top:6px;font-size:clamp(20px,1.8vw,26px);line-height:.95;letter-spacing:-.04em;text-transform:uppercase;font-weight:900}
-.drive-frame{position:relative;width:100%;aspect-ratio:16/9;max-height:78vh;border-radius:18px;overflow:hidden;background:#000}
+.drive-item{display:flex;flex-direction:column;gap:10px;min-width:0}
+.drive-ext{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;padding:6px 2px;font-size:13px;font-weight:800;color:var(--muted);text-decoration:none;transition:color .25s}
+.drive-ext svg{width:13px;height:13px}
+.drive-ext:hover,.drive-ext:focus-visible{color:var(--orange)}
+.drive-box{display:flex;flex-direction:column;align-items:center}
+.drive-frame{position:relative;aspect-ratio:var(--ar,1.7778);width:min(100%,calc(72vh * var(--ar,1.7778)));width:min(100%,calc(72svh * var(--ar,1.7778)));border-radius:18px;overflow:hidden;background:#000}
+.drive-meta{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 20px;width:min(100%,calc(72svh * var(--ar,1.7778)))}
+.drive-meta h3{margin-top:14px}
+.drive-box .drive-ext{color:var(--gray);margin-top:10px}
 .drive-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
