@@ -549,3 +549,7 @@ html.locked body::before{z-index:101}
 .offer .offer-sub{margin:0 0 18px;font-size:13px;font-weight:800;color:var(--muted)}
 .offer .svc{columns:1}
 .save{display:inline-block;margin-top:16px;padding:8px 14px;border-radius:999px;background:var(--black);color:var(--cream);font-size:13px;font-weight:800;letter-spacing:.01em}
+.fact-wide{grid-column:span 2}
+.fact .fact-sub{display:block;margin-top:6px;font-size:12px;font-weight:700;color:var(--muted);letter-spacing:.02em}
+@media (max-width:640px){.fact-wide{grid-column:auto}}
+@media (min-width:900px){.facts.four{grid-template-columns:repeat(4,minmax(0,1fr))}}
