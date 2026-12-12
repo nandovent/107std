@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Painel 107 — Briefings</title>
+<link rel="icon" href="../../assets/images/icon-orange.png">
+<link rel="stylesheet" href="../../assets/css/admin.css">
+<style>
+.bf-list{display:grid;gap:16px}
+.bf-card{padding:22px;border:1px solid var(--line);border-radius:24px;background:#151515}
+.bf-head{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:6px}
+.bf-head strong{font-size:clamp(20px,3.5vw,30px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.bf-head small{color:#aaa89b;font-size:12px;font-weight:700}
+.bf-rows{display:grid;gap:12px;margin:18px 0}
+.bf-row{display:grid;gap:3px;padding-top:12px;border-top:1px solid var(--line)}
+.bf-row b{color:#aaa89b;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.bf-row span{white-space:pre-wrap;word-break:break-word;font-weight:600;font-size:15px}
+.bf-row.empty span{color:#6f6c63}
+.bf-actions{display:flex;gap:8px;flex-wrap:wrap}
+.bf-actions button,.bf-actions a{border:0;border-radius:999px;padding:13px 16px;background:var(--orange);color:var(--cream);font:800 10px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;cursor:pointer;text-decoration:none}
+.bf-actions .ghost{background:transparent;border:1px solid var(--line)}
+.bf-empty{padding:28px;border:1px dashed var(--line);border-radius:22px;color:#aaa89b}
+</style>
+</head>
+<body>
+<main class="admin-shell">
+<header class="admin-header"><img src="../../assets/images/logo-vertical-offwhite.png" alt="107 Studios"><div><span>PAINEL PRIVADO</span><h1>BRIEFINGS.</h1></div></header>
+<section class="login-card" id="login-card"><h2>ENTRAR.</h2><p>Use a mesma senha do painel principal.</p><input id="password" type="password" placeholder="Senha do painel"><button id="login">Entrar</button><div class="status" id="login-status"></div></section>
+<section class="admin-app" id="admin-app" hidden>
+<div class="panel-nav"><a href="../">Painel</a><a href="../propostas/">Propostas</a><a href="../../" target="_blank">Abrir site</a></div>
+<div class="toolbar"><button class="ghost" id="reload">Recarregar</button></div>
+<div class="status" id="status"></div>
+<div id="list" class="bf-list"></div>
+</section>
+</main>
+<script src="../../assets/js/briefings-admin.js"></script>
+</body></html>
