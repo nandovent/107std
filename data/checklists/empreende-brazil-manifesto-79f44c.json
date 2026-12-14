@@ -1,0 +1,281 @@
+{
+ "groups": [
+  "Antes do set",
+  "Equipamentos",
+  "Planos para gravar",
+  "Confirmar",
+  "Pós-produção"
+ ],
+ "items": [
+  {
+   "id": "i1",
+   "group": "Antes do set",
+   "text": "Definir ponto exato da poltrona (praia) e plano B para chuva",
+   "done": true
+  },
+  {
+   "id": "i2",
+   "group": "Antes do set",
+   "text": "Acesso e segurança da locação confirmados",
+   "done": false
+  },
+  {
+   "id": "i3",
+   "group": "Antes do set",
+   "text": "Autorização de drone confirmada",
+   "done": false
+  },
+  {
+   "id": "i4",
+   "group": "Antes do set",
+   "text": "Barco confirmado, se houver",
+   "done": false
+  },
+  {
+   "id": "i5",
+   "group": "Antes do set",
+   "text": "Poltrona aprovada (madeira e tecido cru)",
+   "done": false
+  },
+  {
+   "id": "i6",
+   "group": "Antes do set",
+   "text": "Figurino final do Lucas validado",
+   "done": false
+  },
+  {
+   "id": "i7",
+   "group": "Antes do set",
+   "text": "Kit de set: água, apoio, toalhas, maquiagem básica, limpeza do figurino",
+   "done": false
+  },
+  {
+   "id": "i8",
+   "group": "Antes do set",
+   "text": "Os dois CTAs em mãos: lista de espera e vendas abertas",
+   "done": false
+  },
+  {
+   "id": "i9",
+   "group": "Antes do set",
+   "text": "Arquivos da marca recebidos: logo, Jost, paleta, grafismos",
+   "done": false
+  },
+  {
+   "id": "i10",
+   "group": "Equipamentos",
+   "text": "Câmera A",
+   "done": false
+  },
+  {
+   "id": "i11",
+   "group": "Equipamentos",
+   "text": "Câmera B",
+   "done": false
+  },
+  {
+   "id": "i12",
+   "group": "Equipamentos",
+   "text": "Lentes (incluir 50–85 mm)",
+   "done": false
+  },
+  {
+   "id": "i13",
+   "group": "Equipamentos",
+   "text": "Gimbal",
+   "done": false
+  },
+  {
+   "id": "i14",
+   "group": "Equipamentos",
+   "text": "Tripé",
+   "done": false
+  },
+  {
+   "id": "i15",
+   "group": "Equipamentos",
+   "text": "Drone + baterias",
+   "done": false
+  },
+  {
+   "id": "i16",
+   "group": "Equipamentos",
+   "text": "Lapela",
+   "done": false
+  },
+  {
+   "id": "i17",
+   "group": "Equipamentos",
+   "text": "Boom",
+   "done": false
+  },
+  {
+   "id": "i18",
+   "group": "Equipamentos",
+   "text": "Rebatedor / difusor",
+   "done": false
+  },
+  {
+   "id": "i19",
+   "group": "Equipamentos",
+   "text": "Luz portátil",
+   "done": false
+  },
+  {
+   "id": "i20",
+   "group": "Equipamentos",
+   "text": "Baterias carregadas",
+   "done": false
+  },
+  {
+   "id": "i21",
+   "group": "Equipamentos",
+   "text": "Cartões de memória",
+   "done": false
+  },
+  {
+   "id": "i22",
+   "group": "Equipamentos",
+   "text": "Backup duplo por turno",
+   "done": false
+  },
+  {
+   "id": "i23",
+   "group": "Planos para gravar",
+   "text": "Fala principal completa, limpa (quadros 02, 04, 05)",
+   "done": false
+  },
+  {
+   "id": "i24",
+   "group": "Planos para gravar",
+   "text": "Variações de pose e aproximação na poltrona",
+   "done": false
+  },
+  {
+   "id": "i25",
+   "group": "Planos para gravar",
+   "text": "Drone: revelação da poltrona",
+   "done": false
+  },
+  {
+   "id": "i26",
+   "group": "Planos para gravar",
+   "text": "Lucas levanta e caminha pela orla (gimbal e drone)",
+   "done": false
+  },
+  {
+   "id": "i27",
+   "group": "Planos para gravar",
+   "text": "Trechos de fala em movimento",
+   "done": false
+  },
+  {
+   "id": "i28",
+   "group": "Planos para gravar",
+   "text": "Apoio: mar, areia, ondas",
+   "done": false
+  },
+  {
+   "id": "i29",
+   "group": "Planos para gravar",
+   "text": "Apoio: pescadores e embarcações",
+   "done": false
+  },
+  {
+   "id": "i30",
+   "group": "Planos para gravar",
+   "text": "Orla e LUSCH Garden (drone amplo)",
+   "done": false
+  },
+  {
+   "id": "i31",
+   "group": "Planos para gravar",
+   "text": "Escritório/sala, se fizer sentido",
+   "done": false
+  },
+  {
+   "id": "i32",
+   "group": "Planos para gravar",
+   "text": "CTAs finais",
+   "done": false
+  },
+  {
+   "id": "i33",
+   "group": "Planos para gravar",
+   "text": "Golden hour: horizonte amplo e drone recuando",
+   "done": false
+  },
+  {
+   "id": "i34",
+   "group": "Planos para gravar",
+   "text": "Ponte Hercílio Luz no pôr do sol (drone)",
+   "done": false
+  },
+  {
+   "id": "i35",
+   "group": "Planos para gravar",
+   "text": "Margem para recorte 9:16",
+   "done": false
+  },
+  {
+   "id": "i36",
+   "group": "Confirmar",
+   "text": "Horário e ponto de encontro da equipe",
+   "done": false
+  },
+  {
+   "id": "i37",
+   "group": "Confirmar",
+   "text": "Estender a diária até ~19h15 para a golden hour",
+   "done": false
+  },
+  {
+   "id": "i38",
+   "group": "Confirmar",
+   "text": "Quem da equipe vai",
+   "done": false
+  },
+  {
+   "id": "i39",
+   "group": "Confirmar",
+   "text": "Aprovação no set: Lucas + Thaís + produtora",
+   "done": false
+  },
+  {
+   "id": "i40",
+   "group": "Pós-produção",
+   "text": "Selecionar acervo: palco, plateia, networking, emoção, cidade",
+   "done": false
+  },
+  {
+   "id": "i41",
+   "group": "Pós-produção",
+   "text": "Confirmar direitos de imagens, clipes e trilhas reaproveitados",
+   "done": false
+  },
+  {
+   "id": "i42",
+   "group": "Pós-produção",
+   "text": "Corrigir grafia da marca nos renders antes de usar",
+   "done": false
+  },
+  {
+   "id": "i43",
+   "group": "Pós-produção",
+   "text": "Imagens de Cannes e Mônaco",
+   "done": false
+  },
+  {
+   "id": "i44",
+   "group": "Pós-produção",
+   "text": "Cidade na hora azul (banco ou prompt)",
+   "done": false
+  },
+  {
+   "id": "i45",
+   "group": "Pós-produção",
+   "text": "Versões 16:9 e 9:16 com os dois CTAs",
+   "done": false
+  }
+ ]
+}
