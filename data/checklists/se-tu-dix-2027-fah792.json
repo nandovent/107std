@@ -145,7 +145,160 @@
   "14·4",
   "14·5"
  ],
- "assign": {},
+ "assign": {
+  "10": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "11": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "12": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "13": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "14": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "02": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "04": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "5.1": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "08": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "01": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "1.1": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "1.2": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "1.3": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "03": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "05": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "06": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "07": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "09": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "VP·1": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "VP·2": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "VP·3": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "VP·4": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "VP·5": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "VP·6": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "VP·7": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "VP·8": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "VP·9": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "VP·10": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "VP·11": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  },
+  "VP·12": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "VP·13": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "VP·14": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "VP·15": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "VP·16": {
+   "who": "amxsx097w19rzp",
+   "done": false
+  },
+  "VP·17": {
+   "who": "amxsx097w4mq6h",
+   "done": false
+  },
+  "VP·18": {
+   "who": "amxsx097w3uxdz",
+   "done": false
+  },
+  "VP·19": {
+   "who": "amxsx097w0tziy",
+   "done": false
+  },
+  "VP·20": {
+   "who": "amxsx097w2xynt",
+   "done": false
+  }
+ },
  "items": [
   {
    "id": "i1",
