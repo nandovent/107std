@@ -307,7 +307,8 @@
   },
   "VP·20": {
    "who": "amxsz1hdn0topl",
-   "done": false
+   "done": true,
+   "discard": false
   },
   "02·1": {
    "who": "",
