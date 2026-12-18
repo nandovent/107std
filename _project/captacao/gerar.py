@@ -94,7 +94,7 @@ fatos = ''.join(f'<div class="fact"><small>{e(a)}</small><b>{e(b)}</b></div>' fo
 orig = f'<a class="btn ghost" href="{e(cfg["original"])}" target="_blank" rel="noopener">Roteiro original do cliente ↗</a>' if cfg.get('original') else ''
 mapa = f'<p data-reveal style="--d:.65s"><a class="drive-ext" href="https://www.google.com/maps/search/?api=1&amp;query={e(cfg["mapa"].replace(" ", "+"))}" target="_blank" rel="noopener">Abrir no Google Maps ↗</a></p>' if cfg.get('mapa') else ''
 
-cap = {'slug': SLUG, 'peopleGroup': ELENCO, 'feedbackGroup': FEEDBACK, 'ordem': ORDEM,
+cap = {'slug': SLUG, 'cta': CTA, 'peopleGroup': ELENCO, 'feedbackGroup': FEEDBACK, 'ordem': ORDEM,
        'exportHead': cfg.get('export_cabecalho', [cfg['nome'].upper() + ' · INSTRUÇÕES DE EDIÇÃO']),
        'regras': cfg.get('regras_export', []),
        'roteiros': [{'cod': r['cod'], 'nome': r['nome'], 'pos': r['pos'], 'linhas': r['todas'], 'vozes': bool(r.get('vozes'))} for r in ROT]}
@@ -116,7 +116,7 @@ page = f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v={V}">
-<link rel="stylesheet" href="/assets/css/captacao.css?v=6">
+<link rel="stylesheet" href="/assets/css/captacao.css?v=8">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v={V}" defer></script>
 <script>try{{if(sessionStorage.getItem('107-proposta')!=='ok')document.documentElement.classList.add('locked')}}catch(e){{document.documentElement.classList.add('locked')}}</script>
@@ -175,6 +175,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
         <p><b>Recomeçar do zero</b> apaga elenco, escala, falas gravadas e checklist. Os feedbacks continuam (têm botão próprio na seção 09).</p>
         <p>Cada pessoa recebe roteiros seguidos na ordem das posições (menos troca de lugar do tripé). Os de várias vozes têm as falas divididas entre todos.</p>
       </div>
+      <div class="loose-alert" id="loose-alert" hidden><p data-loose-text></p><button type="button" class="btn" data-fill-loose>Distribuir o que falta</button></div>
       <p class="ck-status" data-ck-status role="status">Carregando…</p>
     </div>
   </section>
@@ -249,6 +250,21 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
         {f'<div class="cast-actions">{orig}</div>' if orig else ''}
         <div class="jump">{''.join(f'<a class="chip" href="#setup-{p[0].lower()}">Posição {e(p[0])} · {e(p[1])}</a>' for p in POS if any(r['pos']==p[0] for r in ROT))}</div>
       </div>{''.join(bloco(p) for p in POS)}
+      <div class="setup-block" id="setup-extra">
+        <div class="setup-head"><span class="setup-tag">Extras</span><h3 class="h3">Roteiros extras</h3><p>Criados no set.</p></div>
+        <div class="ch-grid" id="extras"></div>
+      </div>
+      <form class="extra-form" id="extra-form" autocomplete="off">
+        <h3>+ Roteiro extra</h3>
+        <p>Pra quando surgir uma chamada nova no set. Um trecho por linha, como nos outros.</p>
+        <input name="nome" maxlength="80" placeholder="Nome do roteiro" aria-label="Nome do roteiro extra">
+        <textarea name="linhas" rows="5" placeholder="Um trecho por linha&#10;Ex.: Bora pro Se Tu Dix?&#10;Dias 5 e 6 de fevereiro…" aria-label="Trechos do roteiro extra, um por linha"></textarea>
+        <div class="extra-row">
+          <select name="who" id="extra-who" aria-label="Quem grava o roteiro extra"><option value="">Quem grava?</option></select>
+          {f'<label class="okd"><input type="checkbox" name="cta" checked> Incluir o CTA no fim</label>' if CTA else ''}
+        </div>
+        <button type="submit" class="btn">Adicionar roteiro extra</button>
+      </form>
     </div>
   </section>
 
@@ -296,7 +312,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
   <a href="/" target="_blank" rel="noopener">107std.com</a>
 </footer>
 <script type="application/json" id="cap-data">{cap_json}</script>
-<script src="/assets/js/captacao.js?v=4" defer></script>
+<script src="/assets/js/captacao.js?v=5" defer></script>
 <script src="/assets/js/checklist.js?v=4" defer></script>
 </body>
 </html>

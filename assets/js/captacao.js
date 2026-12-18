@@ -5,7 +5,7 @@
 const dataEl=document.getElementById('cap-data');if(!dataEl)return;
 const CAP=JSON.parse(dataEl.textContent);
 const R={};CAP.roteiros.forEach(r=>R[r.cod]=r);
-const ORDER=CAP.ordem;
+let ORDER=CAP.ordem.slice();let extrasSig='';
 const lineCode=(cod,i)=>cod+'·'+(i+1);
 let st=null,filter='';
 const FKEY='cap-filtro-'+CAP.slug;
@@ -23,12 +23,54 @@ const send=b=>window.ck&&window.ck.send(b);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function setFilter(f){filter=f;try{localStorage.setItem(FKEY,f)}catch(_){}render()}
 
+// roteiros extras criados no set (state.extras): mesmo formato dos outros cards
+function syncExtras(){
+  const ex=(st&&st.extras)||[];
+  Object.keys(R).forEach(k=>{if(R[k].extra&&!ex.some(x=>x.cod===k))delete R[k]});
+  ex.forEach(x=>R[x.cod]={cod:x.cod,nome:x.nome,pos:'Extra',linhas:x.linhas,vozes:false,extra:true});
+  ORDER=CAP.ordem.concat(ex.map(x=>x.cod));
+  const sig=JSON.stringify(ex);if(sig===extrasSig)return;extrasSig=sig;
+  const box=$('#extras');if(!box)return;
+  box.innerHTML=ex.map(x=>`
+        <article class="ch ch-extra" id="ch-${x.cod}" data-code="${esc(x.cod)}" data-pos="Extra">
+          <header><span class="ch-cod">${esc(x.cod)}</span><h3>${esc(x.nome)}</h3><button type="button" class="ch-del" data-del-extra="${esc(x.cod)}" aria-label="Apagar roteiro extra">✕</button></header>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="${esc(x.cod)}" aria-label="Quem grava o roteiro ${esc(x.cod)}"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-rot-mark="${esc(x.cod)}"> Gravado <span class="prog" data-prog="${esc(x.cod)}"></span></label>
+          </div>
+          <ol class="falas">${x.linhas.map((l,i)=>{const lc=x.cod+'·'+(i+1),last=i===x.linhas.length-1&&CAP.cta&&l===CAP.cta;
+            return `<li class="ln${last?' cta-line':''}" data-line="${esc(lc)}"><div class="lk"><button type="button" class="lk-ok" data-line-flag="done" data-line="${esc(lc)}" aria-pressed="false" aria-label="Fala ${esc(lc)} gravada"></button><button type="button" class="lk-x" data-line-flag="discard" data-line="${esc(lc)}" aria-pressed="false" aria-label="Fala ${esc(lc)} descartada"></button></div><div class="lt"><span class="lc">${esc(lc)}</span><span class="tx">${esc(l)}</span></div></li>`}).join('')}</ol>
+        </article>`).join('');
+  const blk=$('#setup-extra');if(blk)blk.classList.toggle('has-extras',ex.length>0);
+}
+// o que está sem pessoa: roteiros solo sem "quem grava" e falas de várias vozes sem "quem fala"
+function looseItems(){
+  const ids=new Set(ppl().map(p=>p.id)),who=c=>ids.has(asg(c).who)?asg(c).who:'';
+  const out=[];
+  ORDER.forEach(c=>{const r=R[c];if(r.vozes)r.linhas.forEach((_,i)=>{if(!who(lineCode(c,i)))out.push(lineCode(c,i))});else if(!who(c))out.push(c)});
+  return out;
+}
+function fillLoose(){
+  const people=ppl();if(!people.length){alert('Cadastra pelo menos um nome no elenco.');return}
+  const ids=new Set(people.map(p=>p.id)),who=c=>ids.has(asg(c).who)?asg(c).who:'';
+  const pairs=[];
+  // roteiros solo: vai pra quem tem menos roteiros
+  const load={};people.forEach(p=>load[p.id]=0);
+  ORDER.filter(c=>!R[c].vozes).forEach(c=>{const w=who(c);if(w)load[w]++});
+  ORDER.filter(c=>!R[c].vozes&&!who(c)).forEach(c=>{const m=Math.min(...Object.values(load));const pick=shuffle(Object.keys(load).filter(k=>load[k]===m))[0];load[pick]++;pairs.push([c,pick])});
+  // falas de várias vozes: vai pra quem tem menos falas naquele roteiro
+  ORDER.filter(c=>R[c].vozes).forEach(c=>{const l={};people.forEach(p=>l[p.id]=0);
+    R[c].linhas.forEach((_,i)=>{const w=who(lineCode(c,i));if(w)l[w]++});
+    R[c].linhas.forEach((_,i)=>{const lc=lineCode(c,i);if(who(lc))return;const m=Math.min(...Object.values(l));const pick=shuffle(Object.keys(l).filter(k=>l[k]===m))[0];l[pick]++;pairs.push([lc,pick])})});
+  if(pairs.length)send({op:'assignMany',pairs});
+}
 function paintLine(li,v){
   li.classList.toggle('done',v==='done');li.classList.toggle('discard',v==='discard');
   const ok=$('.lk-ok',li),x=$('.lk-x',li);if(ok)ok.setAttribute('aria-pressed',v==='done');if(x)x.setAttribute('aria-pressed',v==='discard');
 }
 function render(){
   if(!st)return;
+  syncExtras();
   const people=ppl(),ids=new Set(people.map(p=>p.id));
   const whoOf=c=>ids.has(asg(c).who)?asg(c).who:'';
   if(filter&&filter!=='none'&&!ids.has(filter))filter='';
@@ -53,6 +95,10 @@ function render(){
   });
   $$('.setup-block').forEach(b=>b.hidden=$$('.ch',b).every(c=>c.hidden));
   document.body.classList.toggle('filtering',!!filter);
+  const lo=looseItems(),al=$('#loose-alert');
+  if(al){al.hidden=!people.length||!lo.length;
+    if(lo.length){const nr=lo.filter(c=>!c.includes('·')).length,nf=lo.length-nr;
+      $('[data-loose-text]',al).textContent=`Sem pessoa: ${[nr?nr+(nr===1?' roteiro':' roteiros'):'',nf?nf+(nf===1?' fala':' falas'):''].filter(Boolean).join(' e ')}. Tudo precisa ter alguém.`}}
   const note=$('#filter-note');
   if(note){
     if(filter){const name=filter==='none'?'sem pessoa':(people.find(p=>p.id===filter)||{}).text;
@@ -136,7 +182,19 @@ function exportText(){
   return L.join('\n');
 }
 
-document.addEventListener('ck:data',e=>{st=e.detail;render()});
+document.addEventListener('ck:data',e=>{st=e.detail;render();fillExtraWho()});
+function fillExtraWho(){
+  const sel=$('#extra-who');if(!sel||document.activeElement===sel)return;const v=sel.value;
+  sel.innerHTML='<option value="">Quem grava?</option>'+ppl().map(p=>`<option value="${esc(p.id)}">${esc(p.text)}</option>`).join('');sel.value=v;
+}
+document.addEventListener('submit',e=>{
+  if(e.target.id!=='extra-form')return;e.preventDefault();
+  const f=e.target,nome=f.nome.value.trim(),linhas=f.linhas.value.split('\n').map(t=>t.trim()).filter(Boolean);
+  if(!nome||!linhas.length){alert('Dá um nome e escreve pelo menos um trecho (um por linha).');return}
+  if(f.cta&&f.cta.checked&&CAP.cta)linhas.push(CAP.cta);
+  send({op:'addExtra',nome,linhas,who:f.who.value});
+  f.nome.value='';f.linhas.value='';
+});
 document.addEventListener('change',e=>{
   const t=e.target;
   if(t.matches('select[data-assign]')){send({op:'assign',code:t.dataset.assign,who:t.value});t.blur()}
@@ -164,6 +222,9 @@ document.addEventListener('click',e=>{
     ops.forEach(send);
     return;
   }
+  if(e.target.closest('[data-fill-loose]')){fillLoose();return}
+  const del=e.target.closest('[data-del-extra]');
+  if(del){if(confirm('Apagar o roteiro extra '+del.dataset.delExtra+' para toda a equipe?'))send({op:'removeExtra',cod:del.dataset.delExtra});return}
   if(e.target.closest('[data-reset="feedbacks"]')){
     if(confirm('Apagar todos os feedbacks do set? Não dá pra desfazer.'))send({op:'resetGroup',group:CAP.feedbackGroup});
     return;

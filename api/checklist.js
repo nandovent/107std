@@ -62,6 +62,27 @@ function apply(state,body){
       if(!state.codes.includes(String(code))||!['done','discard',''].includes(flag))return false;
       const cur=state.assign[code]||{who:'',done:false};cur.done=flag==='done';cur.discard=flag==='discard';state.assign[code]=cur;
     }
+  }else if(body.op==='addExtra'){
+    // roteiro extra criado no set: vira código X<n> com falas X<n>·1, X<n>·2…
+    if(!Array.isArray(state.codes))return false;
+    const nome=String(body.nome||'').trim().slice(0,80);
+    const linhas=(Array.isArray(body.linhas)?body.linhas:[]).map(t=>String(t||'').trim().slice(0,200)).filter(Boolean).slice(0,30);
+    if(!nome||!linhas.length)return false;
+    state.extras=state.extras||[];
+    if(state.extras.length>=40)return false;
+    let n=state.extras.length+1;while(state.codes.includes('X'+n))n++;
+    const id='X'+n;
+    state.extras.push({cod:id,nome,linhas});
+    state.codes.push(id,...linhas.map((_,i)=>`${id}·${i+1}`));
+    const who=String(body.who||'');
+    state.assign=state.assign||{};
+    if(who&&state.items.some(i=>i.id===who&&i.group===state.peopleGroup))state.assign[id]={who,done:false};
+  }else if(body.op==='removeExtra'){
+    const id=String(body.cod||'');
+    if(!state.extras||!state.extras.some(x=>x.cod===id))return false;
+    state.extras=state.extras.filter(x=>x.cod!==id);
+    state.codes=state.codes.filter(c=>c!==id&&!c.startsWith(id+'·'));
+    if(state.assign)for(const k of Object.keys(state.assign))if(k===id||k.startsWith(id+'·'))delete state.assign[k];
   }else if(body.op==='resetGroup'){
     // apaga todos os itens de um grupo (ex.: feedbacks)
     if(!state.groups.includes(body.group))return false;

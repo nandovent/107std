@@ -171,3 +171,21 @@
 @media (max-width:600px){.falas li.ln{grid-template-columns:74px minmax(0,1fr)}.falas .lk{gap:6px}}
 .falas li.discard .lt{text-decoration:none}
 .falas li.discard .lt .tx{text-decoration:line-through;text-decoration-color:var(--x);text-decoration-thickness:2px}
+/* v7: pendências e roteiros extras */
+.loose-alert{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding:14px 16px;border-radius:16px;background:var(--x);color:#fff}
+.loose-alert[hidden]{display:none}
+.loose-alert p{margin:0;flex:1 1 220px;font-weight:800;line-height:1.35}
+.loose-alert .btn{background:#fff;color:var(--x);border-color:#fff}
+#setup-extra:not(.has-extras){display:none}
+.ch-del{flex:none;border:0;background:none;color:inherit;opacity:.5;font:inherit;font-size:16px;cursor:pointer;padding:0 4px}
+.ch-extra{border-style:dashed}
+.extra-form{display:grid;gap:10px;margin-top:clamp(28px,5vh,48px);padding:18px;border-radius:22px;border:2px dashed var(--border-strong);background:var(--surface)}
+.extra-form h3{margin:0;font-size:20px;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+.extra-form p{margin:0;color:var(--muted);font-size:14px;font-weight:600}
+.extra-form input,.extra-form textarea,.extra-form select{width:100%;min-width:0;box-sizing:border-box;padding:12px;border-radius:12px;border:1px solid var(--border-strong);background:var(--bg);color:var(--fg);font:inherit;font-size:16px}
+.extra-form textarea{resize:vertical;line-height:1.4}
+.extra-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.extra-row select{flex:1 1 200px;width:auto}
+.extra-form .btn{justify-self:start}
+.extra-form input[type=checkbox]{width:20px;height:20px;padding:0;flex:none;accent-color:#EF431D}
+.extra-form .okd{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px}
