@@ -300,7 +300,8 @@
   },
   "VP·18": {
    "who": "amxsx097w3uxdz",
-   "done": false
+   "done": true,
+   "discard": false
   },
   "VP·19": {
    "who": "amxsx097w0tziy",
