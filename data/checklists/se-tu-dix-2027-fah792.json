@@ -83,11 +83,11 @@
    "done": false
   },
   "01": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "1.1": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "1.2": {
@@ -95,7 +95,7 @@
    "done": false
   },
   "1.3": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "03": {
@@ -119,7 +119,7 @@
    "done": false
   },
   "VP·1": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "VP·2": {
@@ -139,7 +139,7 @@
    "done": false
   },
   "VP·6": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "VP·7": {
@@ -163,7 +163,7 @@
    "done": false
   },
   "VP·12": {
-   "who": "amxsckgr92u4t",
+   "who": "",
    "done": false
   },
   "VP·13": {
@@ -228,12 +228,6 @@
    "id": "amxscixkxy0y8",
    "group": "Influenciadores",
    "text": "camila, bonito, bonita, yago, nando, ph",
-   "done": false
-  },
-  {
-   "id": "amxsckgr92u4t",
-   "group": "Influenciadores",
-   "text": "yago",
    "done": false
   }
  ],
