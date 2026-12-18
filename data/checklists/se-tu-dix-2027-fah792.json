@@ -45,7 +45,136 @@
   "VP·13",
   "VP·14"
  ],
- "assign": {},
+ "assign": {
+  "10": {
+   "who": "amxscko2kllqm",
+   "done": false
+  },
+  "11": {
+   "who": "amxscko2kllqm",
+   "done": false
+  },
+  "12": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "13": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "14": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "02": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "04": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "5.1": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "08": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "01": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "1.1": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "1.2": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "1.3": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "03": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "05": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "06": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "07": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "09": {
+   "who": "amxscko2kllqm",
+   "done": false
+  },
+  "VP·1": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "VP·2": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "VP·3": {
+   "who": "amxscko2kllqm",
+   "done": false
+  },
+  "VP·4": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "VP·5": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "VP·6": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "VP·7": {
+   "who": "amxsckkk3btde",
+   "done": false
+  },
+  "VP·8": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "VP·9": {
+   "who": "amxscko2kllqm",
+   "done": false
+  },
+  "VP·10": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "VP·11": {
+   "who": "amxsckmkls41e",
+   "done": false
+  },
+  "VP·12": {
+   "who": "amxsckgr92u4t",
+   "done": false
+  },
+  "VP·13": {
+   "who": "amxscixkxy0y8",
+   "done": false
+  },
+  "VP·14": {
+   "who": "amxsckkk3btde",
+   "done": false
+  }
+ },
  "items": [
   {
    "id": "i1",
