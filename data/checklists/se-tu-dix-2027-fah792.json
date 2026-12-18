@@ -748,6 +748,11 @@
    "who": "",
    "done": true,
    "discard": false
+  },
+  "X1·2": {
+   "who": "",
+   "done": false,
+   "discard": true
   }
  },
  "items": [
