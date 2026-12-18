@@ -143,7 +143,16 @@
   "14·2",
   "14·3",
   "14·4",
-  "14·5"
+  "14·5",
+  "X1",
+  "X1·1",
+  "X1·2",
+  "X1·3",
+  "X1·4",
+  "X1·5",
+  "X1·6",
+  "X1·7",
+  "X1·8"
  ],
  "assign": {
   "10": {
@@ -297,6 +306,10 @@
   "VP·20": {
    "who": "amxseablj3zl9r",
    "done": false
+  },
+  "X1": {
+   "who": "amxseablj2l71v",
+   "done": false
   }
  },
  "items": [
@@ -371,6 +384,22 @@
    "group": "Influenciadores",
    "text": "teste 4",
    "done": false
+  }
+ ],
+ "extras": [
+  {
+   "cod": "X1",
+   "nome": "teste q",
+   "linhas": [
+    "e ae galerinha, bora comprar ingresso?",
+    "sei que vcs não perdem uma festinha",
+    "então eu vim dar um recado importante",
+    "que tal garantir os ingressos sem taxa?",
+    "top né",
+    "então não perde tempo e compra agora",
+    "a gente se vê dia 06 de fevereiro",
+    "As vendas estão abertas: garante teu ingresso no link da bio!"
+   ]
   }
  ]
 }
