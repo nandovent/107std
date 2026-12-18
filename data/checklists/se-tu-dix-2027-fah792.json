@@ -715,7 +715,7 @@
   "07·4": {
    "who": "",
    "done": false,
-   "discard": false
+   "discard": true
   }
  },
  "items": [
