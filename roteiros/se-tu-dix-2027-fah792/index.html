@@ -70,6 +70,32 @@
 .falas li.cta-line{background:var(--orange);color:var(--black)}
 .falas li.cta-line .lc{color:var(--black)}
 .falas li.cta-line .fx{border-color:rgba(16,16,16,.5);color:var(--black)}
+.ch-ctl{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 12px;padding:10px;border-radius:14px;background:var(--bg);border:1px solid var(--border)}
+.ch-ctl .who{display:flex;align-items:center;gap:8px;flex:1 1 230px;min-width:0}
+.ch-ctl .who span{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.ch-ctl select{flex:1;min-width:0;padding:9px 10px;border-radius:10px;border:1px solid var(--border-strong);background:transparent;color:inherit;font:inherit;font-weight:800;font-size:15px}
+.ch-ctl .okd{display:flex;align-items:center;gap:6px;font-weight:800;font-size:14px;cursor:pointer}
+.ch-ctl .okd input{width:20px;height:20px;accent-color:#EF431D}
+.ch.is-done{opacity:.55}
+.ch.is-done .ch-ctl{opacity:1}
+.ch[hidden],.setup-block[hidden]{display:none}
+.filtering .setup-head p{display:none}
+.filter-note{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding:12px 16px;border-radius:14px;background:var(--orange);color:var(--black);font-weight:800}
+.filter-note button{border:0;border-radius:999px;padding:6px 12px;background:var(--black);color:var(--cream);font:inherit;font-size:13px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chips button{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--border-strong);background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:var(--black)}
+.chips button small{opacity:.7;font-weight:700;margin-left:4px}
+.p-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.p-card{border:1px solid var(--border);border-radius:22px;padding:18px;background:var(--surface)}
+.p-card h3{margin:0 0 4px;font-size:22px;letter-spacing:-.03em;font-weight:900;text-transform:uppercase}
+.p-card .p-sub{margin:0 0 12px;color:var(--muted);font-size:13px;font-weight:700}
+.p-card ol{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.p-card li a{display:flex;gap:10px;align-items:baseline;padding:9px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--border);color:inherit;text-decoration:none;font-weight:700}
+.p-card li a b{color:var(--orange);min-width:30px}
+.p-card li a i{margin-left:auto;font-style:normal;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.p-card li.done a{opacity:.5;text-decoration:line-through}
+.p-empty{color:var(--muted);font-weight:700}
 .sun{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
 .jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 @media print{.lock,.nav,.infl form,.ck-g form{display:none!important}.ch{break-inside:avoid}}
@@ -108,7 +134,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
       <span class="line"><span style="--i:0">Se Tu Dix</span></span>
       <span class="line accent"><span style="--i:1">2027.</span></span>
     </h1>
-    <p class="lead" data-reveal style="--d:.5s">Camarote Se Tu Dix, 5 e 6 de fevereiro. Um vídeo principal e 18 chamadas para stories e anúncios, com falas quebradas em trechos curtos pra gravar rápido.</p>
+    <p class="lead" data-reveal style="--d:.5s">Camarote Se Tu Dix, 5 e 6 de fevereiro. Um vídeo principal e 18 chamadas para stories e anúncios. Cada influenciador grava os seus roteiros de uma vez, com falas em trechos curtos.</p>
     <div class="facts four" data-reveal style="--d:.6s">
       <div class="fact"><small>Gravação</small><b>Sex, 18/12 · 8h</b></div>
       <div class="fact"><small>Local</small><b>Passarela Nego Quirido</b></div>
@@ -116,7 +142,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
       <div class="fact"><small>Luz</small><b>Sol + rebatedor</b></div>
     </div>
     <p data-reveal style="--d:.65s"><a class="drive-ext" href="https://www.google.com/maps/search/?api=1&amp;query=Passarela+Nego+Quirido+Florian%C3%B3polis" target="_blank" rel="noopener">Abrir no Google Maps ↗</a></p>
-    <p class="updated" data-reveal style="--d:.7s">Última atualização: 17/12/2026 às 22h36 (horário de Brasília)</p>
+    <p class="updated" data-reveal style="--d:.7s">Última atualização: 17/12/2026 às 22h47 (horário de Brasília)</p>
   </section>
 
   <!-- INFLUENCIADORES -->
@@ -125,28 +151,38 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
       <div class="section-head" data-reveal>
         <span class="eyebrow">01 · Quem grava</span>
         <h2 class="h2">Influenciadores.</h2>
-        <p class="lead">Escreve o nome e toca em Salvar. Fica salvo pra toda a equipe. Marca quando a pessoa terminar de gravar.</p>
+        <p class="lead">Escreve o nome de quem está no set e toca em Salvar. Fica salvo pra toda a equipe. Marca quando a pessoa terminar tudo.</p>
       </div>
       <div class="ck-wrap" data-ck data-slug="se-tu-dix-2027-fah792" data-groups="Influenciadores"></div>
       <p class="ck-status" data-ck-status role="status">Carregando…</p>
     </div>
   </section>
 
+  <!-- POR PESSOA -->
+  <section class="wrap sec" id="pessoas">
+    <div class="section-head" data-reveal>
+      <span class="eyebrow">02 · Por pessoa</span>
+      <h2 class="h2">Quem grava o quê.</h2>
+      <p class="lead">Escolhe a pessoa pra ver só os roteiros dela, na ordem de gravação. Muda na hora, todo mundo vê.</p>
+    </div>
+    <div class="people" id="people"><p class="ck-status">Carregando…</p></div>
+  </section>
+
   <!-- MÉTODO -->
   <section class="wrap sec">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">02 · Como gravar rápido</span>
-      <h2 class="h2">Trecho por trecho.</h2>
-      <p class="lead">Ninguém precisa decorar nada. A gente fala, a pessoa repete, corta e vai pro próximo.</p>
+      <span class="eyebrow">03 · Como gravar rápido</span>
+      <h2 class="h2">Uma pessoa por vez.</h2>
+      <p class="lead">Quem chegou grava tudo o que é seu, de uma vez. Ninguém precisa decorar: a gente fala, a pessoa repete, corta e vai pro próximo trecho.</p>
     </div>
     <ol class="method" data-reveal>
-      <li><strong>Grava por posição, não pela ordem</strong><p>Uma câmera só, quatro lugares na passarela. Leva a câmera pra posição e grava todas as chamadas dela em sequência.</p></li>
-      <li><strong>Lente aberta, depois fechada</strong><p>Grava a posição inteira na lente aberta. Troca a lente uma vez e repete só as linhas marcadas “+ fechado”: a abertura e o CTA. Dá a dinâmica sem dobrar o tempo.</p></li>
-      <li><strong>Take 1: trecho a trecho</strong><p>Cada linha numerada é um take curto. Fala, repete, corta. Se errar, refaz só aquela linha.</p></li>
-      <li><strong>Take 2: com as próprias palavras</strong><p>Pedido do cliente: a pessoa conta a chamada do jeito dela, de uma vez, sem roteiro. Só as informações essenciais.</p></li>
+      <li><strong>Escala na hora</strong><p>Em cada roteiro, escolhe em “Quem grava”. A lista da pessoa monta sozinha lá em cima, na seção 02.</p></li>
+      <li><strong>Microfone uma vez</strong><p>Coloca a lapela, grava todos os roteiros da pessoa, tira a lapela. Próxima pessoa.</p></li>
+      <li><strong>Lista já na ordem das posições</strong><p>Os roteiros de cada pessoa vêm ordenados de A a D. O tripé anda no máximo três vezes por pessoa, e só se ela tiver roteiros em posições diferentes.</p></li>
+      <li><strong>Trecho a trecho, uma lente só</strong><p>Cada linha numerada é um take curto. Errou, refaz só a linha. O plano fechado sai no corte (veja a seção 06).</p></li>
     </ol>
     <div class="cta-box" data-reveal>
-      <small>CTA · escrito no fim de cada chamada pra ninguém esquecer</small>
+      <small>CTA · escrito no fim de cada roteiro pra ninguém esquecer</small>
       <p>“As vendas estão abertas: garante teu ingresso no link da bio!”</p>
     </div>
   </section>
@@ -155,15 +191,15 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
   <section class="light rounded-top" id="setups">
     <div class="wrap sec">
       <div class="section-head" data-reveal>
-        <span class="eyebrow">03 · Ângulos</span>
+        <span class="eyebrow">04 · Ângulos</span>
         <h2 class="h2">Uma câmera. Quatro posições.</h2>
-        <p class="lead">Mesma passarela, quatro olhares diferentes, sem trocar equipamento. Cada posição tem um tipo de chamada, então os posts não ficam todos iguais no feed.</p>
+        <p class="lead">Cada roteiro tem uma posição sugerida, pra variar o feed. É sugestão: se a pessoa tiver só um ou dois roteiros, grava tudo numa posição e segue.</p>
       </div>
       <div class="mode-grid">
         <div class="mode setup-card" data-reveal style="--d:0.00s">
           <span class="setup-tag">Posição A</span>
           <strong>Frontal</strong>
-          <p><b>Lentes:</b> Lente aberta: cintura pra cima, passarela e arquibancada ao fundo. Fechada: peito pra cima.</p>
+          <p><b>Quadro:</b> Cintura pra cima, passarela e arquibancada ao fundo.</p>
           <p><b>Posição:</b> De frente pra câmera, no meio da passarela, com profundidade atrás.</p>
           <p><b>Sol:</b> Sol de lado ou nas costas, rebatedor devolvendo luz no rosto.</p>
           <p class="setup-list"><b>Chamadas:</b> VP, 02, 04, 5.1, 08</p>
@@ -171,7 +207,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <div class="mode setup-card" data-reveal style="--d:0.06s">
           <span class="setup-tag">Posição B</span>
           <strong>3/4 de lado</strong>
-          <p><b>Lentes:</b> Lente aberta com o corpo de lado; fechada no rosto, com cara de conversa.</p>
+          <p><b>Quadro:</b> Corpo de lado, olhar na câmera, com cara de conversa.</p>
           <p><b>Posição:</b> Junto à grade ou à arquibancada, corpo virado uns 30°, olhar na câmera.</p>
           <p><b>Sol:</b> Sol de lado. Se o rosto ficar com sombra dura, vira um pouco pra luz.</p>
           <p class="setup-list"><b>Chamadas:</b> 01, 1.1, 1.2, 1.3</p>
@@ -179,7 +215,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <div class="mode setup-card" data-reveal style="--d:0.12s">
           <span class="setup-tag">Posição C</span>
           <strong>Caminhando</strong>
-          <p><b>Lentes:</b> Lente aberta: vindo pela passarela em direção à câmera. Fechada só no final, já parado.</p>
+          <p><b>Quadro:</b> Vindo pela passarela em direção à câmera, parando na marca pra última linha.</p>
           <p><b>Posição:</b> Câmera parada, 3 a 4 passos por trecho. Para na marca e entrega a última linha.</p>
           <p><b>Sol:</b> Sol nas costas, a passarela inteira aparecendo atrás.</p>
           <p class="setup-list"><b>Chamadas:</b> 03, 05, 06, 07</p>
@@ -187,7 +223,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <div class="mode setup-card" data-reveal style="--d:0.18s">
           <span class="setup-tag">Posição D</span>
           <strong>Close com céu</strong>
-          <p><b>Lentes:</b> Lente fechada, câmera um pouco abaixo dos olhos, céu azul de fundo.</p>
+          <p><b>Quadro:</b> Mais fechado, câmera um pouco abaixo dos olhos, céu azul de fundo.</p>
           <p><b>Posição:</b> Energia alta, frases curtas. As contagens saem em sequência, quase sem parar.</p>
           <p><b>Sol:</b> Céu limpo atrás, sol de lado. Rebatedor obrigatório.</p>
           <p class="setup-list"><b>Chamadas:</b> 09, 10, 11, 12, 13, 14</p>
@@ -199,7 +235,7 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
   <!-- SOL -->
   <section class="wrap sec">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">04 · Solzão</span>
+      <span class="eyebrow">05 · Solzão</span>
       <h2 class="h2">Sol da manhã a favor.</h2>
       <p class="lead">Às 8h o sol ainda está baixo e lateral: é a melhor luz do dia. Quanto mais cedo começar a posição D, mais bonito o céu.</p>
     </div>
@@ -217,9 +253,10 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
   <section class="light rounded-top" id="falas">
     <div class="wrap sec">
       <div class="section-head" data-reveal>
-        <span class="eyebrow">05 · Falas por posição</span>
+        <span class="eyebrow">07 · Roteiros</span>
         <h2 class="h2">Linhas curtas. Uma por take.</h2>
-        <p class="lead">Simplifiquei o texto do cliente sem tirar nenhuma informação essencial: datas, Nego Quirido, Chef Piero, atrações e CTA.</p>
+        <p class="lead">Simplifiquei o texto do cliente sem tirar nenhuma informação essencial. Em cada roteiro: quem grava e se já foi gravado.</p>
+        <p class="filter-note" id="filter-note" hidden></p>
         <div class="jump"><a class="chip" href="#setup-a">Posição A · Frontal</a><a class="chip" href="#setup-b">Posição B · 3/4 de lado</a><a class="chip" href="#setup-c">Posição C · Caminhando</a><a class="chip" href="#setup-d">Posição D · Close com céu</a></div>
       </div>
     <div class="setup-block" id="setup-a">
@@ -229,25 +266,45 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <p>5 chamadas · VP, 02, 04, 5.1, 08</p>
       </div>
       <div class="ch-grid">
-        <article class="ch" id="ch-VP">
+        <article class="ch" id="ch-VP" data-code="VP" data-pos="A">
           <header><span class="ch-cod">VP</span><h3>Vídeo principal · apresentação do camarote</h3><span class="ch-set">Posição A</span></header>
-          <ol class="falas"><li><span class="lc">VP·1</span>Se tu ama o Carnaval de Floripa, presta atenção!<em class="fx">+ fechado</em></li><li><span class="lc">VP·2</span>Dias 5 e 6 de fevereiro, tem Se Tu Dix na Nego Quirido.</li><li><span class="lc">VP·3</span>Os desfiles de pertinho, com conforto e muita energia.</li><li><span class="lc">VP·4</span>E em 2027 vem ainda maior!</li><li><span class="lc">VP·5</span>Quase 80 metros de frisa.</li><li><span class="lc">VP·6</span>Mais de 2 mil metros quadrados de área coberta.</li><li><span class="lc">VP·7</span>Espaços amplos e ativações de marcas.</li><li><span class="lc">VP·8</span>Tudo all inclusive: open bar premium…</li><li><span class="lc">VP·9</span>…e open food do Chef Piero, do Dom Piero.</li><li><span class="lc">VP·10</span>DJs nos intervalos e shows pra fechar a noite.</li><li><span class="lc">VP·11</span>Na sexta: DJ Tutu e Em Cima da Hora.</li><li><span class="lc">VP·12</span>No sábado: DJ Sarkis e APG.</li><li><span class="lc">VP·13</span>Vem viver o Carnaval do jeito Se Tu Dix!</li><li class="cta-line"><span class="lc">VP·14</span>Ingressos à venda: garante teu lugar no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="VP" aria-label="Quem grava a chamada VP"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="VP"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">VP·1</span>Se tu ama o Carnaval de Floripa, presta atenção!</li><li><span class="lc">VP·2</span>Dias 5 e 6 de fevereiro, tem Se Tu Dix na Nego Quirido.</li><li><span class="lc">VP·3</span>Os desfiles de pertinho, com conforto e muita energia.</li><li><span class="lc">VP·4</span>E em 2027 vem ainda maior!</li><li><span class="lc">VP·5</span>Quase 80 metros de frisa.</li><li><span class="lc">VP·6</span>Mais de 2 mil metros quadrados de área coberta.</li><li><span class="lc">VP·7</span>Espaços amplos e ativações de marcas.</li><li><span class="lc">VP·8</span>Tudo all inclusive: open bar premium…</li><li><span class="lc">VP·9</span>…e open food do Chef Piero, do Dom Piero.</li><li><span class="lc">VP·10</span>DJs nos intervalos e shows pra fechar a noite.</li><li><span class="lc">VP·11</span>Na sexta: DJ Tutu e Em Cima da Hora.</li><li><span class="lc">VP·12</span>No sábado: DJ Sarkis e APG.</li><li><span class="lc">VP·13</span>Vem viver o Carnaval do jeito Se Tu Dix!</li><li class="cta-line"><span class="lc">VP·14</span>Ingressos à venda: garante teu lugar no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-02">
+        <article class="ch" id="ch-02" data-code="02" data-pos="A">
           <header><span class="ch-cod">02</span><h3>Estrutura e novidades</h3><span class="ch-set">Posição A</span></header>
-          <ol class="falas"><li><span class="lc">02·1</span>O Se Tu Dix 2027 vem maior!<em class="fx">+ fechado</em></li><li><span class="lc">02·2</span>Quase 80 metros de frisa.</li><li><span class="lc">02·3</span>Mais de 2 mil metros quadrados de área coberta.</li><li><span class="lc">02·4</span>Espaços amplos e ativações de marcas.</li><li><span class="lc">02·5</span>Tudo pra viver os desfiles ainda melhor.</li><li class="cta-line"><span class="lc">02·6</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="02" aria-label="Quem grava a chamada 02"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="02"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">02·1</span>O Se Tu Dix 2027 vem maior!</li><li><span class="lc">02·2</span>Quase 80 metros de frisa.</li><li><span class="lc">02·3</span>Mais de 2 mil metros quadrados de área coberta.</li><li><span class="lc">02·4</span>Espaços amplos e ativações de marcas.</li><li><span class="lc">02·5</span>Tudo pra viver os desfiles ainda melhor.</li><li class="cta-line"><span class="lc">02·6</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-04">
+        <article class="ch" id="ch-04" data-code="04" data-pos="A">
           <header><span class="ch-cod">04</span><h3>All inclusive e conforto</h3><span class="ch-set">Posição A</span></header>
-          <ol class="falas"><li><span class="lc">04·1</span>Imagina os desfiles de pertinho…<em class="fx">+ fechado</em></li><li><span class="lc">04·2</span>…com conforto e open bar premium…</li><li><span class="lc">04·3</span>…e open food a noite toda.</li><li><span class="lc">04·4</span>No Se Tu Dix, é do começo ao fim!</li><li class="cta-line"><span class="lc">04·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="04" aria-label="Quem grava a chamada 04"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="04"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">04·1</span>Imagina os desfiles de pertinho…</li><li><span class="lc">04·2</span>…com conforto e open bar premium…</li><li><span class="lc">04·3</span>…e open food a noite toda.</li><li><span class="lc">04·4</span>No Se Tu Dix, é do começo ao fim!</li><li class="cta-line"><span class="lc">04·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-5-1">
+        <article class="ch" id="ch-5-1" data-code="5.1" data-pos="A">
           <header><span class="ch-cod">5.1</span><h3>O melhor camarote da avenida</h3><span class="ch-set">Posição A</span></header>
-          <ol class="falas"><li><span class="lc">5.1·1</span>O melhor camarote da avenida entrega tudo:<em class="fx">+ fechado</em></li><li><span class="lc">5.1·2</span>vista pros desfiles, estrutura ampla…</li><li><span class="lc">5.1·3</span>…open bar premium…</li><li><span class="lc">5.1·4</span>…e open food do churrasco ao hambúrguer!</li><li><span class="lc">5.1·5</span>Se Tu Dix 2027.</li><li class="cta-line"><span class="lc">5.1·6</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="5.1" aria-label="Quem grava a chamada 5.1"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="5.1"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">5.1·1</span>O melhor camarote da avenida entrega tudo:</li><li><span class="lc">5.1·2</span>vista pros desfiles, estrutura ampla…</li><li><span class="lc">5.1·3</span>…open bar premium…</li><li><span class="lc">5.1·4</span>…e open food do churrasco ao hambúrguer!</li><li><span class="lc">5.1·5</span>Se Tu Dix 2027.</li><li class="cta-line"><span class="lc">5.1·6</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-08">
+        <article class="ch" id="ch-08" data-code="08" data-pos="A">
           <header><span class="ch-cod">08</span><h3>Acesso ao camarote</h3><span class="ch-set">Posição A</span></header>
-          <ol class="falas"><li><span class="lc">08·1</span>Vai pro Se Tu Dix? Salva essa dica!<em class="fx">+ fechado</em></li><li><span class="lc">08·2</span>Pra entrar no camarote…</li><li><span class="lc">08·3</span>…dá a volta na passarela…</li><li><span class="lc">08·4</span>…e entra pelo bolsão, em direção ao retorno.</li><li><span class="lc">08·5</span>Ainda não tem ingresso?</li><li class="cta-line"><span class="lc">08·6</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="08" aria-label="Quem grava a chamada 08"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="08"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">08·1</span>Vai pro Se Tu Dix? Salva essa dica!</li><li><span class="lc">08·2</span>Pra entrar no camarote…</li><li><span class="lc">08·3</span>…dá a volta na passarela…</li><li><span class="lc">08·4</span>…e entra pelo bolsão, em direção ao retorno.</li><li><span class="lc">08·5</span>Ainda não tem ingresso?</li><li class="cta-line"><span class="lc">08·6</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
       </div>
     </div>
@@ -258,21 +315,37 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <p>4 chamadas · 01, 1.1, 1.2, 1.3</p>
       </div>
       <div class="ch-grid">
-        <article class="ch" id="ch-01">
+        <article class="ch" id="ch-01" data-code="01" data-pos="B">
           <header><span class="ch-cod">01</span><h3>Gastronomia · menu completo</h3><span class="ch-set">Posição B</span></header>
-          <ol class="falas"><li><span class="lc">01·1</span>O open food do Se Tu Dix tá daqueles!<em class="fx">+ fechado</em></li><li><span class="lc">01·2</span>Menu do Chef Piero, do Dom Piero.</li><li><span class="lc">01·3</span>Ilha de frios, massas e risoto…</li><li><span class="lc">01·4</span>…maminha e fraldinha defumadas…</li><li><span class="lc">01·5</span>…e hambúrguer na madrugada!</li><li class="cta-line"><span class="lc">01·6</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="01" aria-label="Quem grava a chamada 01"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="01"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">01·1</span>O open food do Se Tu Dix tá daqueles!</li><li><span class="lc">01·2</span>Menu do Chef Piero, do Dom Piero.</li><li><span class="lc">01·3</span>Ilha de frios, massas e risoto…</li><li><span class="lc">01·4</span>…maminha e fraldinha defumadas…</li><li><span class="lc">01·5</span>…e hambúrguer na madrugada!</li><li class="cta-line"><span class="lc">01·6</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-1-1">
+        <article class="ch" id="ch-1-1" data-code="1.1" data-pos="B">
           <header><span class="ch-cod">1.1</span><h3>Gastronomia · churrasco</h3><span class="ch-set">Posição B</span></header>
-          <ol class="falas"><li><span class="lc">1.1·1</span>Foi aqui que pediram churrasco?<em class="fx">+ fechado</em></li><li><span class="lc">1.1·2</span>Carnaval, bebida gelada e carne defumada…</li><li><span class="lc">1.1·3</span>No Se Tu Dix tem!</li><li><span class="lc">1.1·4</span>E é só uma parte do open food do Chef Piero.</li><li class="cta-line"><span class="lc">1.1·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="1.1" aria-label="Quem grava a chamada 1.1"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="1.1"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">1.1·1</span>Foi aqui que pediram churrasco?</li><li><span class="lc">1.1·2</span>Carnaval, bebida gelada e carne defumada…</li><li><span class="lc">1.1·3</span>No Se Tu Dix tem!</li><li><span class="lc">1.1·4</span>E é só uma parte do open food do Chef Piero.</li><li class="cta-line"><span class="lc">1.1·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-1-2">
+        <article class="ch" id="ch-1-2" data-code="1.2" data-pos="B">
           <header><span class="ch-cod">1.2</span><h3>Gastronomia · open food completo</h3><span class="ch-set">Posição B</span></header>
-          <ol class="falas"><li><span class="lc">1.2·1</span>Carnaval bom é só pensar em curtir.<em class="fx">+ fechado</em></li><li><span class="lc">1.2·2</span>No Se Tu Dix, o open food vai a noite toda:</li><li><span class="lc">1.2·3</span>frios, churrasco, massas, risoto…</li><li><span class="lc">1.2·4</span>…e hambúrguer na madrugada!</li><li class="cta-line"><span class="lc">1.2·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="1.2" aria-label="Quem grava a chamada 1.2"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="1.2"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">1.2·1</span>Carnaval bom é só pensar em curtir.</li><li><span class="lc">1.2·2</span>No Se Tu Dix, o open food vai a noite toda:</li><li><span class="lc">1.2·3</span>frios, churrasco, massas, risoto…</li><li><span class="lc">1.2·4</span>…e hambúrguer na madrugada!</li><li class="cta-line"><span class="lc">1.2·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-1-3">
+        <article class="ch" id="ch-1-3" data-code="1.3" data-pos="B">
           <header><span class="ch-cod">1.3</span><h3>Gastronomia · hambúrguer na madrugada</h3><span class="ch-set">Posição B</span></header>
-          <ol class="falas"><li><span class="lc">1.3·1</span>Foi aqui que pediram churrasco? (mesmo take da 1.1)<em class="fx">+ fechado</em></li><li><span class="lc">1.3·2</span>Carne defumada a festa toda…</li><li><span class="lc">1.3·3</span>…e, de madrugada, hambúrguer na brasa!</li><li><span class="lc">1.3·4</span>Open food do Chef Piero, do Dom Piero.</li><li class="cta-line"><span class="lc">1.3·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="1.3" aria-label="Quem grava a chamada 1.3"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="1.3"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">1.3·1</span>Foi aqui que pediram churrasco? (mesmo take da 1.1)</li><li><span class="lc">1.3·2</span>Carne defumada a festa toda…</li><li><span class="lc">1.3·3</span>…e, de madrugada, hambúrguer na brasa!</li><li><span class="lc">1.3·4</span>Open food do Chef Piero, do Dom Piero.</li><li class="cta-line"><span class="lc">1.3·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
       </div>
     </div>
@@ -283,21 +356,37 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <p>4 chamadas · 03, 05, 06, 07</p>
       </div>
       <div class="ch-grid">
-        <article class="ch" id="ch-03">
+        <article class="ch" id="ch-03" data-code="03" data-pos="C">
           <header><span class="ch-cod">03</span><h3>O camarote mais manezinho</h3><span class="ch-set">Posição C</span></header>
-          <ol class="falas"><li><span class="lc">03·1</span>O samba da nossa avenida…<em class="fx">+ fechado</em></li><li><span class="lc">03·2</span>…o jeito de Floripa de receber bem…</li><li><span class="lc">03·3</span>Esse é o Se Tu Dix!</li><li><span class="lc">03·4</span>O camarote mais manezinho da Nego Quirido!</li><li class="cta-line"><span class="lc">03·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="03" aria-label="Quem grava a chamada 03"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="03"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">03·1</span>O samba da nossa avenida…</li><li><span class="lc">03·2</span>…o jeito de Floripa de receber bem…</li><li><span class="lc">03·3</span>Esse é o Se Tu Dix!</li><li><span class="lc">03·4</span>O camarote mais manezinho da Nego Quirido!</li><li class="cta-line"><span class="lc">03·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-05">
+        <article class="ch" id="ch-05" data-code="05" data-pos="C">
           <header><span class="ch-cod">05</span><h3>Do jeito manezinho de ser feliz</h3><span class="ch-set">Posição C</span></header>
-          <ol class="falas"><li><span class="lc">05·1</span>Pra mim, Carnaval bom tem samba e gente feliz.<em class="fx">+ fechado</em></li><li><span class="lc">05·2</span>E aquela vontade da noite não acabar.</li><li><span class="lc">05·3</span>O Se Tu Dix junta tudo isso…</li><li><span class="lc">05·4</span>…do nosso jeito de ser feliz!</li><li class="cta-line"><span class="lc">05·5</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="05" aria-label="Quem grava a chamada 05"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="05"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">05·1</span>Pra mim, Carnaval bom tem samba e gente feliz.</li><li><span class="lc">05·2</span>E aquela vontade da noite não acabar.</li><li><span class="lc">05·3</span>O Se Tu Dix junta tudo isso…</li><li><span class="lc">05·4</span>…do nosso jeito de ser feliz!</li><li class="cta-line"><span class="lc">05·5</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-06">
+        <article class="ch" id="ch-06" data-code="06" data-pos="C">
           <header><span class="ch-cod">06</span><h3>Mudança de lote · modelo 1</h3><span class="ch-set">Posição C</span></header>
-          <ol class="falas"><li><span class="lc">06·1</span>Ó, fica ligado: o lote vai mudar!<em class="fx">+ fechado</em></li><li><span class="lc">06·2</span>Já sabe que vai pro Se Tu Dix?</li><li><span class="lc">06·3</span>Garante agora, no valor atual!</li><li class="cta-line"><span class="lc">06·4</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="06" aria-label="Quem grava a chamada 06"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="06"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">06·1</span>Ó, fica ligado: o lote vai mudar!</li><li><span class="lc">06·2</span>Já sabe que vai pro Se Tu Dix?</li><li><span class="lc">06·3</span>Garante agora, no valor atual!</li><li class="cta-line"><span class="lc">06·4</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-07">
+        <article class="ch" id="ch-07" data-code="07" data-pos="C">
           <header><span class="ch-cod">07</span><h3>Mudança de lote · modelo 2</h3><span class="ch-set">Posição C</span></header>
-          <ol class="falas"><li><span class="lc">07·1</span>Passando pra lembrar: o lote vai virar!<em class="fx">+ fechado</em></li><li><span class="lc">07·2</span>Se o Se Tu Dix tá nos teus planos…</li><li><span class="lc">07·3</span>…resolve teu ingresso agora!</li><li class="cta-line"><span class="lc">07·4</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="07" aria-label="Quem grava a chamada 07"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="07"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">07·1</span>Passando pra lembrar: o lote vai virar!</li><li><span class="lc">07·2</span>Se o Se Tu Dix tá nos teus planos…</li><li><span class="lc">07·3</span>…resolve teu ingresso agora!</li><li class="cta-line"><span class="lc">07·4</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
       </div>
     </div>
@@ -308,29 +397,53 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
         <p>6 chamadas · 09, 10, 11, 12, 13, 14</p>
       </div>
       <div class="ch-grid">
-        <article class="ch" id="ch-09">
+        <article class="ch" id="ch-09" data-code="09" data-pos="D">
           <header><span class="ch-cod">09</span><h3>Últimos ingressos</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">09·1</span>Fica ligado: são os últimos ingressos!<em class="fx">+ fechado</em></li><li><span class="lc">09·2</span>Dias 5 e 6 de fevereiro, na Nego Quirido.</li><li class="cta-line"><span class="lc">09·3</span>Corre no link da bio e garante o teu!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="09" aria-label="Quem grava a chamada 09"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="09"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">09·1</span>Fica ligado: são os últimos ingressos!</li><li><span class="lc">09·2</span>Dias 5 e 6 de fevereiro, na Nego Quirido.</li><li class="cta-line"><span class="lc">09·3</span>Corre no link da bio e garante o teu!</li></ol>
         </article>
-        <article class="ch" id="ch-10">
+        <article class="ch" id="ch-10" data-code="10" data-pos="D">
           <header><span class="ch-cod">10</span><h3>Faltam menos de 30 dias</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">10·1</span>Faltam menos de 30 dias pro Se Tu Dix!<em class="fx">+ fechado</em></li><li><span class="lc">10·2</span>Já dá pra ouvir a bateria chegando.</li><li><span class="lc">10·3</span>Fevereiro tá logo ali!</li><li class="cta-line"><span class="lc">10·4</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="10" aria-label="Quem grava a chamada 10"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="10"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">10·1</span>Faltam menos de 30 dias pro Se Tu Dix!</li><li><span class="lc">10·2</span>Já dá pra ouvir a bateria chegando.</li><li><span class="lc">10·3</span>Fevereiro tá logo ali!</li><li class="cta-line"><span class="lc">10·4</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-11">
+        <article class="ch" id="ch-11" data-code="11" data-pos="D">
           <header><span class="ch-cod">11</span><h3>Faltam menos de 20 dias</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">11·1</span>Menos de 20 dias pro Se Tu Dix!<em class="fx">+ fechado</em></li><li><span class="lc">11·2</span>Já quero ver cada escola passar!</li><li class="cta-line"><span class="lc">11·3</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="11" aria-label="Quem grava a chamada 11"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="11"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">11·1</span>Menos de 20 dias pro Se Tu Dix!</li><li><span class="lc">11·2</span>Já quero ver cada escola passar!</li><li class="cta-line"><span class="lc">11·3</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-12">
+        <article class="ch" id="ch-12" data-code="12" data-pos="D">
           <header><span class="ch-cod">12</span><h3>Faltam menos de 15 dias</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">12·1</span>Faltam menos de 15 dias pro Se Tu Dix!<em class="fx">+ fechado</em></li><li><span class="lc">12·2</span>Já escolheu quem vai contigo?</li><li class="cta-line"><span class="lc">12·3</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="12" aria-label="Quem grava a chamada 12"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="12"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">12·1</span>Faltam menos de 15 dias pro Se Tu Dix!</li><li><span class="lc">12·2</span>Já escolheu quem vai contigo?</li><li class="cta-line"><span class="lc">12·3</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-13">
+        <article class="ch" id="ch-13" data-code="13" data-pos="D">
           <header><span class="ch-cod">13</span><h3>Faltam menos de 10 dias</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">13·1</span>Menos de 10 dias!<em class="fx">+ fechado</em></li><li><span class="lc">13·2</span>Daqui a pouco é samba de pertinho na Nego Quirido!</li><li class="cta-line"><span class="lc">13·3</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="13" aria-label="Quem grava a chamada 13"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="13"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">13·1</span>Menos de 10 dias!</li><li><span class="lc">13·2</span>Daqui a pouco é samba de pertinho na Nego Quirido!</li><li class="cta-line"><span class="lc">13·3</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
-        <article class="ch" id="ch-14">
+        <article class="ch" id="ch-14" data-code="14" data-pos="D">
           <header><span class="ch-cod">14</span><h3>É essa semana!</h3><span class="ch-set">Posição D</span></header>
-          <ol class="falas"><li><span class="lc">14·1</span>É essa semana!<em class="fx">+ fechado</em></li><li><span class="lc">14·2</span>Dias 5 e 6 de fevereiro…</li><li><span class="lc">14·3</span>…o Se Tu Dix te espera!</li><li class="cta-line"><span class="lc">14·4</span>As vendas estão abertas: garante teu ingresso no link da bio!<em class="fx">+ fechado</em></li></ol>
+          <div class="ch-ctl">
+            <label class="who"><span>Quem grava</span><select data-assign="14" aria-label="Quem grava a chamada 14"><option value="">Ninguém ainda</option></select></label>
+            <label class="okd"><input type="checkbox" data-mark="14"> Gravado</label>
+          </div>
+          <ol class="falas"><li><span class="lc">14·1</span>É essa semana!</li><li><span class="lc">14·2</span>Dias 5 e 6 de fevereiro…</li><li><span class="lc">14·3</span>…o Se Tu Dix te espera!</li><li class="cta-line"><span class="lc">14·4</span>As vendas estão abertas: garante teu ingresso no link da bio!</li></ol>
         </article>
       </div>
     </div>
@@ -340,22 +453,23 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
   <!-- EDIÇÃO -->
   <section class="wrap sec" id="edicao">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">06 · Pra edição</span>
-      <h2 class="h2">Gravar já organizando.</h2>
-      <p class="lead">Gravar por posição economiza tempo no set, mas embaralha a ordem dos arquivos. Esses quatro hábitos resolvem isso na timeline.</p>
+      <span class="eyebrow">06 · Lente e edição</span>
+      <h2 class="h2">Aberto no set, fechado no corte.</h2>
+      <p class="lead">Gravando por pessoa, os arquivos já chegam separados. Esses hábitos deixam a timeline pronta pra montar.</p>
     </div>
     <ol class="method" data-reveal>
-      <li><strong>Claquete falada</strong><p>Antes de cada chamada, alguém fala perto do microfone: “Nome do influenciador, chamada 1.1”. Leva dois segundos.</p></li>
-      <li><strong>Código de cada linha</strong><p>Toda linha tem código (ex.: 1.1·2). Se precisar repetir, fala o código antes. Na edição, é só buscar na transcrição.</p></li>
-      <li><strong>O último take é o bom</strong><p>Errou? Fala “de novo” e repete. Regra do dia: o último take de cada linha é o que vale.</p></li>
-      <li><strong>Um cartão por influenciador</strong><p>Se der, troca o cartão (ou cria uma pasta) a cada influenciador. A importação já sai separada por pessoa.</p></li>
+      <li><strong>Uma lente, plano fechado no corte</strong><p>Grava um pouco mais aberto, em 4K vertical. Entregando em 1080, dá pra fechar até 2x na edição sem perder qualidade. Alterna aberto e fechado entre os trechos e a dinâmica aparece sem trocar lente.</p></li>
+      <li><strong>Claquete falada</strong><p>Antes de cada roteiro, alguém fala perto do microfone: “Camila, roteiro 1.1”. Leva dois segundos.</p></li>
+      <li><strong>O último take é o bom</strong><p>Errou? Fala “de novo” e repete. Regra do dia: o último take de cada linha é o que vale. Toda linha tem código (ex.: 1.1·2) pra achar na transcrição.</p></li>
+      <li><strong>Uma pasta por pessoa</strong><p>Na importação, cada influenciador numa pasta. Os roteiros já estão na ordem da lista da pessoa.</p></li>
+      <li><strong>Backup livre, só se sobrar tempo</strong><p>O take com as próprias palavras, pedido pelo cliente, fica como extra. O que garante a entrega é o roteirizado.</p></li>
     </ol>
   </section>
 
   <!-- CHECKLIST -->
   <section class="wrap sec" id="checklist">
     <div class="section-head" data-reveal>
-      <span class="eyebrow">07 · Checklist da equipe</span>
+      <span class="eyebrow">08 · Checklist da equipe</span>
       <h2 class="h2">Marcou, todo mundo vê.</h2>
     </div>
     <div class="ck-wrap" data-ck data-slug="se-tu-dix-2027-fah792"></div>
@@ -365,9 +479,67 @@ else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetW
 
 <footer class="footer">
   <span>© <span data-year>2026</span> 107 Studios</span>
-  <span>Atualizado em 17/12/2026 às 22h36</span>
+  <span>Atualizado em 17/12/2026 às 22h47</span>
   <a href="/" target="_blank" rel="noopener">107std.com</a>
 </footer>
-<script src="/assets/js/checklist.js?v=2" defer></script>
+
+<script>
+(()=>{
+const META={"VP": ["Vídeo principal · apresentação do camarote", "A"], "02": ["Estrutura e novidades", "A"], "04": ["All inclusive e conforto", "A"], "5.1": ["O melhor camarote da avenida", "A"], "08": ["Acesso ao camarote", "A"], "01": ["Gastronomia · menu completo", "B"], "1.1": ["Gastronomia · churrasco", "B"], "1.2": ["Gastronomia · open food completo", "B"], "1.3": ["Gastronomia · hambúrguer na madrugada", "B"], "03": ["O camarote mais manezinho", "C"], "05": ["Do jeito manezinho de ser feliz", "C"], "06": ["Mudança de lote · modelo 1", "C"], "07": ["Mudança de lote · modelo 2", "C"], "09": ["Últimos ingressos", "D"], "10": ["Faltam menos de 30 dias", "D"], "11": ["Faltam menos de 20 dias", "D"], "12": ["Faltam menos de 15 dias", "D"], "13": ["Faltam menos de 10 dias", "D"], "14": ["É essa semana!", "D"]};
+const ORDER=["VP", "02", "04", "5.1", "08", "01", "1.1", "1.2", "1.3", "03", "05", "06", "07", "09", "10", "11", "12", "13", "14"];
+let st=null,filter='';
+try{filter=localStorage.getItem('std-filtro')||''}catch(_){}
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ppl=()=>st.items.filter(i=>i.group===st.peopleGroup);
+const asg=c=>(st.assign&&st.assign[c])||{who:'',done:false};
+const send=b=>window.ck&&window.ck.send(b);
+function setFilter(f){filter=f;try{localStorage.setItem('std-filtro',f)}catch(_){}render()}
+function render(){
+  if(!st)return;
+  const people=ppl(),ids=new Set(people.map(p=>p.id));
+  if(filter&&filter!=='none'&&!ids.has(filter))filter='';
+  // controles dos roteiros
+  $$('.ch').forEach(card=>{
+    const c=card.dataset.code,a=asg(c),sel=$('select',card),chk=$('input[data-mark]',card);
+    if(document.activeElement!==sel){
+      sel.innerHTML='<option value="">Ninguém ainda</option>'+people.map(p=>`<option value="${esc(p.id)}">${esc(p.text)}</option>`).join('');
+      sel.value=ids.has(a.who)?a.who:'';
+    }
+    chk.checked=!!a.done;card.classList.toggle('is-done',!!a.done);
+    const who=ids.has(a.who)?a.who:'';
+    card.hidden=filter?(filter==='none'?who!=='':who!==filter):false;
+  });
+  $$('.setup-block').forEach(b=>b.hidden=$$('.ch',b).every(c=>c.hidden));
+  document.body.classList.toggle('filtering',!!filter);
+  const note=$('#filter-note');
+  if(filter){const name=filter==='none'?'sem pessoa':(people.find(p=>p.id===filter)||{}).text;
+    note.hidden=false;note.innerHTML=`Mostrando só os roteiros ${filter==='none'?'':'de'} <span>${esc(name)}</span><button type="button">Ver todos</button>`;
+    $('button',note).onclick=()=>setFilter('');}
+  else note.hidden=true;
+  // painel por pessoa
+  const of=id=>ORDER.filter(c=>(ids.has(asg(c).who)?asg(c).who:'')===id);
+  const loose=of('');
+  const chip=(id,label,n)=>`<button type="button" data-f="${esc(id)}" aria-pressed="${filter===id}">${esc(label)}<small>${n}</small></button>`;
+  const item=c=>`<li class="${asg(c).done?'done':''}"><a href="#ch-${c.replace('.','-')}"><b>${esc(c)}</b>${esc(META[c][0])}<i>Pos. ${META[c][1]}</i></a></li>`;
+  const card=(title,list,sub)=>`<div class="p-card"><h3>${esc(title)}</h3><p class="p-sub">${sub}</p>${list.length?`<ol>${list.map(item).join('')}</ol>`:'<p class="p-empty">Nenhum roteiro escalado ainda.</p>'}</div>`;
+  const subOf=list=>{const d=list.filter(c=>asg(c).done).length,pos=[...new Set(list.map(c=>META[c][1]))];return `${list.length} ${list.length===1?'roteiro':'roteiros'} · ${d} gravado${d===1?'':'s'}${pos.length?' · posições '+pos.join(', '):''}`};
+  let cards;
+  if(!people.length)cards='<p class="p-empty">Adiciona os nomes na seção 01 e escolhe “Quem grava” em cada roteiro.</p>';
+  else if(filter==='none')cards=card('Sem pessoa',loose,subOf(loose));
+  else if(filter){const p=people.find(x=>x.id===filter);cards=card(p.text,of(p.id),subOf(of(p.id)))}
+  else cards=people.map(p=>card(p.text,of(p.id),subOf(of(p.id)))).join('')+(loose.length?card('Sem pessoa',loose,subOf(loose)):'');
+  $('#people').innerHTML=`<div class="chips">${chip('','Todos',ORDER.length)}${people.map(p=>chip(p.id,p.text,of(p.id).length)).join('')}${chip('none','Sem pessoa',loose.length)}</div><div class="p-grid">${cards}</div>`;
+  $$('#people [data-f]').forEach(b=>b.onclick=()=>setFilter(b.dataset.f));
+}
+document.addEventListener('ck:data',e=>{st=e.detail;render()});
+document.addEventListener('change',e=>{
+  const t=e.target;
+  if(t.matches('select[data-assign]')){send({op:'assign',code:t.dataset.assign,who:t.value});t.blur()}
+  else if(t.matches('input[data-mark]')){t.closest('.ch').classList.toggle('is-done',t.checked);send({op:'mark',code:t.dataset.mark,done:t.checked})}
+});
+})();
+</script>
+<script src="/assets/js/checklist.js?v=3" defer></script>
 </body>
 </html>

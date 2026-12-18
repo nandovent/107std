@@ -13,7 +13,24 @@ async function read(path,ref){
 }
 function apply(state,body){
   if(body.op==='toggle'){const item=state.items.find(i=>i.id===body.id);if(item)item.done=Boolean(body.done)}
-  else if(body.op==='remove')state.items=state.items.filter(i=>i.id!==body.id);
+  else if(body.op==='remove'){
+    state.items=state.items.filter(i=>i.id!==body.id);
+    // quem saiu da lista deixa de estar escalado nos roteiros
+    if(state.assign)for(const k of Object.keys(state.assign))if(state.assign[k].who===body.id)state.assign[k].who='';
+  }
+  // roteiros com "quem grava" (opcional): state.codes lista os códigos válidos
+  else if(body.op==='assign'||body.op==='mark'){
+    const code=String(body.code||'');
+    if(!Array.isArray(state.codes)||!state.codes.includes(code))return false;
+    state.assign=state.assign||{};
+    const cur=state.assign[code]||{who:'',done:false};
+    if(body.op==='assign'){
+      const who=String(body.who||'');
+      if(who&&!state.items.some(i=>i.id===who&&i.group===state.peopleGroup))return false;
+      cur.who=who;
+    }else cur.done=Boolean(body.done);
+    state.assign[code]=cur;
+  }
   else if(body.op==='add'){
     const text=String(body.text||'').trim().slice(0,120);
     if(!text||!state.groups.includes(body.group)||state.items.length>=300)return false;

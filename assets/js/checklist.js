@@ -34,6 +34,7 @@ function render(data){
     }));
   });
   if(keep)document.querySelector('input[data-group="'+CSS.escape(keep)+'"]')?.focus();
+  document.dispatchEvent(new CustomEvent('ck:data',{detail:data}));
 }
 async function call(body){
   const r=await fetch(url,{method:body?'POST':'GET',cache:'no-store',headers:{'x-roteiro-senha':'107','content-type':'application/json'},body:body&&JSON.stringify(body)});
@@ -52,5 +53,6 @@ async function refresh(){
   if(document.activeElement&&document.activeElement.dataset&&document.activeElement.dataset.group&&document.activeElement.value)return;
   try{const data=await call();if(!pending){render(data);ok()}}catch(e){say('Sem conexão com o checklist.')}
 }
+window.ck={send};
 refresh();setInterval(refresh,10000);document.addEventListener('visibilitychange',refresh);
 })();
