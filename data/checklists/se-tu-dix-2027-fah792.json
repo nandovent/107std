@@ -194,6 +194,30 @@
    "group": "Equipamento",
    "text": "Água e protetor solar",
    "done": false
+  },
+  {
+   "id": "amxseablj0iu9h",
+   "group": "Influenciadores",
+   "text": "teste 1",
+   "done": false
+  },
+  {
+   "id": "amxseablj1x7qf",
+   "group": "Influenciadores",
+   "text": "teste 2",
+   "done": false
+  },
+  {
+   "id": "amxseablj2l71v",
+   "group": "Influenciadores",
+   "text": "teste 3",
+   "done": false
+  },
+  {
+   "id": "amxseablj3zl9r",
+   "group": "Influenciadores",
+   "text": "teste 4",
+   "done": false
   }
  ]
 }
