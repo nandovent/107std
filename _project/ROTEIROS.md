@@ -23,4 +23,6 @@
 - **Take livre** (influenciador com as próprias palavras) é só backup, se sobrar tempo; avisar o cliente quando ele pedir as duas tomadas.
 - **Resets:** “Limpar escala” (mantém elenco), “Recomeçar do zero” (tudo, menos feedbacks, pede digitar RESET), “Apagar feedbacks” (botão próprio).
 - **Fim do dia:** exportar as instruções de edição (.txt): vozes do VP com ✓/✕, roteiros por pessoa, o que falta, descartes e feedbacks do Yago.
+- **Nada sem pessoa:** aviso vermelho quando algum roteiro ou fala fica sem pessoa, com “Distribuir o que falta” (reparte só as pendências pra quem tem menos).
+- **Roteiro extra no set:** formulário no fim dos roteiros (nome, um trecho por linha, quem grava, CTA opcional); vira código X1, X2… com azul/vermelho por fala e entra na exportação.
 - **Layout pensado pro celular** (é o que vai pro set).
