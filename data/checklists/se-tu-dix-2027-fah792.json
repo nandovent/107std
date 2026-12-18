@@ -1,0 +1,105 @@
+{
+ "groups": [
+  "Influenciadores",
+  "Equipamento",
+  "Feedbacks"
+ ],
+ "placeholders": {
+  "Influenciadores": "Nome de quem grava",
+  "Equipamento": "+ Adicionar item",
+  "Feedbacks": "Anotar feedback (o que melhorar)"
+ },
+ "peopleGroup": "Influenciadores",
+ "codes": [
+  "VP",
+  "02",
+  "04",
+  "5.1",
+  "08",
+  "01",
+  "1.1",
+  "1.2",
+  "1.3",
+  "03",
+  "05",
+  "06",
+  "07",
+  "09",
+  "10",
+  "11",
+  "12",
+  "13",
+  "14",
+  "VP·1",
+  "VP·2",
+  "VP·3",
+  "VP·4",
+  "VP·5",
+  "VP·6",
+  "VP·7",
+  "VP·8",
+  "VP·9",
+  "VP·10",
+  "VP·11",
+  "VP·12",
+  "VP·13",
+  "VP·14"
+ ],
+ "assign": {},
+ "items": [
+  {
+   "id": "i1",
+   "group": "Equipamento",
+   "text": "GH7 + Olympus 12-40mm",
+   "done": false
+  },
+  {
+   "id": "i2",
+   "group": "Equipamento",
+   "text": "Filtro ND",
+   "done": false
+  },
+  {
+   "id": "i3",
+   "group": "Equipamento",
+   "text": "Tripé",
+   "done": false
+  },
+  {
+   "id": "i4",
+   "group": "Equipamento",
+   "text": "Lapela sem fio com pelúcia",
+   "done": false
+  },
+  {
+   "id": "i5",
+   "group": "Equipamento",
+   "text": "Rebatedor (e alguém pra segurar)",
+   "done": false
+  },
+  {
+   "id": "i6",
+   "group": "Equipamento",
+   "text": "Baterias e cartões extras",
+   "done": false
+  },
+  {
+   "id": "i7",
+   "group": "Equipamento",
+   "text": "Celular com esta página aberta pra ler as falas",
+   "done": false
+  },
+  {
+   "id": "i8",
+   "group": "Equipamento",
+   "text": "Água e protetor solar",
+   "done": false
+  },
+  {
+   "id": "amxscixkxy0y8",
+   "group": "Influenciadores",
+   "text": "camila, bonito, bonita, yago, nando, ph",
+   "done": false
+  }
+ ]
+}
