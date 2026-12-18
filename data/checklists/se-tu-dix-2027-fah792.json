@@ -67,19 +67,19 @@
    "done": false
   },
   "02": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "04": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "5.1": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "08": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "01": {
@@ -135,7 +135,7 @@
    "done": false
   },
   "VP·5": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "VP·6": {
@@ -143,7 +143,7 @@
    "done": false
   },
   "VP·7": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   },
   "VP·8": {
@@ -171,7 +171,7 @@
    "done": false
   },
   "VP·14": {
-   "who": "amxsckkk3btde",
+   "who": "",
    "done": false
   }
  },
@@ -234,12 +234,6 @@
    "id": "amxsckgr92u4t",
    "group": "Influenciadores",
    "text": "yago",
-   "done": false
-  },
-  {
-   "id": "amxsckkk3btde",
-   "group": "Influenciadores",
-   "text": "nando",
    "done": false
   }
  ],
