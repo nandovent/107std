@@ -91,6 +91,7 @@ tit = cfg['titulo']
 title_html = '<h1 class="title" aria-label="' + e(' '.join(tit)) + '">' + ''.join(
     f'<span class="line{" accent" if i==len(tit)-1 else ""}"><span style="--i:{i}">{e(t)}</span></span>' for i, t in enumerate(tit)) + '</h1>'
 fatos = ''.join(f'<div class="fact"><small>{e(a)}</small><b>{e(b)}</b></div>' for a, b in cfg.get('fatos', []))
+orig = f'<a class="btn ghost" href="{e(cfg["original"])}" target="_blank" rel="noopener">Roteiro original do cliente ↗</a>' if cfg.get('original') else ''
 mapa = f'<p data-reveal style="--d:.65s"><a class="drive-ext" href="https://www.google.com/maps/search/?api=1&amp;query={e(cfg["mapa"].replace(" ", "+"))}" target="_blank" rel="noopener">Abrir no Google Maps ↗</a></p>' if cfg.get('mapa') else ''
 
 cap = {'slug': SLUG, 'peopleGroup': ELENCO, 'feedbackGroup': FEEDBACK, 'ordem': ORDEM,
@@ -152,6 +153,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
     <p class="lead" data-reveal style="--d:.5s">{e(cfg.get('lead', ''))}</p>
     <div class="facts four" data-reveal style="--d:.6s">{fatos}</div>
     {mapa}
+    {f'<div class="cast-actions" data-reveal style="--d:.68s">{orig}</div>' if orig else ''}
     <p class="updated" data-reveal style="--d:.7s">Última atualização: {ATUALIZADO} (horário de Brasília)</p>
   </section>
 
@@ -244,6 +246,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
         <h2 class="h2">Linhas curtas. Uma por take.</h2>
         <p class="lead">Toca no círculo de cada fala quando ela estiver gravada. O “Gravado” do roteiro marca todas de uma vez.</p>
         <p class="filter-note" id="filter-note" hidden></p>
+        {f'<div class="cast-actions">{orig}</div>' if orig else ''}
         <div class="jump">{''.join(f'<a class="chip" href="#setup-{p[0].lower()}">Posição {e(p[0])} · {e(p[1])}</a>' for p in POS if any(r['pos']==p[0] for r in ROT))}</div>
       </div>{''.join(bloco(p) for p in POS)}
     </div>

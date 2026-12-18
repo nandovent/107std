@@ -6,7 +6,7 @@
  ],
  "nome": "Se Tu Dix 2027",
  "eyebrow": "Captação · Influenciadores · Ordem do dia",
- "lead": "Camarote Se Tu Dix, 5 e 6 de fevereiro. Um vídeo principal e 18 chamadas para stories e anúncios. Cada influenciador grava os seus roteiros de uma vez, com falas em trechos curtos.",
+ "lead": "Camarote Se Tu Dix, 5 e 6 de fevereiro. Um vídeo principal e 18 chamadas para stories e anúncios. Todo o texto do cliente, quebrado em trechos curtos pra repetir fácil. Cada influenciador grava os seus roteiros de uma vez.",
  "fatos": [
   [
    "Gravação",
@@ -151,20 +151,26 @@
    "nome": "Vídeo principal · apresentação do camarote",
    "pos": "A",
    "linhas": [
-    "Se tu ama o Carnaval de Floripa, presta atenção!",
-    "Dias 5 e 6 de fevereiro, tem Se Tu Dix na Nego Quirido.",
-    "Os desfiles de pertinho, com conforto e muita energia.",
-    "E em 2027 vem ainda maior!",
-    "Quase 80 metros de frisa.",
-    "Mais de 2 mil metros quadrados de área coberta.",
-    "Espaços amplos e ativações de marcas.",
-    "Tudo all inclusive: open bar premium…",
-    "…e open food do Chef Piero, do Dom Piero.",
-    "DJs nos intervalos e shows pra fechar a noite.",
+    "Se tu ama o Carnaval de Floripa, presta atenção nisso aqui!",
+    "Dias 5 e 6 de fevereiro, o Camarote Se Tu Dix te espera na Nego Quirido…",
+    "…pra viver os desfiles de pertinho, com conforto…",
+    "…e aquela energia que só a nossa avenida tem!",
+    "E em 2027, a experiência vem ainda maior:",
+    "são quase 80 metros de frisa…",
+    "…mais de 2 mil metros quadrados de área coberta…",
+    "…espaços amplos e ativações de marcas.",
+    "Uma estrutura preparada pra te receber ainda melhor!",
+    "E tudo isso all inclusive:",
+    "open bar premium e um open food preparado pelo Chef Piero, do Dom Piero…",
+    "…pra acompanhar a festa ao longo da noite.",
+    "E tem mais: DJs nos intervalos dos desfiles…",
+    "…e shows pra encerrar cada noite.",
     "Na sexta: DJ Tutu e Em Cima da Hora.",
     "No sábado: DJ Sarkis e APG.",
-    "Vem viver o Carnaval do jeito Se Tu Dix!",
-    "Ingressos à venda: garante teu lugar no link da bio!"
+    "Tu acompanha os desfiles, aproveita cada momento no camarote…",
+    "…e vive os dois dias do jeito Se Tu Dix de curtir!",
+    "Os ingressos já estão à venda.",
+    "Garante teu lugar no Se Tu Dix 2027 pelo link da bio!"
    ],
    "cta": false,
    "vozes": true
@@ -175,10 +181,10 @@
    "pos": "A",
    "linhas": [
     "O Se Tu Dix 2027 vem maior!",
-    "Quase 80 metros de frisa.",
-    "Mais de 2 mil metros quadrados de área coberta.",
-    "Espaços amplos e ativações de marcas.",
-    "Tudo pra viver os desfiles ainda melhor."
+    "São quase 80 metros de frisa…",
+    "…mais de 2 mil metros quadrados de área coberta…",
+    "…espaços amplos e ativações de marcas.",
+    "Tudo pensado pra gente viver os desfiles ainda melhor!"
    ],
    "cta": true
   },
@@ -187,10 +193,10 @@
    "nome": "All inclusive e conforto",
    "pos": "A",
    "linhas": [
-    "Imagina os desfiles de pertinho…",
-    "…com conforto e open bar premium…",
-    "…e open food a noite toda.",
-    "No Se Tu Dix, é do começo ao fim!"
+    "Imagina acompanhar os desfiles de pertinho…",
+    "…com conforto, open bar premium…",
+    "…e um open food caprichado ao longo da noite.",
+    "No Se Tu Dix, tu aproveita o Carnaval do começo ao fim!"
    ],
    "cta": true
   },
@@ -199,11 +205,11 @@
    "nome": "O melhor camarote da avenida",
    "pos": "A",
    "linhas": [
-    "O melhor camarote da avenida entrega tudo:",
+    "O melhor camarote da avenida tem que entregar a experiência inteira:",
     "vista pros desfiles, estrutura ampla…",
     "…open bar premium…",
-    "…e open food do churrasco ao hambúrguer!",
-    "Se Tu Dix 2027."
+    "…e um open food que vai do churrasco ao hambúrguer na madrugada.",
+    "Se Tu Dix 2027!"
    ],
    "cta": true
   },
@@ -212,11 +218,11 @@
    "nome": "Acesso ao camarote",
    "pos": "A",
    "linhas": [
-    "Vai pro Se Tu Dix? Salva essa dica!",
-    "Pra entrar no camarote…",
-    "…dá a volta na passarela…",
-    "…e entra pelo bolsão, em direção ao retorno.",
-    "Ainda não tem ingresso?"
+    "Vai pro Se Tu Dix? Então salva essa dica pra não errar o caminho!",
+    "Pra acessar o camarote…",
+    "…tu precisa dar a volta na passarela…",
+    "…e entrar pelo bolsão, em direção ao retorno.",
+    "Ainda não garantiu teu lugar?"
    ],
    "cta": true
   },
@@ -225,11 +231,11 @@
    "nome": "Gastronomia · menu completo",
    "pos": "B",
    "linhas": [
-    "O open food do Se Tu Dix tá daqueles!",
-    "Menu do Chef Piero, do Dom Piero.",
-    "Ilha de frios, massas e risoto…",
+    "O open food do Se Tu Dix esse ano tá daqueles!",
+    "O Chef Piero, do Dom Piero, preparou um menu com…",
+    "…ilha de frios, massas e risoto…",
     "…maminha e fraldinha defumadas…",
-    "…e hambúrguer na madrugada!"
+    "…e até hambúrguer na madrugada!"
    ],
    "cta": true
   },
@@ -239,9 +245,9 @@
    "pos": "B",
    "linhas": [
     "Foi aqui que pediram churrasco?",
-    "Carnaval, bebida gelada e carne defumada…",
-    "No Se Tu Dix tem!",
-    "E é só uma parte do open food do Chef Piero."
+    "Carnaval, bebida gelada e carnes defumadas pra acompanhar…",
+    "…no Se Tu Dix tem!",
+    "E isso é só uma parte do open food preparado pelo Chef Piero."
    ],
    "cta": true
   },
@@ -250,10 +256,11 @@
    "nome": "Gastronomia · open food completo",
    "pos": "B",
    "linhas": [
-    "Carnaval bom é só pensar em curtir.",
-    "No Se Tu Dix, o open food vai a noite toda:",
-    "frios, churrasco, massas, risoto…",
-    "…e hambúrguer na madrugada!"
+    "Carnaval bom é aquele em que tu só precisa pensar em curtir.",
+    "No Se Tu Dix, o open food acompanha a noite com…",
+    "…ilha de frios, churrasco, massas, risoto…",
+    "…e até hambúrguer na madrugada!",
+    "É uma experiência completa, do começo ao fim da festa!"
    ],
    "cta": true
   },
@@ -263,9 +270,10 @@
    "pos": "B",
    "linhas": [
     "Foi aqui que pediram churrasco? (mesmo take da 1.1)",
-    "Carne defumada a festa toda…",
-    "…e, de madrugada, hambúrguer na brasa!",
-    "Open food do Chef Piero, do Dom Piero."
+    "No Se Tu Dix tem carnes defumadas pra acompanhar a festa…",
+    "…e, quando a madrugada chegar, hambúrguer na brasa!",
+    "Tudo isso no open food preparado pelo Chef Piero, do Dom Piero.",
+    "Quer viver essa noite com a gente?"
    ],
    "cta": true
   },
@@ -274,10 +282,11 @@
    "nome": "O camarote mais manezinho",
    "pos": "C",
    "linhas": [
-    "O samba da nossa avenida…",
+    "Tem o samba da nossa avenida…",
     "…o jeito de Floripa de receber bem…",
-    "Esse é o Se Tu Dix!",
-    "O camarote mais manezinho da Nego Quirido!"
+    "…e aquela alegria que a gente reconhece de longe.",
+    "Esse é o Se Tu Dix…",
+    "…o camarote mais manezinho da Nego Quirido!"
    ],
    "cta": true
   },
@@ -286,9 +295,9 @@
    "nome": "Do jeito manezinho de ser feliz",
    "pos": "C",
    "linhas": [
-    "Pra mim, Carnaval bom tem samba e gente feliz.",
-    "E aquela vontade da noite não acabar.",
-    "O Se Tu Dix junta tudo isso…",
+    "Pra mim, Carnaval bom tem samba, gente feliz…",
+    "…e aquela vontade de que a noite não acabe.",
+    "Na Nego Quirido, o Se Tu Dix junta tudo isso…",
     "…do nosso jeito de ser feliz!"
    ],
    "cta": true
@@ -298,9 +307,9 @@
    "nome": "Mudança de lote · modelo 1",
    "pos": "C",
    "linhas": [
-    "Ó, fica ligado: o lote vai mudar!",
-    "Já sabe que vai pro Se Tu Dix?",
-    "Garante agora, no valor atual!"
+    "Ó, fica ligado: o lote do Se Tu Dix vai mudar!",
+    "Se tu já sabe que quer viver o Carnaval com a gente…",
+    "…aproveita pra garantir teu ingresso no valor atual!"
    ],
    "cta": true
   },
@@ -309,8 +318,8 @@
    "nome": "Mudança de lote · modelo 2",
    "pos": "C",
    "linhas": [
-    "Passando pra lembrar: o lote vai virar!",
-    "Se o Se Tu Dix tá nos teus planos…",
+    "Passando pra te lembrar de uma coisa: o lote vai virar!",
+    "Então, se o Se Tu Dix já tá nos teus planos pro Carnaval…",
     "…resolve teu ingresso agora!"
    ],
    "cta": true
@@ -320,9 +329,10 @@
    "nome": "Últimos ingressos",
    "pos": "D",
    "linhas": [
-    "Fica ligado: são os últimos ingressos!",
-    "Dias 5 e 6 de fevereiro, na Nego Quirido.",
-    "Corre no link da bio e garante o teu!"
+    "Se tu ainda não garantiu teu lugar no Se Tu Dix, fica ligado:",
+    "restam os últimos ingressos!",
+    "A gente se encontra na Nego Quirido nos dias 5 e 6 de fevereiro.",
+    "As vendas estão abertas: corre no link da bio e garante o teu!"
    ],
    "cta": false
   },
@@ -332,7 +342,8 @@
    "pos": "D",
    "linhas": [
     "Faltam menos de 30 dias pro Se Tu Dix!",
-    "Já dá pra ouvir a bateria chegando.",
+    "Já dá pra imaginar a bateria chegando…",
+    "…e a raça reunida no camarote.",
     "Fevereiro tá logo ali!"
    ],
    "cta": true
@@ -342,8 +353,9 @@
    "nome": "Faltam menos de 20 dias",
    "pos": "D",
    "linhas": [
-    "Menos de 20 dias pro Se Tu Dix!",
-    "Já quero ver cada escola passar!"
+    "Menos de 20 dias!",
+    "O Se Tu Dix tá chegando…",
+    "…e eu já quero estar lá vendo cada escola passar!"
    ],
    "cta": true
   },
@@ -352,8 +364,9 @@
    "nome": "Faltam menos de 15 dias",
    "pos": "D",
    "linhas": [
-    "Faltam menos de 15 dias pro Se Tu Dix!",
-    "Já escolheu quem vai contigo?"
+    "Agora é contagem regressiva pra valer:",
+    "faltam menos de 15 dias pro Se Tu Dix!",
+    "Já escolheu quem vai viver essas noites contigo?"
    ],
    "cta": true
   },
@@ -363,7 +376,8 @@
    "pos": "D",
    "linhas": [
     "Menos de 10 dias!",
-    "Daqui a pouco é samba de pertinho na Nego Quirido!"
+    "Daqui a pouco a gente tá na Nego Quirido, ouvindo o samba de perto…",
+    "…e vivendo tudo aquilo que esperou o ano inteiro!"
    ],
    "cta": true
   },
@@ -373,10 +387,12 @@
    "pos": "D",
    "linhas": [
     "É essa semana!",
-    "Dias 5 e 6 de fevereiro…",
-    "…o Se Tu Dix te espera!"
+    "O Carnaval vai tomar conta da Nego Quirido…",
+    "…e o Se Tu Dix tá pronto pra receber a gente.",
+    "Dias 5 e 6 de fevereiro: agora falta pouco de verdade!"
    ],
    "cta": true
   }
- ]
+ ],
+ "original": "roteiro-original-cliente.pdf"
 }
