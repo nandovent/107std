@@ -19,6 +19,16 @@ function apply(state,body){
     if(state.assign)for(const k of Object.keys(state.assign))if(state.assign[k].who===body.id)state.assign[k].who='';
   }
   // roteiros com "quem grava" (opcional): state.codes lista os códigos válidos
+  else if(body.op==='assignMany'){
+    const pairs=Array.isArray(body.pairs)?body.pairs.slice(0,200):[];
+    if(!Array.isArray(state.codes)||!pairs.length)return false;
+    const people=new Set(state.items.filter(i=>i.group===state.peopleGroup).map(i=>i.id));
+    state.assign=state.assign||{};
+    for(const [code,who] of pairs){
+      if(!state.codes.includes(String(code))||(who&&!people.has(String(who))))return false;
+      const cur=state.assign[code]||{who:'',done:false};cur.who=String(who||'');state.assign[code]=cur;
+    }
+  }
   else if(body.op==='assign'||body.op==='mark'){
     const code=String(body.code||'');
     if(!Array.isArray(state.codes)||!state.codes.includes(code))return false;
