@@ -672,6 +672,10 @@
    "who": "",
    "done": false,
    "discard": true
+  },
+  "VP": {
+   "who": "",
+   "done": true
   }
  },
  "items": [
