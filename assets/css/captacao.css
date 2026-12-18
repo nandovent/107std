@@ -189,3 +189,7 @@
 .extra-form .btn{justify-self:start}
 .extra-form input[type=checkbox]{width:20px;height:20px;padding:0;flex:none;accent-color:#EF431D}
 .extra-form .okd{display:flex;align-items:center;gap:8px;font-weight:800;font-size:15px}
+/* card "Local" clicável */
+.fact-link{color:inherit;text-decoration:none;border-color:var(--orange)!important;-webkit-tap-highlight-color:transparent;transition:background .2s}
+.fact-link:active,.fact-link:hover{background:rgba(239,67,29,.14)}
+.fact-go{display:inline-flex;margin-top:10px;padding:6px 12px;border-radius:999px;background:var(--orange);color:var(--black);font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase}
