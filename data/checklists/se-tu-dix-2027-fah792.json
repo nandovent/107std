@@ -258,7 +258,8 @@
   },
   "VP·7": {
    "who": "amxseablj3zl9r",
-   "done": false
+   "done": false,
+   "discard": true
   },
   "VP·8": {
    "who": "amxseablj2l71v",
