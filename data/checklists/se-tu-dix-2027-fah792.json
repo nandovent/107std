@@ -259,7 +259,8 @@
   },
   "VP·9": {
    "who": "amxsx097w4mq6h",
-   "done": false
+   "done": true,
+   "discard": false
   },
   "VP·10": {
    "who": "amxsx097w19rzp",
