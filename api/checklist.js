@@ -42,7 +42,7 @@ function apply(state,body){
     state.assign[code]=cur;
   }
   else if(body.op==='add'){
-    const text=String(body.text||'').trim().slice(0,120);
+    const text=String(body.text||'').trim().slice(0,280);
     if(!text||!state.groups.includes(body.group)||state.items.length>=300)return false;
     state.items.push({id:`a${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,group:body.group,text,done:false});
   }else return false;
@@ -59,8 +59,18 @@ export default async function handler(req,res){
     // até 5 tentativas: se duas pessoas salvam juntas, relê e reaplica a mudança
     for(let attempt=0;attempt<5;attempt++){
       const saved=await read(path,STATE_BRANCH);
-      const base=saved||await read(`roteiros/${slug}/checklist.json`,BRANCH);
+      const tpl=await read(`roteiros/${slug}/checklist.json`,BRANCH);
+      const base=saved||tpl;
       if(!base)return res.status(404).json({error:'Roteiro não encontrado.'});
+      // a página pode ganhar grupos ou roteiros novos depois de já ter dados salvos
+      if(saved&&tpl){
+        const d=base.data,t=tpl.data;
+        for(const g of t.groups||[])if(!d.groups.includes(g))d.groups.push(g);
+        if(t.placeholders)d.placeholders={...(d.placeholders||{}),...t.placeholders};
+        if(t.codes)d.codes=[...new Set([...t.codes,...(d.codes||[])])];
+        if(t.peopleGroup)d.peopleGroup=t.peopleGroup;
+        if(t.codes&&!d.assign)d.assign={};
+      }
       if(req.method==='GET')return res.status(200).json(base.data);
       if(req.method!=='POST')return res.status(405).json({error:'Método não permitido.'});
       const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{};

@@ -27,7 +27,7 @@ function render(data){
         del.onclick=()=>{if(confirm('Remover "'+item.text+'" para todos?'))send({op:'remove',id:item.id})};
         return el('div',{className:'ck-i'+(item.done?' done':'')},el('label',{},check,el('span',{textContent:item.text})),del);
       });
-      const input=el('input',{placeholder:ph[group]||'+ Adicionar item',maxLength:120,value:typed[group]||''});input.dataset.group=group;
+      const input=el('input',{placeholder:ph[group]||'+ Adicionar item',maxLength:280,value:typed[group]||''});input.dataset.group=group;
       const form=el('form',{},input,el('button',{type:'submit',textContent:'Salvar',className:'ck-add'}));
       form.onsubmit=e=>{e.preventDefault();const text=input.value.trim();if(text){input.value='';send({op:'add',group,text})}};
       return el('div',{className:'ck-g'},el('h3',{textContent:group}),...rows,form);

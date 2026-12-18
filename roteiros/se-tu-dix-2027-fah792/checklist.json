@@ -1,11 +1,13 @@
 {
  "groups": [
   "Influenciadores",
-  "Equipamento"
+  "Equipamento",
+  "Feedbacks"
  ],
  "placeholders": {
-  "Influenciadores": "Nome do influenciador",
-  "Equipamento": "+ Adicionar item"
+  "Influenciadores": "Nome de quem grava",
+  "Equipamento": "+ Adicionar item",
+  "Feedbacks": "Anotar feedback (o que melhorar)"
  },
  "peopleGroup": "Influenciadores",
  "codes": [

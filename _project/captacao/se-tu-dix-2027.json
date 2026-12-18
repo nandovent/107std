@@ -1,0 +1,382 @@
+{
+ "slug": "se-tu-dix-2027-fah792",
+ "titulo": [
+  "Se Tu Dix",
+  "2027."
+ ],
+ "nome": "Se Tu Dix 2027",
+ "eyebrow": "Captação · Influenciadores · Ordem do dia",
+ "lead": "Camarote Se Tu Dix, 5 e 6 de fevereiro. Um vídeo principal e 18 chamadas para stories e anúncios. Cada influenciador grava os seus roteiros de uma vez, com falas em trechos curtos.",
+ "fatos": [
+  [
+   "Gravação",
+   "Sex, 18/12 · 8h"
+  ],
+  [
+   "Local",
+   "Passarela Nego Quirido"
+  ],
+  [
+   "Câmera",
+   "GH7 · Olympus 12-40mm"
+  ],
+  [
+   "Luz",
+   "Sol + rebatedor"
+  ]
+ ],
+ "mapa": "Passarela Nego Quirido Florianópolis",
+ "elenco": "Influenciadores",
+ "cta": "As vendas estão abertas: garante teu ingresso no link da bio!",
+ "metodo": [
+  [
+   "Uma pessoa por vez",
+   "Quem chegou grava tudo o que é seu, de uma vez. Lapela uma vez só por pessoa."
+  ],
+  [
+   "Lista na ordem das posições",
+   "Os roteiros de cada pessoa vêm ordenados de A a D. O tripé só muda de lugar se ela tiver roteiros em posições diferentes."
+  ],
+  [
+   "Trecho a trecho",
+   "Cada linha numerada é um take curto. A gente fala, a pessoa repete. Errou, refaz só a linha."
+  ],
+  [
+   "Aberto e fechado no zoom",
+   "Primeira linha e CTA em 35–40mm (fechado); o resto em 12–17mm (aberto). É só girar o zoom da 12-40."
+  ]
+ ],
+ "posicoes": [
+  [
+   "A",
+   "Frontal",
+   "Cintura pra cima, passarela e arquibancada ao fundo.",
+   "De frente pra câmera, no meio da passarela, com profundidade atrás.",
+   "Sol de lado ou nas costas, rebatedor devolvendo luz no rosto."
+  ],
+  [
+   "B",
+   "3/4 de lado",
+   "Corpo de lado, olhar na câmera, com cara de conversa.",
+   "Junto à grade ou à arquibancada, corpo virado uns 30°, olhar na câmera.",
+   "Sol de lado. Se o rosto ficar com sombra dura, vira um pouco pra luz."
+  ],
+  [
+   "C",
+   "Caminhando",
+   "Vindo pela passarela em direção à câmera, parando na marca pra última linha.",
+   "Câmera parada, 3 a 4 passos por trecho. Para na marca e entrega a última linha.",
+   "Sol nas costas, a passarela inteira aparecendo atrás."
+  ],
+  [
+   "D",
+   "Close com céu",
+   "Mais fechado, câmera um pouco abaixo dos olhos, céu azul de fundo.",
+   "Energia alta, frases curtas. As contagens saem em sequência, quase sem parar.",
+   "Céu limpo atrás, sol de lado. Rebatedor obrigatório."
+  ]
+ ],
+ "dicas_titulo": "Sol da manhã a favor.",
+ "dicas_lead": "Às 8h o sol ainda está baixo e lateral: é a melhor luz do dia. Quanto mais cedo começar a posição D, mais bonito o céu.",
+ "dicas": [
+  [
+   "Sol atrás ou de lado",
+   "Nunca de frente: a pessoa aperta o olho. Contraluz deixa o cabelo brilhando e o céu bonito."
+  ],
+  [
+   "Rebatedor no rosto",
+   "Com o sol atrás, o rebatedor devolve luz no rosto. Lado dourado ou branco, sem estourar."
+  ],
+  [
+   "Exposição pela pele",
+   "Expor pelo rosto e deixar o céu cair um pouco. Filtro ND pra manter a abertura."
+  ],
+  [
+   "Sombra aberta pros closes",
+   "Se o sol subir e endurecer, a posição B vai pra sombra da arquibancada ou de uma cobertura."
+  ],
+  [
+   "Áudio com vento",
+   "Lapela com espuma ou pelúcia. Conferir o áudio no primeiro take de cada pessoa."
+  ],
+  [
+   "Equipe e influenciador",
+   "Água, protetor e pausa na sombra. Tirar o óculos escuro antes de rodar."
+  ]
+ ],
+ "edicao": [
+  [
+   "Claquete falada",
+   "Antes de cada roteiro, alguém fala perto do microfone: “Camila, roteiro 1.1”. Leva dois segundos."
+  ],
+  [
+   "O último take é o bom",
+   "Errou? Fala “de novo” e repete. O último take de cada linha é o que vale. Toda linha tem código (ex.: 1.1·2) pra achar na transcrição."
+  ],
+  [
+   "Uma pasta por pessoa",
+   "Na importação, cada influenciador numa pasta. Os roteiros já estão na ordem da lista da pessoa."
+  ],
+  [
+   "Fechar no corte, se precisar",
+   "Gravando em 4K vertical e entregando em 1080, dá pra fechar até 2x na edição sem perder qualidade."
+  ],
+  [
+   "Backup livre, só se sobrar tempo",
+   "O take com as próprias palavras fica como extra. O que garante a entrega é o roteirizado."
+  ]
+ ],
+ "regras_export": [
+  "Último take de cada linha é o que vale.",
+  "Código da linha (ex.: 1.1·2) dito na claquete quando houve repetição.",
+  "Primeira linha e CTA em plano fechado (35–40mm); meio aberto. Pode fechar até 2x no corte."
+ ],
+ "export_cabecalho": [
+  "SE TU DIX 2027 · INSTRUÇÕES DE EDIÇÃO",
+  "Gravação 18/12 · Passarela Nego Quirido · GH7 + 12-40mm"
+ ],
+ "equipamento": [
+  "GH7 + Olympus 12-40mm",
+  "Filtro ND",
+  "Tripé",
+  "Lapela sem fio com pelúcia",
+  "Rebatedor (e alguém pra segurar)",
+  "Baterias e cartões extras",
+  "Celular com esta página aberta pra ler as falas",
+  "Água e protetor solar"
+ ],
+ "roteiros": [
+  {
+   "cod": "VP",
+   "nome": "Vídeo principal · apresentação do camarote",
+   "pos": "A",
+   "linhas": [
+    "Se tu ama o Carnaval de Floripa, presta atenção!",
+    "Dias 5 e 6 de fevereiro, tem Se Tu Dix na Nego Quirido.",
+    "Os desfiles de pertinho, com conforto e muita energia.",
+    "E em 2027 vem ainda maior!",
+    "Quase 80 metros de frisa.",
+    "Mais de 2 mil metros quadrados de área coberta.",
+    "Espaços amplos e ativações de marcas.",
+    "Tudo all inclusive: open bar premium…",
+    "…e open food do Chef Piero, do Dom Piero.",
+    "DJs nos intervalos e shows pra fechar a noite.",
+    "Na sexta: DJ Tutu e Em Cima da Hora.",
+    "No sábado: DJ Sarkis e APG.",
+    "Vem viver o Carnaval do jeito Se Tu Dix!",
+    "Ingressos à venda: garante teu lugar no link da bio!"
+   ],
+   "cta": false,
+   "vozes": true
+  },
+  {
+   "cod": "02",
+   "nome": "Estrutura e novidades",
+   "pos": "A",
+   "linhas": [
+    "O Se Tu Dix 2027 vem maior!",
+    "Quase 80 metros de frisa.",
+    "Mais de 2 mil metros quadrados de área coberta.",
+    "Espaços amplos e ativações de marcas.",
+    "Tudo pra viver os desfiles ainda melhor."
+   ],
+   "cta": true
+  },
+  {
+   "cod": "04",
+   "nome": "All inclusive e conforto",
+   "pos": "A",
+   "linhas": [
+    "Imagina os desfiles de pertinho…",
+    "…com conforto e open bar premium…",
+    "…e open food a noite toda.",
+    "No Se Tu Dix, é do começo ao fim!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "5.1",
+   "nome": "O melhor camarote da avenida",
+   "pos": "A",
+   "linhas": [
+    "O melhor camarote da avenida entrega tudo:",
+    "vista pros desfiles, estrutura ampla…",
+    "…open bar premium…",
+    "…e open food do churrasco ao hambúrguer!",
+    "Se Tu Dix 2027."
+   ],
+   "cta": true
+  },
+  {
+   "cod": "08",
+   "nome": "Acesso ao camarote",
+   "pos": "A",
+   "linhas": [
+    "Vai pro Se Tu Dix? Salva essa dica!",
+    "Pra entrar no camarote…",
+    "…dá a volta na passarela…",
+    "…e entra pelo bolsão, em direção ao retorno.",
+    "Ainda não tem ingresso?"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "01",
+   "nome": "Gastronomia · menu completo",
+   "pos": "B",
+   "linhas": [
+    "O open food do Se Tu Dix tá daqueles!",
+    "Menu do Chef Piero, do Dom Piero.",
+    "Ilha de frios, massas e risoto…",
+    "…maminha e fraldinha defumadas…",
+    "…e hambúrguer na madrugada!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "1.1",
+   "nome": "Gastronomia · churrasco",
+   "pos": "B",
+   "linhas": [
+    "Foi aqui que pediram churrasco?",
+    "Carnaval, bebida gelada e carne defumada…",
+    "No Se Tu Dix tem!",
+    "E é só uma parte do open food do Chef Piero."
+   ],
+   "cta": true
+  },
+  {
+   "cod": "1.2",
+   "nome": "Gastronomia · open food completo",
+   "pos": "B",
+   "linhas": [
+    "Carnaval bom é só pensar em curtir.",
+    "No Se Tu Dix, o open food vai a noite toda:",
+    "frios, churrasco, massas, risoto…",
+    "…e hambúrguer na madrugada!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "1.3",
+   "nome": "Gastronomia · hambúrguer na madrugada",
+   "pos": "B",
+   "linhas": [
+    "Foi aqui que pediram churrasco? (mesmo take da 1.1)",
+    "Carne defumada a festa toda…",
+    "…e, de madrugada, hambúrguer na brasa!",
+    "Open food do Chef Piero, do Dom Piero."
+   ],
+   "cta": true
+  },
+  {
+   "cod": "03",
+   "nome": "O camarote mais manezinho",
+   "pos": "C",
+   "linhas": [
+    "O samba da nossa avenida…",
+    "…o jeito de Floripa de receber bem…",
+    "Esse é o Se Tu Dix!",
+    "O camarote mais manezinho da Nego Quirido!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "05",
+   "nome": "Do jeito manezinho de ser feliz",
+   "pos": "C",
+   "linhas": [
+    "Pra mim, Carnaval bom tem samba e gente feliz.",
+    "E aquela vontade da noite não acabar.",
+    "O Se Tu Dix junta tudo isso…",
+    "…do nosso jeito de ser feliz!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "06",
+   "nome": "Mudança de lote · modelo 1",
+   "pos": "C",
+   "linhas": [
+    "Ó, fica ligado: o lote vai mudar!",
+    "Já sabe que vai pro Se Tu Dix?",
+    "Garante agora, no valor atual!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "07",
+   "nome": "Mudança de lote · modelo 2",
+   "pos": "C",
+   "linhas": [
+    "Passando pra lembrar: o lote vai virar!",
+    "Se o Se Tu Dix tá nos teus planos…",
+    "…resolve teu ingresso agora!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "09",
+   "nome": "Últimos ingressos",
+   "pos": "D",
+   "linhas": [
+    "Fica ligado: são os últimos ingressos!",
+    "Dias 5 e 6 de fevereiro, na Nego Quirido.",
+    "Corre no link da bio e garante o teu!"
+   ],
+   "cta": false
+  },
+  {
+   "cod": "10",
+   "nome": "Faltam menos de 30 dias",
+   "pos": "D",
+   "linhas": [
+    "Faltam menos de 30 dias pro Se Tu Dix!",
+    "Já dá pra ouvir a bateria chegando.",
+    "Fevereiro tá logo ali!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "11",
+   "nome": "Faltam menos de 20 dias",
+   "pos": "D",
+   "linhas": [
+    "Menos de 20 dias pro Se Tu Dix!",
+    "Já quero ver cada escola passar!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "12",
+   "nome": "Faltam menos de 15 dias",
+   "pos": "D",
+   "linhas": [
+    "Faltam menos de 15 dias pro Se Tu Dix!",
+    "Já escolheu quem vai contigo?"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "13",
+   "nome": "Faltam menos de 10 dias",
+   "pos": "D",
+   "linhas": [
+    "Menos de 10 dias!",
+    "Daqui a pouco é samba de pertinho na Nego Quirido!"
+   ],
+   "cta": true
+  },
+  {
+   "cod": "14",
+   "nome": "É essa semana!",
+   "pos": "D",
+   "linhas": [
+    "É essa semana!",
+    "Dias 5 e 6 de fevereiro…",
+    "…o Se Tu Dix te espera!"
+   ],
+   "cta": true
+  }
+ ]
+}
