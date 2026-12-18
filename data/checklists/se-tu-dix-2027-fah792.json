@@ -229,87 +229,87 @@
   },
   "VP·1": {
    "who": "amxseablj0iu9h",
-   "done": true,
+   "done": false,
    "discard": false
   },
   "VP·2": {
    "who": "amxseablj2l71v",
-   "done": true,
+   "done": false,
    "discard": false
   },
   "VP·3": {
    "who": "amxseablj1x7qf",
-   "done": true,
+   "done": false,
    "discard": false
   },
   "VP·4": {
    "who": "amxseablj3zl9r",
-   "done": true,
+   "done": false,
    "discard": false
   },
   "VP·5": {
    "who": "amxseablj1x7qf",
-   "done": true
+   "done": false
   },
   "VP·6": {
    "who": "amxseablj0iu9h",
-   "done": true
+   "done": false
   },
   "VP·7": {
    "who": "amxseablj3zl9r",
-   "done": true
+   "done": false
   },
   "VP·8": {
    "who": "amxseablj2l71v",
-   "done": true
+   "done": false
   },
   "VP·9": {
    "who": "amxseablj1x7qf",
-   "done": true
+   "done": false
   },
   "VP·10": {
    "who": "amxseablj0iu9h",
-   "done": true
+   "done": false
   },
   "VP·11": {
    "who": "amxseablj3zl9r",
-   "done": true
+   "done": false
   },
   "VP·12": {
    "who": "amxseablj2l71v",
-   "done": true
+   "done": false
   },
   "VP·13": {
    "who": "amxseablj3zl9r",
-   "done": true
+   "done": false
   },
   "VP·14": {
    "who": "amxseablj1x7qf",
-   "done": true
+   "done": false
   },
   "VP·15": {
    "who": "amxseablj0iu9h",
-   "done": true
+   "done": false
   },
   "VP·16": {
    "who": "amxseablj2l71v",
-   "done": true
+   "done": false
   },
   "VP·17": {
    "who": "amxseablj2l71v",
-   "done": true
+   "done": false
   },
   "VP·18": {
    "who": "amxseablj0iu9h",
-   "done": true
+   "done": false
   },
   "VP·19": {
    "who": "amxseablj1x7qf",
-   "done": true
+   "done": false
   },
   "VP·20": {
    "who": "amxseablj3zl9r",
-   "done": true
+   "done": false
   },
   "X1": {
    "who": "amxseablj2l71v",
@@ -317,7 +317,7 @@
   },
   "VP": {
    "who": "",
-   "done": true
+   "done": false
   }
  },
  "items": [
