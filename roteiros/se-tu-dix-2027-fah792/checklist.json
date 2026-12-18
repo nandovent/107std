@@ -5,11 +5,14 @@
   "Feedbacks"
  ],
  "placeholders": {
-  "Influenciadores": "Nome de quem grava",
+  "Influenciadores": "Nome",
   "Equipamento": "+ Adicionar item",
   "Feedbacks": "Anotar feedback (o que melhorar)"
  },
  "peopleGroup": "Influenciadores",
+ "multi": [
+  "Influenciadores"
+ ],
  "codes": [
   "VP",
   "02",

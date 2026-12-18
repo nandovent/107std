@@ -88,3 +88,9 @@
 .fb .ck-i span{font-weight:600;line-height:1.4}
 .page-end{padding-bottom:clamp(90px,14vh,160px)}
 
+.ck-form-multi{display:block!important}
+.ck-multi{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr))}
+.ck-multi input{width:100%;min-width:0;background:transparent;color:inherit;border:1px solid var(--border-strong);border-radius:12px;padding:12px;font:inherit;font-size:16px}
+.ck-multi-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.ck-multi-actions .ck-add{padding:12px 18px}
+.ck-more{border:1px solid var(--border-strong);border-radius:12px;padding:12px 14px;background:transparent;color:inherit;font:inherit;font-weight:800;cursor:pointer}

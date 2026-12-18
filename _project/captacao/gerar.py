@@ -114,7 +114,7 @@ page = f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v={V}">
-<link rel="stylesheet" href="/assets/css/captacao.css?v=1">
+<link rel="stylesheet" href="/assets/css/captacao.css?v=2">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v={V}" defer></script>
 <script>try{{if(sessionStorage.getItem('107-proposta')!=='ok')document.documentElement.classList.add('locked')}}catch(e){{document.documentElement.classList.add('locked')}}</script>
@@ -160,7 +160,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
       <div class="section-head" data-reveal>
         <span class="eyebrow">01 · Elenco</span>
         <h2 class="h2">Quem grava hoje.</h2>
-        <p class="lead">Cadastra os nomes de quem vai gravar. Depois toca em “Sortear roteiros”: a página divide tudo entre o elenco, e dá pra trocar à mão em cada roteiro.</p>
+        <p class="lead">Um nome em cada campo (ou separados por vírgula) e toca em “Salvar todos”. Depois, “Sortear roteiros”: a página divide tudo entre o elenco, e dá pra trocar à mão em cada roteiro.</p>
       </div>
       <div class="ck-wrap" data-ck data-slug="{SLUG}" data-groups="{e(ELENCO)}"></div>
       <div class="cast-actions">
@@ -287,7 +287,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
 </footer>
 <script type="application/json" id="cap-data">{cap_json}</script>
 <script src="/assets/js/captacao.js?v=1" defer></script>
-<script src="/assets/js/checklist.js?v=3" defer></script>
+<script src="/assets/js/checklist.js?v=4" defer></script>
 </body>
 </html>
 '''
@@ -298,7 +298,7 @@ open(os.path.join(out, 'index.html'), 'w').write(page)
 items = [{'id': f'i{n+1}', 'group': EQUIP, 'text': t, 'done': False} for n, t in enumerate(cfg.get('equipamento', []))]
 codes = [r['cod'] for r in ROT] + [f"{r['cod']}·{i+1}" for r in ROT if r.get('vozes') for i in range(len(r['todas']))]
 state = {'groups': [ELENCO, EQUIP, FEEDBACK],
-         'placeholders': {ELENCO: 'Nome de quem grava', EQUIP: '+ Adicionar item', FEEDBACK: 'Anotar feedback (o que melhorar)'},
-         'peopleGroup': ELENCO, 'codes': codes, 'assign': {}, 'items': items}
+         'placeholders': {ELENCO: 'Nome', EQUIP: '+ Adicionar item', FEEDBACK: 'Anotar feedback (o que melhorar)'},
+         'peopleGroup': ELENCO, 'multi': [ELENCO], 'codes': codes, 'assign': {}, 'items': items}
 json.dump(state, open(os.path.join(out, 'checklist.json'), 'w'), ensure_ascii=False, indent=1)
 print(PATH, len(page), 'bytes ·', len(ROT), 'roteiros ·', len(codes), 'códigos')
