@@ -146,3 +146,28 @@
 .falas .lt .lc{position:static;display:inline;width:auto;margin-right:7px;font-size:11px;font-weight:900;color:var(--orange);letter-spacing:.02em;vertical-align:1px}
 .falas li.cta-line .lt .lc{color:var(--black)}
 @media (max-width:600px){.falas li.ln{grid-template-columns:46px minmax(0,1fr)}}
+/* v5: dois botões por fala: azul = gravada, vermelho = descartada */
+:root{--ok:#2F6BFF;--x:#E0243A}
+.falas li.ln{grid-template-columns:78px minmax(0,1fr)}
+.falas .lk{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:8px;padding:0 4px}
+.falas .lk button{display:grid;place-items:center;width:30px;height:30px;padding:0;border-radius:50%;border:2.5px solid;background:var(--cream);cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background .15s,transform .1s}
+.falas .lk button:active{transform:scale(.9)}
+.falas .lk-ok{border-color:var(--ok)!important}
+.falas .lk-x{border-color:var(--x)!important}
+.falas li.done .lk-ok{background:var(--ok)}
+.falas li.done .lk-ok::after{content:"✓";color:#fff;font-weight:900;font-size:15px;line-height:1}
+.falas li.discard .lk-x{background:var(--x)}
+.falas li.discard .lk-x::after{content:"✕";color:#fff;font-weight:900;font-size:13px;line-height:1}
+.falas li.done .lt{opacity:.45}
+.falas li.discard .lt{opacity:.4;text-decoration:line-through;text-decoration-color:var(--x);text-decoration-thickness:2px}
+.falas li.discard{background:rgba(224,36,58,.08)}
+.falas li.cta-line.done .lt,.falas li.cta-line.discard .lt{opacity:.55}
+.falas li.cta-line .lk button{background:var(--cream)}
+.falas li.cta-line.done .lk-ok{background:var(--ok)}
+.falas li.cta-line.discard .lk-x{background:var(--x)}
+.falas .tick{display:none}
+.ch.is-done .prog{background:var(--ok);border-color:var(--ok);color:#fff}
+.key-ok{color:var(--ok)}.key-x{color:var(--x)}
+@media (max-width:600px){.falas li.ln{grid-template-columns:74px minmax(0,1fr)}.falas .lk{gap:6px}}
+.falas li.discard .lt{text-decoration:none}
+.falas li.discard .lt .tx{text-decoration:line-through;text-decoration-color:var(--x);text-decoration-thickness:2px}

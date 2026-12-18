@@ -53,6 +53,15 @@ function apply(state,body){
       if(!state.codes.includes(String(code)))return false;
       const cur=state.assign[code]||{who:'',done:false};cur.done=Boolean(done);state.assign[code]=cur;
     }
+  }else if(body.op==='flagMany'){
+    // fala: 'done' (gravada), 'discard' (descartada) ou '' (pendente); uma exclui a outra
+    const pairs=Array.isArray(body.pairs)?body.pairs.slice(0,300):[];
+    if(!Array.isArray(state.codes)||!pairs.length)return false;
+    state.assign=state.assign||{};
+    for(const [code,flag] of pairs){
+      if(!state.codes.includes(String(code))||!['done','discard',''].includes(flag))return false;
+      const cur=state.assign[code]||{who:'',done:false};cur.done=flag==='done';cur.discard=flag==='discard';state.assign[code]=cur;
+    }
   }else if(body.op==='resetGroup'){
     // apaga todos os itens de um grupo (ex.: feedbacks)
     if(!state.groups.includes(body.group))return false;

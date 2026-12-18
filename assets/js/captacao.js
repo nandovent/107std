@@ -14,13 +14,19 @@ const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelecto
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ppl=()=>st.items.filter(i=>i.group===CAP.peopleGroup);
 const asg=c=>(st.assign&&st.assign[c])||{who:'',done:false};
-const lineDone=(c,i)=>!!asg(lineCode(c,i)).done;
+// estado da fala: 'discard' (descartada), 'done' (gravada) ou '' (pendente)
+const lineState=(c,i)=>{const a=asg(lineCode(c,i));return a.discard?'discard':a.done?'done':''};
+const lineDone=(c,i)=>lineState(c,i)!=='';
 const doneCount=c=>R[c].linhas.filter((_,i)=>lineDone(c,i)).length;
 const rDone=c=>!!asg(c).done||doneCount(c)===R[c].linhas.length;
 const send=b=>window.ck&&window.ck.send(b);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function setFilter(f){filter=f;try{localStorage.setItem(FKEY,f)}catch(_){}render()}
 
+function paintLine(li,v){
+  li.classList.toggle('done',v==='done');li.classList.toggle('discard',v==='discard');
+  const ok=$('.lk-ok',li),x=$('.lk-x',li);if(ok)ok.setAttribute('aria-pressed',v==='done');if(x)x.setAttribute('aria-pressed',v==='discard');
+}
 function render(){
   if(!st)return;
   const people=ppl(),ids=new Set(people.map(p=>p.id));
@@ -38,7 +44,7 @@ function render(){
     const r=R[card.dataset.code],chk=$('input[data-rot-mark]',card),done=rDone(r.cod),n=doneCount(r.cod);
     chk.checked=done;card.classList.toggle('is-done',done);
     const prog=$('[data-prog]',card);if(prog)prog.textContent=n?`${n}/${r.linhas.length}`:'';
-    $$('li[data-line]',card).forEach((li,i)=>{const d=lineDone(r.cod,i);li.classList.toggle('done',d);const b=$('.lk',li);if(b)b.setAttribute('aria-pressed',d)});
+    $$('li[data-line]',card).forEach((li,i)=>paintLine(li,lineState(r.cod,i)));
     if(r.vozes){
       const ws=r.linhas.map((_,i)=>whoOf(lineCode(r.cod,i)));
       card.hidden=filter?!ws.includes(want):false;
@@ -100,13 +106,17 @@ function exportText(){
   if(!st)return 'Carregando… tente de novo em alguns segundos.';
   const people=ppl(),ids=new Set(people.map(p=>p.id)),name=id=>(people.find(p=>p.id===id)||{}).text||'(sem pessoa)';
   const whoOf=c=>ids.has(asg(c).who)?asg(c).who:'';
-  const ok=c=>{if(rDone(c))return 'gravado';const miss=R[c].linhas.map((_,i)=>lineDone(c,i)?0:i+1).filter(Boolean);return miss.length===R[c].linhas.length?'NÃO GRAVADO':'FALTAM falas '+miss.join(', ')};
+  const disc=c=>R[c].linhas.map((_,i)=>lineState(c,i)==='discard'?i+1:0).filter(Boolean);
+  const ok=c=>{const d=disc(c),dt=d.length?' · descartadas: '+d.join(', '):'';
+    if(rDone(c))return 'gravado'+dt;const miss=R[c].linhas.map((_,i)=>lineDone(c,i)?0:i+1).filter(Boolean);
+    return (miss.length===R[c].linhas.length?'NÃO GRAVADO':'FALTAM falas '+miss.join(', '))+dt};
   const now=new Date().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'});
   const L=[...CAP.exportHead,'Exportado em '+now+' (horário de Brasília)',''];
   if(CAP.regras&&CAP.regras.length)L.push('REGRAS',...CAP.regras.map(r=>'- '+r),'');
   ORDER.filter(c=>R[c].vozes).forEach(c=>{
     const r=R[c];L.push(`${r.cod} · ${r.nome.toUpperCase()} · VÁRIAS VOZES · ${ok(c)}`);
-    r.linhas.forEach((t,i)=>L.push(`${lineDone(c,i)?'✓':'✗'} ${lineCode(c,i).padEnd(7)} ${name(whoOf(lineCode(c,i))).padEnd(16)}  "${t}"`));L.push('');
+    r.linhas.forEach((t,i)=>{const v=lineState(c,i);L.push(`${v==='done'?'✓':v==='discard'?'✕':'·'} ${lineCode(c,i).padEnd(7)} ${name(whoOf(lineCode(c,i))).padEnd(16)}  "${t}"${v==='discard'?'  (DESCARTADA)':v?'':'  (não gravada)'}`)});
+    L.push('Legenda: ✓ gravada · ✕ descartada · · não gravada','');
   });
   L.push('POR PESSOA (ordem de gravação)');
   people.forEach(p=>{
@@ -133,23 +143,25 @@ document.addEventListener('change',e=>{
   else if(t.matches('input[data-rot-mark]')){
     // roteiro inteiro: marca ou desmarca todas as falas juntas
     const c=t.dataset.rotMark,v=t.checked;
-    $$('li[data-line]',t.closest('.ch')).forEach(li=>li.classList.toggle('done',v));
+    $$('li[data-line]',t.closest('.ch')).forEach(li=>{if(!li.classList.contains('discard'))li.classList.toggle('done',v)});
     send({op:'markMany',pairs:[[c,v],...R[c].linhas.map((_,i)=>[lineCode(c,i),v])]});
   }
 });
 document.addEventListener('click',e=>{
-  const lk=e.target.closest('[data-line-mark]');
-  if(lk){
+  const fb=e.target.closest('[data-line-flag]');
+  if(fb){
     if(!st)return;
-    const code=lk.dataset.lineMark,li=lk.closest('li'),c=lk.closest('.ch').dataset.code,v=!li.classList.contains('done');
-    li.classList.toggle('done',v);lk.setAttribute('aria-pressed',v);
+    const code=fb.dataset.line,li=fb.closest('li'),c=fb.closest('.ch').dataset.code,want=fb.dataset.lineFlag;
+    const cur=li.classList.contains('discard')?'discard':li.classList.contains('done')?'done':'';
+    const v=cur===want?'':want;
+    paintLine(li,v);
     if(navigator.vibrate)try{navigator.vibrate(10)}catch(_){}
-    const pairs=[[code,v]];
-    // a última fala marca o roteiro; desmarcar uma fala tira o roteiro de gravado
+    const ops=[{op:'flagMany',pairs:[[code,v]]}];
+    // todas as falas resolvidas (gravadas ou descartadas) marcam o roteiro; voltar uma pra pendente desmarca
     const others=R[c].linhas.every((_,i)=>lineCode(c,i)===code||lineDone(c,i));
-    if(v&&others)pairs.push([c,true]);
-    if(!v&&asg(c).done)pairs.push([c,false]);
-    send({op:'markMany',pairs});
+    if(v&&others&&!asg(c).done)ops.push({op:'mark',code:c,done:true});
+    if(!v&&asg(c).done)ops.push({op:'mark',code:c,done:false});
+    ops.forEach(send);
     return;
   }
   if(e.target.closest('[data-reset="feedbacks"]')){

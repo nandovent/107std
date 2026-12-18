@@ -12,3 +12,15 @@
 - Gerar: `python3 _project/captacao/gerar.py _project/captacao/<producao>.json` → `roteiros/<slug>/index.html` + `checklist.json`.
 - Visual: `assets/css/captacao.css`. Funcionamento: `assets/js/captacao.js` (elenco, sortear roteiros, quem grava, gravado, filtro por pessoa, exportar .txt com feedbacks).
 - Exemplo completo: `_project/captacao/se-tu-dix-2027.json`. Para uma nova produção, copiar esse arquivo, trocar o `slug` (com sufixo aleatório) e o conteúdo.
+
+### Regras combinadas para roteiros de captação (valem para as próximas)
+
+- **Fidelidade ao cliente:** todas as frases do roteiro do cliente entram. A gente só quebra em trechos curtos (uma linha = um take) pra quem grava repetir sem decorar. Não cortar por cortar: se tirar algo, é pra ficar mais claro e completo, nunca mais pobre. Conferir contra o PDF antes de publicar (comparação de palavras por roteiro).
+- **CTA:** escrito no fim de todo roteiro (pra equipe não esquecer). Padrão: o fecho que o cliente mais usa; avisar quando unificar variações.
+- **Roteiro original:** o PDF do cliente vai junto (`"original"` no config) e abre num botão em nova aba.
+- **Fluxo no set:** uma pessoa por vez (lapela uma vez); elenco cadastrado no topo (vários campos, vírgula separa); “Sortear roteiros” divide igual, em blocos por posição; troca manual em cada roteiro; roteiro de várias vozes (`"vozes": true`) tem “quem fala” por linha.
+- **Marcação por fala:** azul = gravada, vermelho = descartada (não será usada). Gravada ou descartada contam como resolvidas no progresso do roteiro. “Gravado” do roteiro marca todas.
+- **Take livre** (influenciador com as próprias palavras) é só backup, se sobrar tempo; avisar o cliente quando ele pedir as duas tomadas.
+- **Resets:** “Limpar escala” (mantém elenco), “Recomeçar do zero” (tudo, menos feedbacks, pede digitar RESET), “Apagar feedbacks” (botão próprio).
+- **Fim do dia:** exportar as instruções de edição (.txt): vozes do VP com ✓/✕, roteiros por pessoa, o que falta, descartes e feedbacks do Yago.
+- **Layout pensado pro celular** (é o que vai pro set).
