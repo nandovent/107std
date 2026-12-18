@@ -165,6 +165,8 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
       <div class="ck-wrap" data-ck data-slug="{SLUG}" data-groups="{e(ELENCO)}"></div>
       <div class="cast-actions">
         <button type="button" class="btn" data-sortear>Sortear roteiros</button>
+        <button type="button" class="btn ghost" data-reset="escala">Limpar escala</button>
+        <button type="button" class="btn ghost" data-reset="tudo">Recomeçar do zero</button>
         <p>Cada pessoa recebe roteiros seguidos na ordem das posições (menos troca de lugar do tripé). Os de várias vozes têm as falas divididas entre todos.</p>
       </div>
       <p class="ck-status" data-ck-status role="status">Carregando…</p>
@@ -286,7 +288,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
   <a href="/" target="_blank" rel="noopener">107std.com</a>
 </footer>
 <script type="application/json" id="cap-data">{cap_json}</script>
-<script src="/assets/js/captacao.js?v=1" defer></script>
+<script src="/assets/js/captacao.js?v=2" defer></script>
 <script src="/assets/js/checklist.js?v=4" defer></script>
 </body>
 </html>

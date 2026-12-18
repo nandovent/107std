@@ -45,6 +45,9 @@ function apply(state,body){
     const text=String(body.text||'').trim().slice(0,280);
     if(!text||!state.groups.includes(body.group)||state.items.length>=300)return false;
     state.items.push({id:`a${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,group:body.group,text,done:false});
+  }else if(body.op==='reset'&&body.scope==='escala'){
+    // limpa quem grava, quem fala e o que foi marcado como gravado; mantém o elenco
+    if(!state.assign)return false;state.assign={};
   }else if(body.op==='addMany'){
     const texts=(Array.isArray(body.texts)?body.texts:[]).map(t=>String(t||'').trim().slice(0,280)).filter(Boolean).slice(0,50);
     if(!texts.length||!state.groups.includes(body.group)||state.items.length+texts.length>300)return false;
@@ -79,7 +82,11 @@ export default async function handler(req,res){
       if(req.method==='GET')return res.status(200).json(base.data);
       if(req.method!=='POST')return res.status(405).json({error:'Método não permitido.'});
       const body=typeof req.body==='string'?JSON.parse(req.body):req.body||{};
-      if(!apply(base.data,body))return res.status(400).json({error:'Ação inválida.'});
+      if(body.op==='reset'&&body.scope==='tudo'){
+        // volta à lista inicial do roteiro (apaga elenco, escala, marcações e itens adicionados)
+        if(!tpl)return res.status(400).json({error:'Ação inválida.'});
+        base.data=JSON.parse(JSON.stringify(tpl.data));
+      }else if(!apply(base.data,body))return res.status(400).json({error:'Ação inválida.'});
       const payload={message:`Checklist ${slug}`,branch:STATE_BRANCH,content:Buffer.from(JSON.stringify(base.data,null,1)).toString('base64')};
       if(saved)payload.sha=saved.sha;
       const put=await fetch(fileUrl(path),{method:'PUT',headers:{...headers(),'Content-Type':'application/json'},body:JSON.stringify(payload)});

@@ -128,7 +128,16 @@ document.addEventListener('change',e=>{
   else if(t.matches('input[data-mark]')){t.closest('.ch').classList.toggle('is-done',t.checked);send({op:'mark',code:t.dataset.mark,done:t.checked})}
 });
 document.addEventListener('click',e=>{
-  if(e.target.closest('[data-sortear]'))sortear(false);
+  if(e.target.closest('[data-reset="escala"]')){
+    if(confirm('Limpar a escala? Quem grava cada roteiro, quem fala cada linha e as marcações de gravado serão apagados para toda a equipe. O elenco continua.'))send({op:'reset',scope:'escala'});
+  }
+  else if(e.target.closest('[data-reset="tudo"]')){
+    const ans=prompt('Recomeçar do zero apaga elenco, escala, marcações e feedbacks para toda a equipe. Não dá pra desfazer.\n\nDigite RESET para confirmar:');
+    if(ans===null)return;
+    if(ans.trim().toUpperCase()==='RESET'){try{localStorage.removeItem(FKEY)}catch(_){}filter='';send({op:'reset',scope:'tudo'})}
+    else alert('Não apagou nada: a palavra não confere.');
+  }
+  else if(e.target.closest('[data-sortear]'))sortear(false);
   else if(e.target.closest('[data-vozes-sortear]'))sortear(true);
   else{const ex=e.target.closest('[data-export]');if(!ex)return;
     const out=$('#export-out');out.hidden=false;out.value=exportText();
