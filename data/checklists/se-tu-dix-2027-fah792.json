@@ -55,15 +55,15 @@
    "done": false
   },
   "12": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "13": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "14": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "02": {
@@ -131,7 +131,7 @@
    "done": false
   },
   "VP·4": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "VP·5": {
@@ -155,11 +155,11 @@
    "done": false
   },
   "VP·10": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "VP·11": {
-   "who": "amxsckmkls41e",
+   "who": "",
    "done": false
   },
   "VP·12": {
@@ -240,12 +240,6 @@
    "id": "amxsckkk3btde",
    "group": "Influenciadores",
    "text": "nando",
-   "done": false
-  },
-  {
-   "id": "amxsckmkls41e",
-   "group": "Influenciadores",
-   "text": "ph",
    "done": false
   }
  ],
