@@ -126,66 +126,48 @@
   },
   {
    "id": "i20",
-   "group": "Chamadas gravadas",
-   "text": "CTA padrão · setup A (2x)",
+   "group": "Equipamento",
+   "text": "GH7 + lente aberta + lente fechada",
    "done": false
   },
   {
    "id": "i21",
-   "group": "Chamadas gravadas",
-   "text": "CTA padrão · setup B (2x)",
+   "group": "Equipamento",
+   "text": "Filtro ND",
    "done": false
   },
   {
    "id": "i22",
-   "group": "Chamadas gravadas",
-   "text": "CTA padrão · setup C (2x)",
+   "group": "Equipamento",
+   "text": "Tripé",
    "done": false
   },
   {
    "id": "i23",
-   "group": "Chamadas gravadas",
-   "text": "CTA padrão · setup D (2x)",
+   "group": "Equipamento",
+   "text": "Lapela sem fio com pelúcia",
    "done": false
   },
   {
    "id": "i24",
    "group": "Equipamento",
-   "text": "Câmera + lente + filtro ND",
+   "text": "Rebatedor (e alguém pra segurar)",
    "done": false
   },
   {
    "id": "i25",
    "group": "Equipamento",
-   "text": "Gimbal e tripé",
+   "text": "Baterias e cartões extras",
    "done": false
   },
   {
    "id": "i26",
    "group": "Equipamento",
-   "text": "Lapela com espuma/pelúcia",
-   "done": false
-  },
-  {
-   "id": "i27",
-   "group": "Equipamento",
-   "text": "Rebatedor",
-   "done": false
-  },
-  {
-   "id": "i28",
-   "group": "Equipamento",
-   "text": "Baterias e cartões extras",
-   "done": false
-  },
-  {
-   "id": "i29",
-   "group": "Equipamento",
    "text": "Celular com esta página aberta pra ler as falas",
    "done": false
   },
   {
-   "id": "i30",
+   "id": "i27",
    "group": "Equipamento",
    "text": "Água e protetor solar",
    "done": false
