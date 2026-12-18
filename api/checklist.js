@@ -45,6 +45,18 @@ function apply(state,body){
     const text=String(body.text||'').trim().slice(0,280);
     if(!text||!state.groups.includes(body.group)||state.items.length>=300)return false;
     state.items.push({id:`a${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,group:body.group,text,done:false});
+  }else if(body.op==='markMany'){
+    const pairs=Array.isArray(body.pairs)?body.pairs.slice(0,300):[];
+    if(!Array.isArray(state.codes)||!pairs.length)return false;
+    state.assign=state.assign||{};
+    for(const [code,done] of pairs){
+      if(!state.codes.includes(String(code)))return false;
+      const cur=state.assign[code]||{who:'',done:false};cur.done=Boolean(done);state.assign[code]=cur;
+    }
+  }else if(body.op==='resetGroup'){
+    // apaga todos os itens de um grupo (ex.: feedbacks)
+    if(!state.groups.includes(body.group))return false;
+    state.items=state.items.filter(i=>i.group!==body.group);
   }else if(body.op==='reset'&&body.scope==='escala'){
     // limpa quem grava, quem fala e o que foi marcado como gravado; mantém o elenco
     if(!state.assign)return false;state.assign={};
@@ -85,7 +97,11 @@ export default async function handler(req,res){
       if(body.op==='reset'&&body.scope==='tudo'){
         // volta à lista inicial do roteiro (apaga elenco, escala, marcações e itens adicionados)
         if(!tpl)return res.status(400).json({error:'Ação inválida.'});
+        // grupos em body.keep (ex.: feedbacks) continuam como estavam
+        const keep=new Set((Array.isArray(body.keep)?body.keep:[]).map(String));
+        const kept=base.data.items.filter(i=>keep.has(i.group));
         base.data=JSON.parse(JSON.stringify(tpl.data));
+        base.data.items=base.data.items.filter(i=>!keep.has(i.group)).concat(kept);
       }else if(!apply(base.data,body))return res.status(400).json({error:'Ação inválida.'});
       const payload={message:`Checklist ${slug}`,branch:STATE_BRANCH,content:Buffer.from(JSON.stringify(base.data,null,1)).toString('base64')};
       if(saved)payload.sha=saved.sha;

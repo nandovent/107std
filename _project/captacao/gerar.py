@@ -37,18 +37,19 @@ def roteiro(r):
         ctl = f'''<div class="ch-ctl vp-ctl">
             <p class="vp-note"><b>Várias vozes.</b> Cada linha com uma pessoa do elenco. Sorteia e ajusta à mão.</p>
             <button type="button" class="btn-mini" data-vozes-sortear>Sortear as falas</button>
-            <label class="okd"><input type="checkbox" data-mark="{e(cod)}"> Gravado</label>
+            <label class="okd"><input type="checkbox" data-rot-mark="{e(cod)}"> Gravado <span class="prog" data-prog="{e(cod)}"></span></label>
           </div>'''
     else:
         ctl = f'''<div class="ch-ctl">
             <label class="who"><span>Quem grava</span><select data-assign="{e(cod)}" aria-label="Quem grava o roteiro {e(cod)}"><option value="">Ninguém ainda</option></select></label>
-            <label class="okd"><input type="checkbox" data-mark="{e(cod)}"> Gravado</label>
+            <label class="okd"><input type="checkbox" data-rot-mark="{e(cod)}"> Gravado <span class="prog" data-prog="{e(cod)}"></span></label>
           </div>'''
     lis = []
     for i, l in enumerate(r['todas']):
         last = i == len(r['todas']) - 1
         pick = f'<select class="line-who" data-assign="{e(cod)}·{i+1}" aria-label="Quem fala a linha {e(cod)}·{i+1}"><option value="">Quem fala?</option></select>' if r.get('vozes') else ''
-        lis.append(f'<li{" class=\"cta-line\"" if last else ""} data-line="{e(cod)}·{i+1}"><span class="lc">{e(cod)}·{i+1}</span>{e(l)}{pick}</li>')
+        lc = f'{e(cod)}·{i+1}'
+        lis.append(f'<li class="ln{" cta-line" if last else ""}" data-line="{lc}"><button type="button" class="lk" data-line-mark="{lc}" aria-pressed="false" aria-label="Marcar a fala {lc} como gravada"><span class="tick" aria-hidden="true"></span></button><div class="lt"><span class="lc">{lc}</span>{e(l)}{pick}</div></li>')
     return f'''
         <article class="ch" id="{anchor(cod)}" data-code="{e(cod)}" data-pos="{e(r['pos'])}">
           <header><span class="ch-cod">{e(cod)}</span><h3>{e(r['nome'])}</h3><span class="ch-set">Posição {e(r['pos'])}</span></header>
@@ -114,7 +115,7 @@ page = f'''<!doctype html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/site.css?v={V}">
-<link rel="stylesheet" href="/assets/css/captacao.css?v=2">
+<link rel="stylesheet" href="/assets/css/captacao.css?v=4">
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v={V}" defer></script>
 <script>try{{if(sessionStorage.getItem('107-proposta')!=='ok')document.documentElement.classList.add('locked')}}catch(e){{document.documentElement.classList.add('locked')}}</script>
@@ -167,6 +168,9 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
         <button type="button" class="btn" data-sortear>Sortear roteiros</button>
         <button type="button" class="btn ghost" data-reset="escala">Limpar escala</button>
         <button type="button" class="btn ghost" data-reset="tudo">Recomeçar do zero</button>
+      </div>
+      <div class="cast-note">
+        <p><b>Recomeçar do zero</b> apaga elenco, escala, falas gravadas e checklist. Os feedbacks continuam (têm botão próprio na seção 09).</p>
         <p>Cada pessoa recebe roteiros seguidos na ordem das posições (menos troca de lugar do tripé). Os de várias vozes têm as falas divididas entre todos.</p>
       </div>
       <p class="ck-status" data-ck-status role="status">Carregando…</p>
@@ -238,7 +242,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
       <div class="section-head" data-reveal>
         <span class="eyebrow">07 · Roteiros</span>
         <h2 class="h2">Linhas curtas. Uma por take.</h2>
-        <p class="lead">Em cada roteiro: quem grava e se já foi gravado.</p>
+        <p class="lead">Toca no círculo de cada fala quando ela estiver gravada. O “Gravado” do roteiro marca todas de uma vez.</p>
         <p class="filter-note" id="filter-note" hidden></p>
         <div class="jump">{''.join(f'<a class="chip" href="#setup-{p[0].lower()}">Posição {e(p[0])} · {e(p[1])}</a>' for p in POS if any(r['pos']==p[0] for r in ROT))}</div>
       </div>{''.join(bloco(p) for p in POS)}
@@ -263,6 +267,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
         <p class="lead">Anota o que travou, o que funcionou e o que mudar na próxima. Vai junto na exportação.</p>
       </div>
       <div class="ck-wrap" data-ck data-slug="{SLUG}" data-groups="{FEEDBACK}"></div>
+      <div class="cast-actions"><button type="button" class="btn ghost" data-reset="feedbacks">Apagar feedbacks</button></div>
     </div>
   </section>
 
@@ -288,7 +293,7 @@ else{{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offset
   <a href="/" target="_blank" rel="noopener">107std.com</a>
 </footer>
 <script type="application/json" id="cap-data">{cap_json}</script>
-<script src="/assets/js/captacao.js?v=2" defer></script>
+<script src="/assets/js/captacao.js?v=3" defer></script>
 <script src="/assets/js/checklist.js?v=4" defer></script>
 </body>
 </html>
@@ -298,7 +303,7 @@ os.makedirs(out, exist_ok=True)
 open(os.path.join(out, 'index.html'), 'w').write(page)
 
 items = [{'id': f'i{n+1}', 'group': EQUIP, 'text': t, 'done': False} for n, t in enumerate(cfg.get('equipamento', []))]
-codes = [r['cod'] for r in ROT] + [f"{r['cod']}·{i+1}" for r in ROT if r.get('vozes') for i in range(len(r['todas']))]
+codes = [r['cod'] for r in ROT] + [f"{r['cod']}·{i+1}" for r in ROT for i in range(len(r['todas']))]
 state = {'groups': [ELENCO, EQUIP, FEEDBACK],
          'placeholders': {ELENCO: 'Nome', EQUIP: '+ Adicionar item', FEEDBACK: 'Anotar feedback (o que melhorar)'},
          'peopleGroup': ELENCO, 'multi': [ELENCO], 'codes': codes, 'assign': {}, 'items': items}

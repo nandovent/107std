@@ -14,6 +14,9 @@ const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelecto
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ppl=()=>st.items.filter(i=>i.group===CAP.peopleGroup);
 const asg=c=>(st.assign&&st.assign[c])||{who:'',done:false};
+const lineDone=(c,i)=>!!asg(lineCode(c,i)).done;
+const doneCount=c=>R[c].linhas.filter((_,i)=>lineDone(c,i)).length;
+const rDone=c=>!!asg(c).done||doneCount(c)===R[c].linhas.length;
 const send=b=>window.ck&&window.ck.send(b);
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function setFilter(f){filter=f;try{localStorage.setItem(FKEY,f)}catch(_){}render()}
@@ -32,8 +35,10 @@ function render(){
     sel.value=whoOf(sel.dataset.assign);
   });
   $$('.ch').forEach(card=>{
-    const r=R[card.dataset.code],a=asg(r.cod),chk=$('input[data-mark]',card);
-    chk.checked=!!a.done;card.classList.toggle('is-done',!!a.done);
+    const r=R[card.dataset.code],chk=$('input[data-rot-mark]',card),done=rDone(r.cod),n=doneCount(r.cod);
+    chk.checked=done;card.classList.toggle('is-done',done);
+    const prog=$('[data-prog]',card);if(prog)prog.textContent=n?`${n}/${r.linhas.length}`:'';
+    $$('li[data-line]',card).forEach((li,i)=>{const d=lineDone(r.cod,i);li.classList.toggle('done',d);const b=$('.lk',li);if(b)b.setAttribute('aria-pressed',d)});
     if(r.vozes){
       const ws=r.linhas.map((_,i)=>whoOf(lineCode(r.cod,i)));
       card.hidden=filter?!ws.includes(want):false;
@@ -54,8 +59,8 @@ function render(){
   const of=id=>ORDER.filter(c=>R[c].vozes?lines(R[c],id).length>0:whoOf(c)===id);
   const loose=of('');
   const item=(c,id)=>{const r=R[c];const extra=r.vozes?` · ${lines(r,id).length===r.linhas.length?'todas as linhas':'linhas '+lines(r,id).join(', ')}`:'';
-    return `<li class="${asg(c).done?'done':''}"><a href="#ch-${c.replace(/\W/g,'-')}"><b>${esc(c)}</b>${esc(r.nome)}${esc(extra)}<i>Pos. ${esc(r.pos)}</i></a></li>`};
-  const sub=list=>{const d=list.filter(c=>asg(c).done).length,pos=[...new Set(list.map(c=>R[c].pos))];return `${list.length} ${list.length===1?'roteiro':'roteiros'} · ${d} gravado${d===1?'':'s'}${pos.length?' · posições '+pos.join(', '):''}`};
+    return `<li class="${rDone(c)?'done':''}"><a href="#ch-${c.replace(/\W/g,'-')}"><b>${esc(c)}</b>${esc(r.nome)}${esc(extra)}<i>Pos. ${esc(r.pos)}</i></a></li>`};
+  const sub=list=>{const d=list.filter(c=>rDone(c)).length,pos=[...new Set(list.map(c=>R[c].pos))];return `${list.length} ${list.length===1?'roteiro':'roteiros'} · ${d} gravado${d===1?'':'s'}${pos.length?' · posições '+pos.join(', '):''}`};
   const card=(title,id)=>{const list=of(id);return `<div class="p-card"><h3>${esc(title)}</h3><p class="p-sub">${sub(list)}</p>${list.length?`<ol>${list.map(c=>item(c,id)).join('')}</ol>`:'<p class="p-empty">Nenhum roteiro escalado ainda.</p>'}</div>`};
   const chip=(id,label,n)=>`<button type="button" data-f="${esc(id)}" aria-pressed="${filter===id}">${esc(label)}<small>${n}</small></button>`;
   let cards;
@@ -95,13 +100,13 @@ function exportText(){
   if(!st)return 'Carregando… tente de novo em alguns segundos.';
   const people=ppl(),ids=new Set(people.map(p=>p.id)),name=id=>(people.find(p=>p.id===id)||{}).text||'(sem pessoa)';
   const whoOf=c=>ids.has(asg(c).who)?asg(c).who:'';
-  const ok=c=>asg(c).done?'gravado':'NÃO GRAVADO';
+  const ok=c=>{if(rDone(c))return 'gravado';const miss=R[c].linhas.map((_,i)=>lineDone(c,i)?0:i+1).filter(Boolean);return miss.length===R[c].linhas.length?'NÃO GRAVADO':'FALTAM falas '+miss.join(', ')};
   const now=new Date().toLocaleString('pt-BR',{timeZone:'America/Sao_Paulo'});
   const L=[...CAP.exportHead,'Exportado em '+now+' (horário de Brasília)',''];
   if(CAP.regras&&CAP.regras.length)L.push('REGRAS',...CAP.regras.map(r=>'- '+r),'');
   ORDER.filter(c=>R[c].vozes).forEach(c=>{
     const r=R[c];L.push(`${r.cod} · ${r.nome.toUpperCase()} · VÁRIAS VOZES · ${ok(c)}`);
-    r.linhas.forEach((t,i)=>L.push(`${lineCode(c,i).padEnd(7)} ${name(whoOf(lineCode(c,i))).padEnd(16)}  "${t}"`));L.push('');
+    r.linhas.forEach((t,i)=>L.push(`${lineDone(c,i)?'✓':'✗'} ${lineCode(c,i).padEnd(7)} ${name(whoOf(lineCode(c,i))).padEnd(16)}  "${t}"`));L.push('');
   });
   L.push('POR PESSOA (ordem de gravação)');
   people.forEach(p=>{
@@ -125,16 +130,39 @@ document.addEventListener('ck:data',e=>{st=e.detail;render()});
 document.addEventListener('change',e=>{
   const t=e.target;
   if(t.matches('select[data-assign]')){send({op:'assign',code:t.dataset.assign,who:t.value});t.blur()}
-  else if(t.matches('input[data-mark]')){t.closest('.ch').classList.toggle('is-done',t.checked);send({op:'mark',code:t.dataset.mark,done:t.checked})}
+  else if(t.matches('input[data-rot-mark]')){
+    // roteiro inteiro: marca ou desmarca todas as falas juntas
+    const c=t.dataset.rotMark,v=t.checked;
+    $$('li[data-line]',t.closest('.ch')).forEach(li=>li.classList.toggle('done',v));
+    send({op:'markMany',pairs:[[c,v],...R[c].linhas.map((_,i)=>[lineCode(c,i),v])]});
+  }
 });
 document.addEventListener('click',e=>{
+  const lk=e.target.closest('[data-line-mark]');
+  if(lk){
+    if(!st)return;
+    const code=lk.dataset.lineMark,li=lk.closest('li'),c=lk.closest('.ch').dataset.code,v=!li.classList.contains('done');
+    li.classList.toggle('done',v);lk.setAttribute('aria-pressed',v);
+    if(navigator.vibrate)try{navigator.vibrate(10)}catch(_){}
+    const pairs=[[code,v]];
+    // a última fala marca o roteiro; desmarcar uma fala tira o roteiro de gravado
+    const others=R[c].linhas.every((_,i)=>lineCode(c,i)===code||lineDone(c,i));
+    if(v&&others)pairs.push([c,true]);
+    if(!v&&asg(c).done)pairs.push([c,false]);
+    send({op:'markMany',pairs});
+    return;
+  }
+  if(e.target.closest('[data-reset="feedbacks"]')){
+    if(confirm('Apagar todos os feedbacks do set? Não dá pra desfazer.'))send({op:'resetGroup',group:CAP.feedbackGroup});
+    return;
+  }
   if(e.target.closest('[data-reset="escala"]')){
-    if(confirm('Limpar a escala? Quem grava cada roteiro, quem fala cada linha e as marcações de gravado serão apagados para toda a equipe. O elenco continua.'))send({op:'reset',scope:'escala'});
+    if(confirm('Limpar a escala? Quem grava cada roteiro, quem fala cada linha e as falas marcadas como gravadas serão apagados para toda a equipe. O elenco continua.'))send({op:'reset',scope:'escala'});
   }
   else if(e.target.closest('[data-reset="tudo"]')){
-    const ans=prompt('Recomeçar do zero apaga elenco, escala, marcações e feedbacks para toda a equipe. Não dá pra desfazer.\n\nDigite RESET para confirmar:');
+    const ans=prompt('Recomeçar do zero apaga elenco, escala, falas gravadas e checklist para toda a equipe. Os feedbacks continuam. Não dá pra desfazer.\n\nDigite RESET para confirmar:');
     if(ans===null)return;
-    if(ans.trim().toUpperCase()==='RESET'){try{localStorage.removeItem(FKEY)}catch(_){}filter='';send({op:'reset',scope:'tudo'})}
+    if(ans.trim().toUpperCase()==='RESET'){try{localStorage.removeItem(FKEY)}catch(_){}filter='';send({op:'reset',scope:'tudo',keep:[CAP.feedbackGroup]})}
     else alert('Não apagou nada: a palavra não confere.');
   }
   else if(e.target.closest('[data-sortear]'))sortear(false);
