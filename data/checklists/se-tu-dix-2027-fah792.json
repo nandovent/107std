@@ -151,19 +151,19 @@
    "done": true
   },
   "11": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "12": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "13": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "14": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "02": {
@@ -254,7 +254,7 @@
    "discard": false
   },
   "VP·8": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "VP·9": {
@@ -267,7 +267,7 @@
    "discard": false
   },
   "VP·11": {
-   "who": "amxsx097w2xynt",
+   "who": "",
    "done": false
   },
   "VP·12": {
@@ -643,12 +643,6 @@
    "id": "amxsx097w19rzp",
    "group": "Influenciadores",
    "text": "Camila",
-   "done": false
-  },
-  {
-   "id": "amxsx097w2xynt",
-   "group": "Influenciadores",
-   "text": "Sabino",
    "done": false
   },
   {
