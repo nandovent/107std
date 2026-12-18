@@ -43,51 +43,133 @@
   "VP·11",
   "VP·12",
   "VP·13",
-  "VP·14"
+  "VP·14",
+  "02·1",
+  "02·2",
+  "02·3",
+  "02·4",
+  "02·5",
+  "02·6",
+  "04·1",
+  "04·2",
+  "04·3",
+  "04·4",
+  "04·5",
+  "5.1·1",
+  "5.1·2",
+  "5.1·3",
+  "5.1·4",
+  "5.1·5",
+  "5.1·6",
+  "08·1",
+  "08·2",
+  "08·3",
+  "08·4",
+  "08·5",
+  "08·6",
+  "01·1",
+  "01·2",
+  "01·3",
+  "01·4",
+  "01·5",
+  "01·6",
+  "1.1·1",
+  "1.1·2",
+  "1.1·3",
+  "1.1·4",
+  "1.1·5",
+  "1.2·1",
+  "1.2·2",
+  "1.2·3",
+  "1.2·4",
+  "1.2·5",
+  "1.3·1",
+  "1.3·2",
+  "1.3·3",
+  "1.3·4",
+  "1.3·5",
+  "03·1",
+  "03·2",
+  "03·3",
+  "03·4",
+  "03·5",
+  "05·1",
+  "05·2",
+  "05·3",
+  "05·4",
+  "05·5",
+  "06·1",
+  "06·2",
+  "06·3",
+  "06·4",
+  "07·1",
+  "07·2",
+  "07·3",
+  "07·4",
+  "09·1",
+  "09·2",
+  "09·3",
+  "10·1",
+  "10·2",
+  "10·3",
+  "10·4",
+  "11·1",
+  "11·2",
+  "11·3",
+  "12·1",
+  "12·2",
+  "12·3",
+  "13·1",
+  "13·2",
+  "13·3",
+  "14·1",
+  "14·2",
+  "14·3",
+  "14·4"
  ],
  "assign": {
   "10": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "11": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "12": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "13": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "14": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "02": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "04": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "5.1": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "08": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "01": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "1.1": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "1.2": {
@@ -115,19 +197,19 @@
    "done": false
   },
   "09": {
-   "who": "amxsd2qe208mfh",
-   "done": false
-  },
-  "VP·1": {
-   "who": "amxsd2qe22zhkd",
-   "done": false
-  },
-  "VP·2": {
    "who": "amxsd2qe21kuni",
    "done": false
   },
-  "VP·3": {
+  "VP·1": {
+   "who": "amxsd2qe21kuni",
+   "done": false
+  },
+  "VP·2": {
    "who": "amxsd2qe208mfh",
+   "done": false
+  },
+  "VP·3": {
+   "who": "amxsd2qe22zhkd",
    "done": false
   },
   "VP·4": {
@@ -155,15 +237,15 @@
    "done": false
   },
   "VP·10": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe208mfh",
    "done": false
   },
   "VP·11": {
-   "who": "amxsd2qe22zhkd",
+   "who": "amxsd2qe21kuni",
    "done": false
   },
   "VP·12": {
-   "who": "amxsd2qe208mfh",
+   "who": "amxsd2qe22zhkd",
    "done": false
   },
   "VP·13": {
@@ -171,7 +253,7 @@
    "done": false
   },
   "VP·14": {
-   "who": "amxsd2qe21kuni",
+   "who": "amxsd2qe22zhkd",
    "done": false
   },
   "VP": {
