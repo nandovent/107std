@@ -255,7 +255,8 @@
   },
   "VP·8": {
    "who": "amxt1em5v0frdq",
-   "done": false
+   "done": true,
+   "discard": false
   },
   "VP·9": {
    "who": "amxsx097w4mq6h",
