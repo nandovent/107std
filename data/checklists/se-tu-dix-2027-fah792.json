@@ -671,7 +671,7 @@
   "01·1": {
    "who": "",
    "done": false,
-   "discard": true
+   "discard": false
   },
   "VP": {
    "who": "",
