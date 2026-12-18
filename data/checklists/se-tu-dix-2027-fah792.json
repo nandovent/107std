@@ -676,6 +676,11 @@
   "VP": {
    "who": "",
    "done": true
+  },
+  "06·1": {
+   "who": "",
+   "done": true,
+   "discard": false
   }
  },
  "items": [
