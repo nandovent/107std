@@ -656,7 +656,7 @@
   "01·4": {
    "who": "",
    "done": false,
-   "discard": true
+   "discard": false
   },
   "01·3": {
    "who": "",
