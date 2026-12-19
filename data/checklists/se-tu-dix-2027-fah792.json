@@ -323,8 +323,8 @@
   },
   "02·1": {
    "who": "",
-   "done": true,
-   "discard": false
+   "done": false,
+   "discard": true
   },
   "02·2": {
    "who": "",
