@@ -6,28 +6,38 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <title>Teleprompter · 107 Studios</title>
 <meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="/assets/images/star.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
-html,body{height:100%;background:#000;color:#fff;font-family:system-ui,sans-serif;overflow:hidden}
-button{font:600 17px system-ui;background:#262626;color:#fff;border:0;border-radius:10px;padding:0 16px;height:48px;min-width:48px}
-button.on{background:#ffd400;color:#000}
-button.go{background:#1faa59}
-#edit{height:100%;display:flex;flex-direction:column;padding:16px;gap:12px}
-#txt{flex:1;min-height:0;background:#111;color:#fff;border:1px solid #333;border-radius:10px;padding:16px;font:20px/1.5 system-ui;resize:none}
+html,body{height:100%;background:#000;color:#fff;font-family:Montserrat,system-ui,sans-serif;overflow:hidden}
+button{font:700 15px Montserrat,system-ui;background:#262626;color:#FCFAE3;border:0;border-radius:999px;padding:0 16px;height:48px;min-width:48px}
+button.on{background:#EF431D;color:#FCFAE3}
+button.go{background:#EF431D}
+#edit{height:100%;height:100dvh;display:flex;flex-direction:column;padding:18px 24px;gap:14px;background:#101010;color:#FCFAE3}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{display:block;height:44px;width:auto}
+h1{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#EF431D}
+#txt{flex:1;min-height:0;background:#FCFAE3;color:#101010;border:0;border-radius:18px;padding:20px;font:500 20px/1.5 Montserrat,system-ui;resize:none}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
 #play{display:none;position:fixed;inset:0;touch-action:none;user-select:none;-webkit-user-select:none}
 #stage{position:absolute;inset:0;overflow:hidden}
 #roll{position:absolute;left:0;right:0;top:0;white-space:pre-wrap;overflow-wrap:break-word;text-align:center;font-weight:700;line-height:1.4;will-change:transform}
-#mark{position:absolute;left:8px;top:35%;margin-top:-14px;border:14px solid transparent;border-left-color:#ffd400}
+#mark{position:absolute;left:8px;top:35%;margin-top:-14px;border:14px solid transparent;border-left-color:#EF431D}
 #bar{position:absolute;left:0;right:0;bottom:0;padding:10px 8px;background:rgba(0,0,0,.88);display:flex;gap:8px 14px;justify-content:center;align-items:center;flex-wrap:wrap}
 #bar.hide{display:none}
 .g{display:flex;align-items:center;gap:6px}
 .g span{font-size:14px;color:#bbb;min-width:84px;text-align:center}
-#count{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font:800 30vh system-ui;color:#ffd400;pointer-events:none}
+#count{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font:800 30vh system-ui;color:#EF431D;pointer-events:none}
+#gear{position:absolute;top:8px;right:8px;display:none;background:transparent;font-size:22px;opacity:.25}
+.clean #gear{display:block}
+.clean #mark{display:none}
 </style>
 </head>
 <body>
 <div id="edit">
+  <header><a href="/"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"></a><h1>Teleprompter</h1></header>
   <textarea id="txt" placeholder="Cole ou digite o roteiro aqui…"></textarea>
   <div class="row">
     <button id="clear">Limpar</button>
@@ -38,6 +48,7 @@ button.go{background:#1faa59}
 <div id="play">
   <div id="stage"><div id="roll"></div><div id="mark"></div></div>
   <div id="count"></div>
+  <button id="gear" aria-label="Mostrar controles">⚙</button>
   <div id="bar">
     <button id="back">✎ Texto</button>
     <button id="restart">⏮ Início</button>
@@ -83,8 +94,9 @@ function frame(t){
 async function wake(){try{lock=await navigator.wakeLock.request('screen')}catch(e){}}
 function showBar(auto){clearTimeout(hideT);$('bar').classList.remove('hide');if(auto)hideT=setTimeout(()=>run&&$('bar').classList.add('hide'),2000)}
 function cancelCount(){clearInterval(timer);timer=null;$('count').style.display='none'}
-function pause(){run=false;cancelCount();$('pp').textContent='▶ Rodar';showBar()}
-function go(){run=true;last=0;$('pp').textContent='⏸ Pausar';showBar(true);requestAnimationFrame(frame)}
+const isClean=()=>$('play').classList.contains('clean');
+function pause(){run=false;cancelCount();$('pp').textContent='▶ Rodar';if(!isClean())showBar()}
+function go(){run=true;last=0;$('pp').textContent='⏸ Pausar';if(!isClean())showBar(true);requestAnimationFrame(frame)}
 function toggle(){
   if(run||timer)return pause();
   wake();
@@ -99,14 +111,23 @@ $('start').onclick=()=>{
   $('edit').style.display='none';$('play').style.display='block';
   y=0;apply();pause();wake();
 };
-$('back').onclick=()=>{pause();$('play').style.display='none';$('edit').style.display='flex'};
+$('back').onclick=()=>{setClean(false);pause();$('play').style.display='none';$('edit').style.display='flex'};
 $('clear').onclick=()=>{const b=$('clear');if(b.dataset.ok){$('txt').value='';save();delete b.dataset.ok;b.textContent='Limpar'}else{b.dataset.ok=1;b.textContent='Toque de novo para apagar';setTimeout(()=>{delete b.dataset.ok;b.textContent='Limpar'},3000)}};
 $('txt').oninput=save;
 $('pp').onclick=toggle;
 $('restart').onclick=()=>{pause();y=0;draw()};
 $('mh').onclick=()=>{S.mh=!S.mh;apply()};
 $('mv').onclick=()=>{S.mv=!S.mv;apply()};
-$('full').onclick=()=>{const d=document,e=d.documentElement;try{if(d.fullscreenElement||d.webkitFullscreenElement)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const p=(e.requestFullscreen||e.webkitRequestFullscreen).call(e);p&&p.catch(()=>{})}}catch(x){}};
+function setClean(on){
+  $('play').classList.toggle('clean',on);
+  $('full').textContent=on?'Sair da tela cheia':'Tela cheia';
+  clearTimeout(hideT);$('bar').classList.toggle('hide',on);
+  const d=document,e=d.documentElement,fs=d.fullscreenElement||d.webkitFullscreenElement;
+  try{if(on!==!!fs){const f=on?(e.requestFullscreen||e.webkitRequestFullscreen):(d.exitFullscreen||d.webkitExitFullscreen);const q=f&&f.call(on?e:d);q&&q.catch(()=>{})}}catch(x){}
+}
+$('full').onclick=()=>setClean(!isClean());
+$('gear').onclick=()=>{clearTimeout(hideT);$('bar').classList.toggle('hide')};
+['fullscreenchange','webkitfullscreenchange'].forEach(n=>document.addEventListener(n,()=>{if(!(document.fullscreenElement||document.webkitFullscreenElement)&&isClean())setClean(false)}));
 document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>step(b.dataset.k,+b.dataset.d));
 // toque = roda/pausa; arrastar = reposiciona
 let p=null;
