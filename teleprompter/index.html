@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Teleprompter · 107 Studios</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;color:#fff;font-family:system-ui,sans-serif;overflow:hidden}
+button{font:600 17px system-ui;background:#262626;color:#fff;border:0;border-radius:10px;padding:0 16px;height:48px;min-width:48px}
+button.on{background:#ffd400;color:#000}
+button.go{background:#1faa59}
+#edit{height:100%;display:flex;flex-direction:column;padding:16px;gap:12px}
+#txt{flex:1;min-height:0;background:#111;color:#fff;border:1px solid #333;border-radius:10px;padding:16px;font:20px/1.5 system-ui;resize:none}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
+#play{display:none;position:fixed;inset:0;touch-action:none;user-select:none;-webkit-user-select:none}
+#stage{position:absolute;inset:0;overflow:hidden}
+#roll{position:absolute;left:0;right:0;top:0;white-space:pre-wrap;overflow-wrap:break-word;text-align:center;font-weight:700;line-height:1.4;will-change:transform}
+#mark{position:absolute;left:8px;top:35%;margin-top:-14px;border:14px solid transparent;border-left-color:#ffd400}
+#bar{position:absolute;left:0;right:0;bottom:0;padding:10px 8px;background:rgba(0,0,0,.88);display:flex;gap:8px 14px;justify-content:center;align-items:center;flex-wrap:wrap}
+#bar.hide{display:none}
+.g{display:flex;align-items:center;gap:6px}
+.g span{font-size:14px;color:#bbb;min-width:84px;text-align:center}
+#count{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font:800 30vh system-ui;color:#ffd400;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="edit">
+  <textarea id="txt" placeholder="Cole ou digite o roteiro aqui…"></textarea>
+  <div class="row">
+    <button id="clear">Limpar</button>
+    <button class="go" id="start">Abrir teleprompter ▶</button>
+  </div>
+</div>
+
+<div id="play">
+  <div id="stage"><div id="roll"></div><div id="mark"></div></div>
+  <div id="count"></div>
+  <div id="bar">
+    <button id="back">✎ Texto</button>
+    <button id="restart">⏮ Início</button>
+    <button id="pp" class="go">▶ Rodar</button>
+    <div class="g"><button data-k="speed" data-d="-2">−</button><span id="v-speed"></span><button data-k="speed" data-d="2">+</button></div>
+    <div class="g"><button data-k="font" data-d="-4">A−</button><span id="v-font"></span><button data-k="font" data-d="4">A+</button></div>
+    <div class="g"><button data-k="margin" data-d="-2">−</button><span id="v-margin"></span><button data-k="margin" data-d="2">+</button></div>
+    <button id="mh">Espelhar ↔</button>
+    <button id="mv">Inverter ↕</button>
+    <button id="full">Tela cheia</button>
+  </div>
+</div>
+
+<script>
+const $=i=>document.getElementById(i);
+const S={speed:24,font:64,margin:8,mh:false,mv:false};
+const lim={speed:[2,100],font:[24,160],margin:[0,30]};
+try{Object.assign(S,JSON.parse(localStorage.getItem('tp-cfg'))||{});$('txt').value=localStorage.getItem('tp-txt')||''}catch(e){}
+const save=()=>{try{localStorage.setItem('tp-cfg',JSON.stringify(S));localStorage.setItem('tp-txt',$('txt').value)}catch(e){}};
+let y=0,run=false,last=0,timer=null,hideT=null,lock=null;
+const stage=$('stage'),roll=$('roll');
+const max=()=>Math.max(0,roll.offsetHeight-stage.clientHeight*0.8);
+const draw=()=>{y=Math.min(Math.max(y,0),max());roll.style.transform='translate3d(0,'+(-y)+'px,0)'};
+function apply(){
+  const before=max()?y/max():0;
+  roll.style.fontSize=S.font+'px';
+  roll.style.padding=(stage.clientHeight*0.35)+'px '+S.margin+'vw '+(stage.clientHeight*0.5)+'px';
+  y=before*max();
+  stage.style.transform='scale('+(S.mh?-1:1)+','+(S.mv?-1:1)+')';
+  $('v-speed').textContent='Veloc. '+S.speed;
+  $('v-font').textContent='Fonte '+S.font;
+  $('v-margin').textContent='Margem '+S.margin;
+  $('mh').classList.toggle('on',S.mh);$('mv').classList.toggle('on',S.mv);
+  draw();save();
+}
+function frame(t){
+  if(!run)return;
+  if(last){y+=S.speed*S.font*0.03*Math.min(t-last,100)/1000;draw()}
+  last=t;
+  if(y>=max())return pause();
+  requestAnimationFrame(frame);
+}
+async function wake(){try{lock=await navigator.wakeLock.request('screen')}catch(e){}}
+function showBar(auto){clearTimeout(hideT);$('bar').classList.remove('hide');if(auto)hideT=setTimeout(()=>run&&$('bar').classList.add('hide'),2000)}
+function cancelCount(){clearInterval(timer);timer=null;$('count').style.display='none'}
+function pause(){run=false;cancelCount();$('pp').textContent='▶ Rodar';showBar()}
+function go(){run=true;last=0;$('pp').textContent='⏸ Pausar';showBar(true);requestAnimationFrame(frame)}
+function toggle(){
+  if(run||timer)return pause();
+  wake();
+  if(y>=max())y=0;
+  draw();
+  let n=3;$('count').textContent=n;$('count').style.display='flex';$('bar').classList.add('hide');
+  timer=setInterval(()=>{if(--n)$('count').textContent=n;else{cancelCount();go()}},1000);
+}
+function step(k,d){S[k]=Math.min(Math.max(S[k]+d,lim[k][0]),lim[k][1]);apply();if(run)showBar(true)}
+$('start').onclick=()=>{
+  roll.textContent=$('txt').value.trim()||'Cole o seu roteiro na tela anterior.';
+  $('edit').style.display='none';$('play').style.display='block';
+  y=0;apply();pause();wake();
+};
+$('back').onclick=()=>{pause();$('play').style.display='none';$('edit').style.display='flex'};
+$('clear').onclick=()=>{const b=$('clear');if(b.dataset.ok){$('txt').value='';save();delete b.dataset.ok;b.textContent='Limpar'}else{b.dataset.ok=1;b.textContent='Toque de novo para apagar';setTimeout(()=>{delete b.dataset.ok;b.textContent='Limpar'},3000)}};
+$('txt').oninput=save;
+$('pp').onclick=toggle;
+$('restart').onclick=()=>{pause();y=0;draw()};
+$('mh').onclick=()=>{S.mh=!S.mh;apply()};
+$('mv').onclick=()=>{S.mv=!S.mv;apply()};
+$('full').onclick=()=>{const d=document,e=d.documentElement;try{if(d.fullscreenElement||d.webkitFullscreenElement)(d.exitFullscreen||d.webkitExitFullscreen).call(d);else{const p=(e.requestFullscreen||e.webkitRequestFullscreen).call(e);p&&p.catch(()=>{})}}catch(x){}};
+document.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>step(b.dataset.k,+b.dataset.d));
+// toque = roda/pausa; arrastar = reposiciona
+let p=null;
+stage.onpointerdown=e=>{p={last:e.clientY,start:e.clientY,moved:false};stage.setPointerCapture(e.pointerId)};
+stage.onpointermove=e=>{if(!p)return;if(Math.abs(e.clientY-p.start)>10)p.moved=true;if(p.moved){y-=(e.clientY-p.last)*(S.mv?-1:1);draw()}p.last=e.clientY};
+stage.onpointerup=()=>{if(p&&!p.moved)toggle();p=null};
+stage.onpointercancel=()=>p=null;
+// teclado / controle bluetooth
+addEventListener('keydown',e=>{
+  if($('play').style.display!=='block')return;
+  const k={' ':toggle,Enter:toggle,ArrowUp:()=>step('speed',2),ArrowDown:()=>step('speed',-2),ArrowRight:()=>step('font',4),ArrowLeft:()=>step('font',-4),PageUp:()=>{y-=stage.clientHeight*0.3;draw()},PageDown:()=>{y+=stage.clientHeight*0.3;draw()},Home:()=>{pause();y=0;draw()}}[e.key];
+  if(k){e.preventDefault();document.activeElement.blur();k()}
+});
+addEventListener('resize',()=>$('play').style.display==='block'&&apply());
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if($('play').style.display==='block')wake()});
+</script>
+</body>
+</html>
