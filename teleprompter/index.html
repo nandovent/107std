@@ -15,10 +15,18 @@ html,body{height:100%;background:#000;color:#fff;font-family:Montserrat,system-u
 button{font:700 15px Montserrat,system-ui;background:#262626;color:#FCFAE3;border:0;border-radius:999px;padding:0 16px;height:48px;min-width:48px}
 button.on{background:#EF431D;color:#FCFAE3}
 button.go{background:#EF431D}
-#edit{height:100%;height:100dvh;display:flex;flex-direction:column;padding:18px 24px;gap:14px;background:#101010;color:#FCFAE3}
+[hidden]{display:none!important}
+.view{height:100%;height:100dvh;display:flex;flex-direction:column;padding:18px 24px;gap:14px;background:#101010;color:#FCFAE3}
 header{display:flex;align-items:center;justify-content:space-between;gap:16px}
 header img{display:block;height:44px;width:auto}
 h1{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#EF431D}
+input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20px;height:48px;font:600 17px Montserrat,system-ui;min-width:0}
+.msg{font-size:13px;color:#bbb;text-align:center;min-height:18px}
+#list{flex:1;min-height:0;overflow:auto;display:flex;flex-direction:column;gap:10px}
+.item{display:flex;flex-wrap:wrap;align-items:center;gap:10px;background:#1c1c1c;border-radius:18px;padding:14px 16px}
+.item div{flex:1 1 220px;min-width:0}
+.item b{display:block;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.item small{color:#999;font-size:12px}
 #txt{flex:1;min-height:0;background:#FCFAE3;color:#101010;border:0;border-radius:18px;padding:20px;font:500 20px/1.5 Montserrat,system-ui;resize:none}
 .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;justify-content:center}
 #play{display:none;position:fixed;inset:0;touch-action:none;user-select:none;-webkit-user-select:none}
@@ -36,11 +44,26 @@ h1{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
 </style>
 </head>
 <body>
-<div id="edit">
+<div id="home" class="view">
   <header><a href="/"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"></a><h1>Teleprompter</h1></header>
+  <form id="login" class="row" hidden>
+    <input id="pass" type="password" placeholder="Senha do painel admin" autocomplete="current-password">
+    <button class="go">Entrar</button>
+  </form>
+  <div class="row"><button class="go" id="new">+ Novo texto</button><button id="sync">↻ Atualizar</button></div>
+  <p class="msg" id="msg1" role="status"></p>
+  <div id="list"></div>
+</div>
+
+<div id="edit" class="view" hidden>
+  <header><a href="/"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"></a><h1>Teleprompter</h1></header>
+  <input id="title" maxlength="80" placeholder="Título (ex.: Cliente, vídeo 1)">
   <textarea id="txt" placeholder="Cole ou digite o roteiro aqui…"></textarea>
+  <p class="msg" id="msg2" role="status"></p>
   <div class="row">
-    <button id="clear">Limpar</button>
+    <button id="leave">← Textos</button>
+    <button id="del">Apagar</button>
+    <button id="savebtn">Salvar</button>
     <button class="go" id="start">Abrir teleprompter ▶</button>
   </div>
 </div>
@@ -66,8 +89,8 @@ h1{font-size:15px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
 const $=i=>document.getElementById(i);
 const S={speed:24,font:64,margin:8,mh:false,mv:false};
 const lim={speed:[2,100],font:[24,160],margin:[0,30]};
-try{Object.assign(S,JSON.parse(localStorage.getItem('tp-cfg'))||{});$('txt').value=localStorage.getItem('tp-txt')||''}catch(e){}
-const save=()=>{try{localStorage.setItem('tp-cfg',JSON.stringify(S));localStorage.setItem('tp-txt',$('txt').value)}catch(e){}};
+try{Object.assign(S,JSON.parse(localStorage.getItem('tp-cfg'))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem('tp-cfg',JSON.stringify(S))}catch(e){}};
 let y=0,run=false,last=0,timer=null,hideT=null,lock=null;
 const stage=$('stage'),roll=$('roll');
 const max=()=>Math.max(0,roll.offsetHeight-stage.clientHeight*0.8);
@@ -107,13 +130,82 @@ function toggle(){
 }
 function step(k,d){S[k]=Math.min(Math.max(S[k]+d,lim[k][0]),lim[k][1]);apply();if(run)showBar(true)}
 $('start').onclick=()=>{
-  roll.textContent=$('txt').value.trim()||'Cole o seu roteiro na tela anterior.';
-  $('edit').style.display='none';$('play').style.display='block';
-  y=0;apply();pause();wake();
+  if(!$('txt').value.trim())return say('Cole ou digite um texto primeiro.');
+  play($('txt').value);
 };
-$('back').onclick=()=>{setClean(false);pause();$('play').style.display='none';$('edit').style.display='flex'};
-$('clear').onclick=()=>{const b=$('clear');if(b.dataset.ok){$('txt').value='';save();delete b.dataset.ok;b.textContent='Limpar'}else{b.dataset.ok=1;b.textContent='Toque de novo para apagar';setTimeout(()=>{delete b.dataset.ok;b.textContent='Limpar'},3000)}};
-$('txt').oninput=save;
+function play(text){
+  roll.textContent=text.trim();
+  from=$('edit').hidden?'home':'edit';
+  $('home').hidden=$('edit').hidden=true;$('play').style.display='block';
+  y=0;apply();pause();wake();
+}
+$('back').onclick=()=>{setClean(false);pause();$('play').style.display='none';if(from==='home'){const t=texts.find(t=>t.id===current);if(t)return openEditor(t)}$('edit').hidden=false};
+// ---------- cadastro de textos ----------
+let from='edit',current='',saved='',texts=[],pass='';
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}};
+pass=store('tp-pass')||'';
+if(store('tp-txt')&&store('tp-draft')===null)store('tp-draft',JSON.stringify({id:'',titulo:'',texto:store('tp-txt')}));
+try{texts=JSON.parse(store('tp-list'))||[]}catch(e){}
+const say=m=>{$('msg1').textContent=$('msg2').textContent=m};
+const snap=()=>$('title').value+'\n'+$('txt').value;
+const draft=()=>store('tp-draft',JSON.stringify({id:current,titulo:$('title').value,texto:$('txt').value}));
+function disarm(b){if(b.dataset.label){b.textContent=b.dataset.label;delete b.dataset.label}}
+function confirmTap(b,label){if(b.dataset.label){disarm(b);return true}b.dataset.label=b.textContent;b.textContent=label;setTimeout(()=>disarm(b),3000);return false}
+function render(){
+  const list=$('list');list.textContent='';
+  if(!texts.length){const p=document.createElement('p');p.className='msg';p.textContent=pass?'Nenhum texto salvo ainda.':'Entre com a senha para ver os textos salvos.';list.append(p)}
+  texts.forEach(t=>{
+    const item=document.createElement('div');item.className='item';
+    const info=document.createElement('div'),name=document.createElement('b'),when=document.createElement('small');
+    name.textContent=t.titulo;when.textContent=new Date(t.atualizado).toLocaleString('pt-BR',{dateStyle:'short',timeStyle:'short'});
+    info.append(name,when);
+    const ed=document.createElement('button');ed.textContent='Editar';ed.onclick=()=>openEditor(t);
+    const go=document.createElement('button');go.className='go';go.textContent='Teleprompter ▶';go.onclick=()=>{current=t.id;$('title').value=t.titulo;$('txt').value=t.texto;saved=snap();play(t.texto)};
+    item.append(info,ed,go);list.append(item);
+  });
+}
+async function call(body){
+  const r=await fetch('/api/teleprompter',{method:body?'POST':'GET',cache:'no-store',headers:{'x-admin-password':pass,'Content-Type':'application/json'},body:body&&JSON.stringify(body)});
+  const d=await r.json().catch(()=>({}));
+  if(r.status===401){pass='';store('tp-pass','');$('login').hidden=false}
+  if(!r.ok)throw new Error(d.error||'Erro ao acessar os textos.');
+  texts=d.textos;store('tp-list',JSON.stringify(texts));render();
+}
+const fail=e=>say(e instanceof TypeError?'Sem internet. Mostrando o que está salvo neste aparelho.':e.message);
+async function sync(){
+  $('login').hidden=!!pass;render();
+  if(!pass)return;
+  say('Atualizando…');
+  try{await call();say('')}catch(e){fail(e)}
+}
+function openEditor(t){
+  current=t?t.id:'';$('title').value=t?t.titulo:'';$('txt').value=t?t.texto:'';saved=snap();
+  $('del').hidden=!t;say('');$('home').hidden=true;$('edit').hidden=false;
+}
+function showHome(){$('edit').hidden=true;$('home').hidden=false;store('tp-draft','');sync()}
+$('login').onsubmit=e=>{e.preventDefault();pass=$('pass').value;store('tp-pass',pass);$('pass').value='';sync()};
+$('new').onclick=()=>openEditor();
+$('sync').onclick=sync;
+$('leave').onclick=()=>{if(snap()===saved||confirmTap($('leave'),'Sair sem salvar?'))showHome()};
+$('savebtn').onclick=async()=>{
+  if(!$('txt').value.trim())return say('Cole ou digite um texto primeiro.');
+  if(!pass){showHomeKeep();return}
+  current=current||Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  const sent=snap();say('Salvando…');$('savebtn').disabled=true;
+  try{await call({op:'save',id:current,titulo:$('title').value,texto:$('txt').value});saved=sent;draft();$('del').hidden=false;say('Salvo. Já aparece nos outros aparelhos.')}
+  catch(e){say(e instanceof TypeError?'Sem internet: o texto NÃO foi salvo no site.':e.message)}
+  $('savebtn').disabled=false;
+};
+// sem senha: vai para a tela de entrada sem perder o que foi digitado
+function showHomeKeep(){draft();$('edit').hidden=true;$('home').hidden=false;$('login').hidden=false;say('Entre com a senha e toque em + Novo texto: o texto digitado volta.')}
+$('new').onclick=()=>{let d=null;try{d=JSON.parse(store('tp-draft'))}catch(e){}openEditor();if(d&&!d.id&&d.texto){$('title').value=d.titulo;$('txt').value=d.texto}};
+$('del').onclick=async()=>{
+  if(!confirmTap($('del'),'Apagar mesmo?'))return;
+  try{await call({op:'delete',id:current});showHome()}catch(e){fail(e)}
+};
+$('txt').oninput=$('title').oninput=draft;
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!$('home').hidden)sync()});
+sync();
 $('pp').onclick=toggle;
 $('restart').onclick=()=>{pause();y=0;draw()};
 $('mh').onclick=()=>{S.mh=!S.mh;apply()};
