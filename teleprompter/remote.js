@@ -12,6 +12,9 @@ document.head.append(el(`<style>
 #rem-box{position:relative;overflow:hidden;background:#000;border-radius:10px}
 #rem-stage{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0}
 #rem-roll{position:absolute;left:0;right:0;top:0;white-space:pre-wrap;overflow-wrap:break-word;text-align:center;font-weight:700;line-height:1.4;transition:transform .12s linear}
+#rem-dim,#rem-mark{position:absolute;pointer-events:none}
+#rem-dim{inset:0}
+#rem-mark{left:8px;top:35%;border:14px solid transparent;border-left-color:#EF431D}
 #rem-count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 20vh Montserrat;color:#EF431D}
 </style>`));
 
@@ -75,7 +78,11 @@ function fit(){
 function receive(m){
   if(!view)return;
   if(m.t==='idle'){doc=null;q('#rem-box').style.display='none';status('Conectado. Abra um texto no tablet.');return}
-  if(m.t==='doc'){doc=m;const r=q('#rem-roll');r.textContent=m.text;r.style.fontSize=m.font;r.style.padding=m.pad;q('#rem-box').style.display='';status('Conectado');fit()}
+  if(m.t==='doc'){doc=m;const r=q('#rem-roll');r.textContent=m.text;r.style.fontSize=m.font;r.style.padding=m.pad;
+    const f=parseFloat(m.font),top=m.h*0.35,end=top+f*1.4*2;
+    q('#rem-dim').style.background='linear-gradient(transparent '+end+'px,rgba(0,0,0,.72) '+(end+f*0.7)+'px)';
+    q('#rem-mark').style.marginTop=(f*0.7-14)+'px';
+    q('#rem-box').style.display='';status('Conectado');fit()}
   if(m.t==='pos'){
     q('#rem-roll').style.transform='translate3d(0,'+(-m.y)+'px,0)';
     q('#rem-count').textContent=m.count;
@@ -102,7 +109,7 @@ function leave(){clearTimeout(retry);view&&view.remove();view=null;me&&me.destro
 function openRemote(){
   view=el(`<div id="rem">
     <div class="row"><span class="msg" id="rem-status"></span></div>
-    <div id="rem-area"><div id="rem-box" style="display:none"><div id="rem-stage"><div id="rem-roll"></div></div><div id="rem-count"></div></div></div>
+    <div id="rem-area"><div id="rem-box" style="display:none"><div id="rem-stage"><div id="rem-roll"></div><div id="rem-dim"></div><div id="rem-mark"></div></div><div id="rem-count"></div></div></div>
     <p class="msg" id="rem-info"></p>
     <div class="row"><button id="rem-restart">⏮ Início</button><button id="rem-pp" class="go">▶ Rodar</button></div>
     <div class="row"><button data-s="speed" data-d="-1">− Veloc.</button><button data-s="speed" data-d="1">+ Veloc.</button><button data-s="font" data-d="-1">A−</button><button data-s="font" data-d="1">A+</button></div>
@@ -113,10 +120,12 @@ function openRemote(){
   q('#rem-restart').onclick=()=>send({c:'restart'});
   view.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>send({c:'step',k:b.dataset.s,d:+b.dataset.d}));
   q('#rem-leave').onclick=leave;
-  let p=null;const a=q('#rem-area');
-  a.onpointerdown=e=>{p=e.clientY;a.setPointerCapture(e.pointerId)};
-  a.onpointermove=e=>{if(p===null)return;send({c:'seek',dy:(p-e.clientY)/(view.k||1)});p=e.clientY};
-  a.onpointerup=a.onpointercancel=()=>p=null;
+  // toque = roda/pausa; arrastar = reposiciona
+  let p=null;const a=q('#rem-area'),box=q('#rem-box');
+  a.onpointerdown=e=>{p={last:e.clientY,start:e.clientY,moved:false,onText:box.contains(e.target)};a.setPointerCapture(e.pointerId)};
+  a.onpointermove=e=>{if(!p)return;if(Math.abs(e.clientY-p.start)>10)p.moved=true;if(p.moved){send({c:'seek',dy:(p.last-e.clientY)/(view.k||1)});p.last=e.clientY}};
+  a.onpointerup=()=>{if(p&&!p.moved&&p.onText)send({c:'toggle'});p=null};
+  a.onpointercancel=()=>p=null;
   connect();
 }
 function askCode(){
