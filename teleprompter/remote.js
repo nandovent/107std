@@ -1,8 +1,8 @@
 // Controle por outro aparelho. As mensagens passam por servidores MQTT públicos
 // (sem conta), criptografadas com uma chave tirada do código de conexão.
-// Usa três ao mesmo tempo (um deles na porta 443): se um falhar, os outros seguram.
+// Usa vários ao mesmo tempo (três na porta 443): se um falhar, os outros seguram.
 (()=>{
-const BROKERS=window.TP_BROKERS||['wss://mqtt.eclipseprojects.io/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
+const BROKERS=window.TP_BROKERS||['wss://public:public@public.cloud.shiftr.io','wss://demo@demo.tbmq.io/mqtt','wss://mqtt.eclipseprojects.io/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
 const ABC='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const rand=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('');
 const b64=u=>{let t='';for(let i=0;i<u.length;i+=0x8000)t+=String.fromCharCode(...u.subarray(i,i+0x8000));return btoa(t)};
