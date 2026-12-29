@@ -1,0 +1,132 @@
+// Controle pelo celular: conexão direta (WebRTC) entre os aparelhos.
+// O servidor público do PeerJS só serve para um encontrar o outro pelo código.
+(()=>{
+const PREFIX='107std-tp-';
+const make=id=>id?new Peer(id,window.TP_PEER||{}):new Peer(window.TP_PEER||{});
+const el=(h)=>{const d=document.createElement('div');d.innerHTML=h.trim();return d.firstChild};
+document.head.append(el(`<style>
+.sheet{position:fixed;inset:0;z-index:9;background:rgba(16,16,16,.96);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:20px;text-align:center}
+.sheet strong{font-size:14vw;letter-spacing:.12em;color:#EF431D}
+#rem{position:fixed;inset:0;z-index:8;background:#101010;display:flex;flex-direction:column;gap:10px;padding:10px}
+#rem-area{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;touch-action:none;user-select:none;-webkit-user-select:none}
+#rem-box{position:relative;overflow:hidden;background:#000;border-radius:10px}
+#rem-stage{position:absolute;left:0;top:0;overflow:hidden;transform-origin:0 0}
+#rem-roll{position:absolute;left:0;right:0;top:0;white-space:pre-wrap;overflow-wrap:break-word;text-align:center;font-weight:700;line-height:1.4;transition:transform .12s linear}
+#rem-count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 20vh Montserrat;color:#EF431D}
+</style>`));
+
+// ---------- tablet: mostra o código e obedece ----------
+let host=null,conn=null,code='',sheet=null,docKey='';
+try{code=sessionStorage.getItem('tp-code')||''}catch(e){}
+const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);try{sessionStorage.setItem('tp-code',code)}catch(e){}};
+const closeSheet=()=>{sheet&&sheet.remove();sheet=null};
+function showCode(msg){
+  closeSheet();
+  sheet=el(`<div class="sheet"><p>No celular, abra o Teleprompter, toque em <b>Controlar tablet</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
+  sheet.querySelector('button').onclick=closeSheet;document.body.append(sheet);
+}
+function startHost(){
+  if(host&&!host.destroyed)return showCode(conn&&conn.open?'Celular conectado.':'Aguardando o celular…');
+  if(!code)newCode();
+  showCode('Conectando…');
+  host=make(PREFIX+code);
+  host.on('open',()=>sheet&&showCode('Aguardando o celular…'));
+  host.on('connection',c=>{
+    c.on('open',()=>{if(conn&&conn!==c)conn.close();conn=c;docKey='';closeSheet()});
+    c.on('data',command);
+  });
+  host.on('disconnected',()=>setTimeout(()=>host&&!host.destroyed&&host.reconnect(),1500));
+  host.on('error',e=>{
+    if(e.type==='unavailable-id'){host.destroy();newCode();startHost()}
+    else if(sheet)showCode('Não consegui conectar. Confira a internet e tente de novo.');
+    if(e.type!=='unavailable-id'&&!host.open){host.destroy();host=null}
+  });
+}
+const playing=()=>$('play').style.display==='block';
+function command(m){
+  if(!playing()||!m)return;
+  if(m.c==='toggle')toggle();
+  else if(m.c==='restart'){pause();y=0;draw()}
+  else if(m.c==='step'&&lim[m.k])step(m.k,m.d>0?Math.abs(lim.d[m.k]):-Math.abs(lim.d[m.k]));
+  else if(m.c==='seek'&&isFinite(m.dy)){y+=m.dy;draw()}
+}
+lim.d={speed:2,font:4};
+setInterval(()=>{
+  if(!conn||!conn.open)return;
+  if(!playing()){if(docKey!=='idle'){conn.send({t:'idle'});docKey='idle'}return}
+  const doc={t:'doc',text:roll.textContent,font:roll.style.fontSize,pad:roll.style.padding,w:stage.clientWidth,h:stage.clientHeight};
+  const k=JSON.stringify(doc);
+  if(k!==docKey){conn.send(doc);docKey=k}
+  conn.send({t:'pos',y,run,speed:S.speed,size:S.font,count:timer?$('count').textContent:''});
+},100);
+
+// ---------- celular: cópia sem espelhamento + controles ----------
+let me=null,link=null,view=null,doc=null,last='',retry=null;
+const q=s=>view.querySelector(s);
+const send=m=>link&&link.open&&link.send(m);
+const status=t=>view&&(q('#rem-status').textContent=t);
+function fit(){
+  if(!view||!doc)return;
+  const a=q('#rem-area'),k=Math.min(a.clientWidth/doc.w,a.clientHeight/doc.h),s=q('#rem-stage');
+  Object.assign(q('#rem-box').style,{width:doc.w*k+'px',height:doc.h*k+'px'});
+  Object.assign(s.style,{width:doc.w+'px',height:doc.h+'px',transform:'scale('+k+')'});
+  view.k=k;
+}
+function receive(m){
+  if(!view)return;
+  if(m.t==='idle'){doc=null;q('#rem-box').style.display='none';status('Conectado. Abra um texto no tablet.');return}
+  if(m.t==='doc'){doc=m;const r=q('#rem-roll');r.textContent=m.text;r.style.fontSize=m.font;r.style.padding=m.pad;q('#rem-box').style.display='';status('Conectado');fit()}
+  if(m.t==='pos'){
+    q('#rem-roll').style.transform='translate3d(0,'+(-m.y)+'px,0)';
+    q('#rem-count').textContent=m.count;
+    q('#rem-pp').textContent=m.run||m.count?'⏸ Pausar':'▶ Rodar';
+    q('#rem-info').textContent='Veloc. '+m.speed+' · Fonte '+m.size;
+  }
+}
+function connect(){
+  clearTimeout(retry);
+  if(!view)return;
+  if(me)me.destroy();
+  status('Conectando…');
+  const peer=me=make();
+  const again=t=>{if(!view||peer!==me)return;status(t);clearTimeout(retry);retry=setTimeout(connect,3000)};
+  peer.on('open',()=>{
+    link=peer.connect(PREFIX+last,{reliable:true});
+    link.on('open',()=>status('Conectado'));
+    link.on('data',receive);
+    link.on('close',()=>again('Conexão perdida. Tentando de novo…'));
+  });
+  peer.on('error',e=>again(e.type==='peer-unavailable'?'Código não encontrado. Confira o número no tablet.':'Sem conexão. Tentando de novo…'));
+}
+function leave(){clearTimeout(retry);view&&view.remove();view=null;me&&me.destroy();me=link=doc=null}
+function openRemote(){
+  view=el(`<div id="rem">
+    <div class="row"><span class="msg" id="rem-status"></span></div>
+    <div id="rem-area"><div id="rem-box" style="display:none"><div id="rem-stage"><div id="rem-roll"></div></div><div id="rem-count"></div></div></div>
+    <p class="msg" id="rem-info"></p>
+    <div class="row"><button id="rem-restart">⏮ Início</button><button id="rem-pp" class="go">▶ Rodar</button></div>
+    <div class="row"><button data-s="speed" data-d="-1">− Veloc.</button><button data-s="speed" data-d="1">+ Veloc.</button><button data-s="font" data-d="-1">A−</button><button data-s="font" data-d="1">A+</button></div>
+    <div class="row"><button id="rem-leave">Desconectar</button></div>
+  </div>`);
+  document.body.append(view);
+  q('#rem-pp').onclick=()=>send({c:'toggle'});
+  q('#rem-restart').onclick=()=>send({c:'restart'});
+  view.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>send({c:'step',k:b.dataset.s,d:+b.dataset.d}));
+  q('#rem-leave').onclick=leave;
+  let p=null;const a=q('#rem-area');
+  a.onpointerdown=e=>{p=e.clientY;a.setPointerCapture(e.pointerId)};
+  a.onpointermove=e=>{if(p===null)return;send({c:'seek',dy:(p-e.clientY)/(view.k||1)});p=e.clientY};
+  a.onpointerup=a.onpointercancel=()=>p=null;
+  connect();
+}
+function askCode(){
+  const s=el(`<div class="sheet"><p>Digite o código que aparece no tablet</p><form class="row"><input inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off"><button class="go">Conectar</button></form><button>Voltar</button></div>`);
+  s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.replace(/\D/g,'');if(v.length!==6)return;last=v;s.remove();openRemote()};
+  s.querySelector(':scope>button').onclick=()=>s.remove();
+  document.body.append(s);s.querySelector('input').focus();
+}
+addEventListener('resize',fit);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view&&!(link&&link.open))connect()});
+$('phone').onclick=startHost;
+$('control').onclick=askCode;
+})();

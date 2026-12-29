@@ -50,7 +50,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <input id="pass" type="password" placeholder="Senha do painel admin" autocomplete="current-password">
     <button class="go">Entrar</button>
   </form>
-  <div class="row"><button class="go" id="new">+ Novo texto</button><button id="sync">↻ Atualizar</button></div>
+  <div class="row"><button class="go" id="new">+ Novo texto</button><button id="sync">↻ Atualizar</button><button id="control">📱 Controlar tablet</button></div>
   <p class="msg" id="msg1" role="status"></p>
   <div id="list"></div>
 </div>
@@ -81,6 +81,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <div class="g"><button data-k="margin" data-d="-2">−</button><span id="v-margin"></span><button data-k="margin" data-d="2">+</button></div>
     <button id="mh">Espelhar ↔</button>
     <button id="mv">Inverter ↕</button>
+    <button id="phone">📱 Celular</button>
     <button id="full">Tela cheia</button>
   </div>
 </div>
@@ -128,7 +129,7 @@ function toggle(){
   let n=3;$('count').textContent=n;$('count').style.display='flex';$('bar').classList.add('hide');
   timer=setInterval(()=>{if(--n)$('count').textContent=n;else{cancelCount();go()}},1000);
 }
-function step(k,d){S[k]=Math.min(Math.max(S[k]+d,lim[k][0]),lim[k][1]);apply();if(run)showBar(true)}
+function step(k,d){S[k]=Math.min(Math.max(S[k]+d,lim[k][0]),lim[k][1]);apply();if(run&&!isClean())showBar(true)}
 $('start').onclick=()=>{
   if(!$('txt').value.trim())return say('Cole ou digite um texto primeiro.');
   play($('txt').value);
@@ -236,5 +237,7 @@ addEventListener('keydown',e=>{
 addEventListener('resize',()=>$('play').style.display==='block'&&apply());
 document.addEventListener('visibilitychange',()=>{if(document.hidden)pause();else if($('play').style.display==='block')wake()});
 </script>
+<script src="/teleprompter/peerjs.min.js"></script>
+<script src="/teleprompter/remote.js"></script>
 </body>
 </html>
