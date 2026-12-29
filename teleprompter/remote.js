@@ -30,10 +30,10 @@ const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))
 const closeSheet=()=>{sheet&&sheet.remove();sheet=null};
 function showCode(msg){
   closeSheet();
-  sheet=el(`<div class="sheet"><p>No celular, abra o Teleprompter, toque em <b>Controlar teleprompter</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
+  sheet=el(`<div class="sheet"><p>No aparelho que vai controlar, abra o Teleprompter, toque em <b>Controlar teleprompter</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
   sheet.querySelector('button').onclick=closeSheet;document.body.append(sheet);
 }
-const hostText=()=>conn&&conn.open?'Celular conectado.':host&&host.open?'Aguardando o celular…':'Conectando…';
+const hostText=()=>conn&&conn.open?'Controle conectado.':host&&host.open?'Aguardando o controle…':'Conectando…';
 const update=msg=>{if(sheet){sheet.querySelector('strong').textContent=code;sheet.querySelector('.msg').textContent=msg||hostText()}};
 function retryHost(ms){clearTimeout(again);again=setTimeout(ensureHost,ms)}
 function ensureHost(){
