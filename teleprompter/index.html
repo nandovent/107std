@@ -43,6 +43,8 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
 #list-mini{position:absolute;top:8px;left:8px;display:none;background:transparent;font-size:22px;opacity:.25}
 .clean #list-mini{display:block}
 .clean #mark{display:none}
+#play.inv{background:#fff;color:#000}
+.inv #gear,.inv #list-mini{color:#000}
 </style>
 </head>
 <body>
@@ -86,6 +88,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <div class="g"><button data-k="margin" data-d="-2">−</button><span id="v-margin"></span><button data-k="margin" data-d="2">+</button></div>
     <button id="mh">Espelhar ↔</button>
     <button id="mv">Inverter ↕</button>
+    <button id="inv">◐ Cores</button>
     <button id="phone">🔗 Conectar controle</button>
     <button id="full">Tela cheia</button>
   </div>
@@ -93,7 +96,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
 
 <script>
 const $=i=>document.getElementById(i);
-const S={speed:24,font:64,margin:8,mh:false,mv:false};
+const S={speed:24,font:64,margin:8,mh:false,mv:false,inv:false};
 const lim={speed:[2,100],font:[24,160],margin:[0,30]};
 try{Object.assign(S,JSON.parse(localStorage.getItem('tp-cfg'))||{})}catch(e){}
 const save=()=>{try{localStorage.setItem('tp-cfg',JSON.stringify(S))}catch(e){}};
@@ -111,6 +114,7 @@ function apply(){
   $('v-font').textContent='Fonte '+S.font;
   $('v-margin').textContent='Margem '+S.margin;
   $('mh').classList.toggle('on',S.mh);$('mv').classList.toggle('on',S.mv);
+  $('play').classList.toggle('inv',!!S.inv);$('inv').classList.toggle('on',!!S.inv);
   draw();save();
 }
 function frame(t){
@@ -233,6 +237,7 @@ $('pp').onclick=toggle;
 $('restart').onclick=()=>{pause();y=0;draw()};
 $('mh').onclick=()=>{S.mh=!S.mh;apply()};
 $('mv').onclick=()=>{S.mv=!S.mv;apply()};
+$('inv').onclick=()=>{S.inv=!S.inv;apply()};
 function setClean(on){
   $('play').classList.toggle('clean',on);
   $('full').textContent=on?'Sair da tela cheia':'Tela cheia';
