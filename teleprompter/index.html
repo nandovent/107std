@@ -52,7 +52,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <input id="pass" type="password" placeholder="Senha do painel admin" autocomplete="current-password">
     <button class="go">Entrar</button>
   </form>
-  <div class="row"><button class="go" id="new">+ Novo texto</button><button id="sync">↻ Atualizar</button><button id="control">📱 Controlar tablet</button></div>
+  <div class="row"><button class="go" id="new">+ Novo texto</button><button id="sync">↻ Atualizar</button><button id="control">📱 Controlar teleprompter</button></div>
   <p class="msg" id="msg1" role="status"></p>
   <div id="list"></div>
 </div>
@@ -66,7 +66,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <button id="leave">← Textos</button>
     <button id="del">Apagar</button>
     <button id="savebtn">Salvar</button>
-    <button class="go" id="totab" hidden>📱 No tablet ▶</button>
+    <button class="go" id="totab" hidden>📱 No teleprompter ▶</button>
     <button class="go" id="start">Abrir teleprompter ▶</button>
   </div>
 </div>
@@ -176,7 +176,7 @@ function render(){
     const ed=document.createElement('button');ed.textContent='Editar';ed.onclick=()=>openEditor(t);
     const go=document.createElement('button');go.className='go';go.textContent='Teleprompter ▶';go.onclick=()=>{current=t.id;$('title').value=t.titulo;$('txt').value=t.texto;saved=snap();play(t.texto)};
     item.append(info,ed,go);
-    if(window.tpLinked&&tpLinked()){const tb=document.createElement('button');tb.className='go';tb.textContent='📱 No tablet ▶';tb.onclick=()=>tpSend(t.id,t.titulo,t.texto);item.append(tb)}
+    if(window.tpLinked&&tpLinked()){const tb=document.createElement('button');tb.className='go';tb.textContent='📱 No teleprompter ▶';tb.onclick=()=>tpSend(t.id,t.titulo,t.texto);item.append(tb)}
     list.append(item);
   });
 }

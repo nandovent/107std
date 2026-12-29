@@ -28,7 +28,7 @@ const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))
 const closeSheet=()=>{sheet&&sheet.remove();sheet=null};
 function showCode(msg){
   closeSheet();
-  sheet=el(`<div class="sheet"><p>No celular, abra o Teleprompter, toque em <b>Controlar tablet</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
+  sheet=el(`<div class="sheet"><p>No celular, abra o Teleprompter, toque em <b>Controlar teleprompter</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
   sheet.querySelector('button').onclick=closeSheet;document.body.append(sheet);
 }
 function startHost(){
@@ -89,7 +89,7 @@ function fit(){
 }
 function receive(m){
   if(!view)return;
-  if(m.t==='idle'){doc=null;q('#rem-box').style.display='none';status('Conectado. Abra um texto no tablet.');return}
+  if(m.t==='idle'){doc=null;q('#rem-box').style.display='none';status('Conectado. Abra um texto no teleprompter.');return}
   if(m.t==='doc'){doc=m;const r=q('#rem-roll');r.textContent=m.text;r.style.fontSize=m.font;r.style.padding=m.pad;
     const f=parseFloat(m.font),top=m.h*0.35,end=top+f*1.4*2;
     q('#rem-dim').style.background='linear-gradient(transparent '+end+'px,rgba(0,0,0,.72) '+(end+f*0.7)+'px)';
@@ -110,7 +110,7 @@ function goHome(){view.hidden=true;back.hidden=false;$('edit').hidden=true;$('ho
 function showRemote(){back.hidden=true;view.hidden=false;fit()}
 function sendText(id,title,text){
   if(!String(text).trim())return say('Cole ou digite um texto primeiro.');
-  if(!linked())return say('Sem conexão com o tablet. Volte ao controle para reconectar.');
+  if(!linked())return say('Sem conexão com o teleprompter. Volte ao controle para reconectar.');
   link.send({c:'load',id,title,text});showRemote();
 }
 window.tpLinked=linked;window.tpSend=sendText;
@@ -129,7 +129,7 @@ function connect(){
     link.on('data',receive);
     link.on('close',()=>{again('Conexão perdida. Tentando de novo…');refresh()});
   });
-  peer.on('error',e=>again(e.type==='peer-unavailable'?'Código não encontrado. Confira o número no tablet.':'Sem conexão. Tentando de novo…'));
+  peer.on('error',e=>again(e.type==='peer-unavailable'?'Código não encontrado. Confira o número no teleprompter.':'Sem conexão. Tentando de novo…'));
 }
 function leave(){clearTimeout(retry);view&&view.remove();view=null;me&&me.destroy();me=link=doc=null;back.hidden=true;refresh()}
 function openRemote(){
@@ -156,7 +156,7 @@ function openRemote(){
   connect();
 }
 function askCode(){
-  const s=el(`<div class="sheet"><p>Digite o código que aparece no tablet</p><form class="row"><input inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off"><button class="go">Conectar</button></form><button>Voltar</button></div>`);
+  const s=el(`<div class="sheet"><p>Digite o código que aparece no teleprompter</p><form class="row"><input inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off"><button class="go">Conectar</button></form><button>Voltar</button></div>`);
   s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.replace(/\D/g,'');if(v.length!==6)return;last=v;s.remove();openRemote()};
   s.querySelector(':scope>button').onclick=()=>s.remove();
   document.body.append(s);s.querySelector('input').focus();
