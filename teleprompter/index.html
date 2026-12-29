@@ -40,6 +40,8 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
 #count{position:absolute;inset:0;display:none;align-items:center;justify-content:center;font:800 30vh system-ui;color:#EF431D;pointer-events:none}
 #gear{position:absolute;top:8px;right:8px;display:none;background:transparent;font-size:22px;opacity:.25}
 .clean #gear{display:block}
+#list-mini{position:absolute;top:8px;left:8px;display:none;background:transparent;font-size:22px;opacity:.25}
+.clean #list-mini{display:block}
 .clean #mark{display:none}
 </style>
 </head>
@@ -73,7 +75,9 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
   <div id="stage"><div id="roll"></div><div id="mark"></div></div>
   <div id="count"></div>
   <button id="gear" aria-label="Mostrar controles">⚙</button>
+  <button id="list-mini" aria-label="Voltar para os roteiros">☰</button>
   <div id="bar">
+    <button id="toList">☰ Roteiros</button>
     <button id="back">✎ Texto</button>
     <button id="restart">⏮ Início</button>
     <button id="pp" class="go">▶ Rodar</button>
@@ -140,7 +144,15 @@ function play(text){
   from=$('edit').hidden?'home':'edit';
   $('home').hidden=$('edit').hidden=true;$('play').style.display='block';
   y=0;apply();pause();wake();
+  if(isClean())$('bar').classList.add('hide');
 }
+// volta para a lista sem sair da tela cheia; o próximo roteiro já abre limpo
+function toList(){
+  pause();$('play').style.display='none';$('edit').hidden=true;$('home').hidden=false;
+  if(snap()===saved)store('tp-draft','');else draft();
+  sync();
+}
+$('toList').onclick=$('list-mini').onclick=toList;
 $('back').onclick=()=>{setClean(false);pause();$('play').style.display='none';if(from==='home'){const t=texts.find(t=>t.id===current);if(t)return openEditor(t)}$('edit').hidden=false};
 // ---------- cadastro de textos ----------
 let from='edit',current='',saved='',texts=[],pass='';
