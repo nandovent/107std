@@ -15,6 +15,9 @@ document.head.append(el(`<style>
 #rem-dim,#rem-mark{position:absolute;pointer-events:none}
 #rem-dim{inset:0}
 #rem-mark{left:8px;top:35%;border:14px solid transparent;border-left-color:#EF431D}
+#rem-return{position:fixed;z-index:7;bottom:max(14px,env(safe-area-inset-bottom));box-shadow:0 4px 20px #000;left:50%;transform:translateX(-50%);white-space:nowrap;background:#FCFAE3;color:#101010}
+#rem-return[hidden]{display:none}
+body:has(#play[style*="block"]) #rem-return{display:none}
 #rem-count{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:800 20vh Montserrat;color:#EF431D}
 </style>`));
 
@@ -46,8 +49,17 @@ function startHost(){
   });
 }
 const playing=()=>$('play').style.display==='block';
+function load(m){
+  const text=String(m.text||'').trim();
+  if(!text)return;
+  // não apaga o que estiver sendo editado e ainda não foi salvo no tablet
+  if($('edit').hidden||snap()===saved){current=String(m.id||'');$('title').value=String(m.title||'');$('txt').value=text;saved=snap();$('del').hidden=!current}
+  closeSheet();cancelCount();play(text);from='edit';
+}
 function command(m){
-  if(!playing()||!m)return;
+  if(!m)return;
+  if(m.c==='load')return load(m);
+  if(!playing())return;
   if(m.c==='toggle')toggle();
   else if(m.c==='restart'){pause();y=0;draw()}
   else if(m.c==='step'&&lim[m.k])step(m.k,m.d>0?Math.abs(lim.d[m.k]):-Math.abs(lim.d[m.k]));
@@ -90,6 +102,20 @@ function receive(m){
     q('#rem-info').textContent='Veloc. '+m.speed+' · Fonte '+m.size;
   }
 }
+// home do teleprompter sem perder a conexão
+const back=el('<button id="rem-return" hidden>📱 Voltar ao controle</button>');document.body.append(back);
+function linked(){return!!(link&&link.open)}
+function refresh(){$('totab').hidden=!linked();$('control').hidden=!back.hidden||linked();render()}
+function goHome(){view.hidden=true;back.hidden=false;$('edit').hidden=true;$('home').hidden=false;refresh();sync()}
+function showRemote(){back.hidden=true;view.hidden=false;fit()}
+function sendText(id,title,text){
+  if(!String(text).trim())return say('Cole ou digite um texto primeiro.');
+  if(!linked())return say('Sem conexão com o tablet. Volte ao controle para reconectar.');
+  link.send({c:'load',id,title,text});showRemote();
+}
+window.tpLinked=linked;window.tpSend=sendText;
+back.onclick=showRemote;
+$('totab').onclick=()=>sendText(current,$('title').value,$('txt').value);
 function connect(){
   clearTimeout(retry);
   if(!view)return;
@@ -99,16 +125,16 @@ function connect(){
   const again=t=>{if(!view||peer!==me)return;status(t);clearTimeout(retry);retry=setTimeout(connect,3000)};
   peer.on('open',()=>{
     link=peer.connect(PREFIX+last,{reliable:true});
-    link.on('open',()=>status('Conectado'));
+    link.on('open',()=>{status('Conectado');refresh()});
     link.on('data',receive);
-    link.on('close',()=>again('Conexão perdida. Tentando de novo…'));
+    link.on('close',()=>{again('Conexão perdida. Tentando de novo…');refresh()});
   });
   peer.on('error',e=>again(e.type==='peer-unavailable'?'Código não encontrado. Confira o número no tablet.':'Sem conexão. Tentando de novo…'));
 }
-function leave(){clearTimeout(retry);view&&view.remove();view=null;me&&me.destroy();me=link=doc=null}
+function leave(){clearTimeout(retry);view&&view.remove();view=null;me&&me.destroy();me=link=doc=null;back.hidden=true;refresh()}
 function openRemote(){
   view=el(`<div id="rem">
-    <div class="row"><span class="msg" id="rem-status"></span></div>
+    <div class="row"><button id="rem-home">☰ Roteiros</button><span class="msg" id="rem-status"></span></div>
     <div id="rem-area"><div id="rem-box" style="display:none"><div id="rem-stage"><div id="rem-roll"></div><div id="rem-dim"></div><div id="rem-mark"></div></div><div id="rem-count"></div></div></div>
     <p class="msg" id="rem-info"></p>
     <div class="row"><button id="rem-restart">⏮ Início</button><button id="rem-pp" class="go">▶ Rodar</button></div>
@@ -120,6 +146,7 @@ function openRemote(){
   q('#rem-restart').onclick=()=>send({c:'restart'});
   view.querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>send({c:'step',k:b.dataset.s,d:+b.dataset.d}));
   q('#rem-leave').onclick=leave;
+  q('#rem-home').onclick=goHome;
   // toque = roda/pausa; arrastar = reposiciona
   let p=null;const a=q('#rem-area'),box=q('#rem-box');
   a.onpointerdown=e=>{p={last:e.clientY,start:e.clientY,moved:false,onText:box.contains(e.target)};a.setPointerCapture(e.pointerId)};

@@ -64,6 +64,7 @@ input{background:#FCFAE3;color:#101010;border:0;border-radius:999px;padding:0 20
     <button id="leave">← Textos</button>
     <button id="del">Apagar</button>
     <button id="savebtn">Salvar</button>
+    <button class="go" id="totab" hidden>📱 No tablet ▶</button>
     <button class="go" id="start">Abrir teleprompter ▶</button>
   </div>
 </div>
@@ -162,7 +163,9 @@ function render(){
     info.append(name,when);
     const ed=document.createElement('button');ed.textContent='Editar';ed.onclick=()=>openEditor(t);
     const go=document.createElement('button');go.className='go';go.textContent='Teleprompter ▶';go.onclick=()=>{current=t.id;$('title').value=t.titulo;$('txt').value=t.texto;saved=snap();play(t.texto)};
-    item.append(info,ed,go);list.append(item);
+    item.append(info,ed,go);
+    if(window.tpLinked&&tpLinked()){const tb=document.createElement('button');tb.className='go';tb.textContent='📱 No tablet ▶';tb.onclick=()=>tpSend(t.id,t.titulo,t.texto);item.append(tb)}
+    list.append(item);
   });
 }
 async function call(body){
