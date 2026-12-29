@@ -3,7 +3,6 @@
 // Usa vários ao mesmo tempo (três na porta 443): se um falhar, os outros seguram.
 (()=>{
 const BROKERS=window.TP_BROKERS||['wss://public:public@public.cloud.shiftr.io','wss://demo@demo.tbmq.io/mqtt','wss://mqtt.eclipseprojects.io/mqtt','wss://broker.emqx.io:8084/mqtt','wss://broker.hivemq.com:8884/mqtt'];
-const ABC='ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 const rand=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,'0')).join('');
 const b64=u=>{let t='';for(let i=0;i<u.length;i+=0x8000)t+=String.fromCharCode(...u.subarray(i,i+0x8000));return btoa(t)};
 const unb64=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
@@ -16,7 +15,7 @@ function channel(code,side,onMsg){
     base='107std/tp/'+Array.from(bits.slice(0,16),b=>b.toString(16).padStart(2,'0')).join('')+'/';
     key=await crypto.subtle.importKey('raw',bits.slice(16),'AES-GCM',false,['encrypt','decrypt']);
     if(closed)return;
-    BROKERS.forEach(url=>{
+    BROKERS.forEach(url=>{try{
       const c=mqtt.connect(url,{clientId:'107tp-'+rand(),reconnectPeriod:2000,connectTimeout:8000,keepalive:20});
       c.on('connect',()=>c.subscribe(base+side,{qos:1}));
       c.on('error',()=>{});
@@ -28,10 +27,10 @@ function channel(code,side,onMsg){
         onMsg(m);
       }).catch(()=>{})});
       clients.push(c);
-    });
+    }catch(e){}});
   })();
   const online=()=>clients.some(c=>c.connected);
-  return{online,
+  return{online,count:()=>clients.filter(c=>c.connected).length+'/'+BROKERS.length,
     send(msg,qos=1){queue=queue.then(async()=>{
       await ready;if(!online())return;
       const iv=crypto.getRandomValues(new Uint8Array(12));
@@ -66,9 +65,9 @@ let host=null,code='',sheet=null,docKey='',peerId='',peerSeen=0,tick=0,posKey=''
 const sid=rand();
 // o código é fixo por aparelho e a ligação volta sozinha depois de recarregar
 const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||'';localStorage.setItem(k,v)}catch(e){return''}};
-code=keep('tp-code2');
-const show=c=>c.slice(0,4)+'-'+c.slice(4);
-const newCode=()=>{code=Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>ABC[b%ABC.length]).join('');keep('tp-code2',code)};
+code=keep('tp-code3');
+const show=c=>c;
+const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);keep('tp-code3',code)};
 const closeSheet=()=>{sheet&&sheet.remove();sheet=null};
 function showCode(){
   closeSheet();
@@ -78,7 +77,7 @@ function showCode(){
   document.body.append(sheet);update();
 }
 const connected=()=>Date.now()-peerSeen<7000;
-const update=()=>{if(sheet){sheet.querySelector('strong').textContent=show(code);sheet.querySelector('.msg').textContent=connected()?'Controle conectado.':host&&host.online()?'Aguardando o controle…':'Conectando à internet…'}};
+const update=()=>{if(sheet){sheet.querySelector('strong').textContent=show(code);sheet.querySelector('.msg').textContent=connected()?'Controle conectado.':host&&host.online()?'Aguardando o controle… (servidores '+host.count()+')':'Conectando à internet…'}};
 function ensureHost(){
   if(!keep('tp-host')||host)return;
   if(!code)newCode();
@@ -124,7 +123,7 @@ setInterval(()=>{
 },200);
 
 // ---------- celular: cópia sem espelhamento + controles ----------
-let link=null,view=null,doc=null,idle=false,last=keep('tp-last2'),seen=0,was=false,hostSid='',order=0;
+let link=null,view=null,doc=null,idle=false,last=keep('tp-last3'),seen=0,was=false,hostSid='',order=0;
 const me=rand();
 const q=s=>view.querySelector(s);
 const send=m=>link&&link.send(m);
@@ -180,7 +179,7 @@ function watch(){
   const on=linked();
   if(on!==was){was=on;refresh()}
   if(on)status(idle?'Conectado. Abra um texto no teleprompter.':'Conectado');
-  else status(link&&link.online()?'Procurando o teleprompter… confira o código e se a tela dele está acesa.':'Conectando à internet…');
+  else status(link&&link.online()?'Procurando o teleprompter… confira o código e a tela dele (servidores '+link.count()+')':'Conectando à internet…');
 }
 function leave(){view&&view.remove();view=null;link&&link.close();link=doc=null;was=false;back.hidden=true;refresh()}
 function openRemote(){
@@ -207,8 +206,8 @@ function openRemote(){
   connect();
 }
 function askCode(){
-  const s=el(`<div class="sheet"><p>Digite o código que aparece no teleprompter</p><form class="row"><input maxlength="9" placeholder="XXXX-XXXX" autocomplete="off" autocapitalize="characters" spellcheck="false"><button class="go">Conectar</button></form><p class="msg"></p><button>Voltar</button></div>`);
-  s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.toUpperCase().replace(/[^A-Z0-9]/g,'');if(v.length!==8){s.querySelector('.msg').textContent='O código tem 8 letras e números.';return}last=v;keep('tp-last2',v);s.remove();openRemote()};
+  const s=el(`<div class="sheet"><p>Digite o código que aparece no teleprompter</p><form class="row"><input inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off"><button class="go">Conectar</button></form><p class="msg"></p><button>Voltar</button></div>`);
+  s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.replace(/\D/g,'');if(v.length!==6){s.querySelector('.msg').textContent='O código tem 6 números.';return}last=v;keep('tp-last3',v);s.remove();openRemote()};
   s.querySelector(':scope>button').onclick=()=>s.remove();
   s.querySelector('input').value=last?show(last):'';document.body.append(s);s.querySelector('input').focus();
 }
