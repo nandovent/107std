@@ -22,31 +22,44 @@ body:has(#play[style*="block"]) #rem-return{display:none}
 </style>`));
 
 // ---------- tablet: mostra o código e obedece ----------
-let host=null,conn=null,code='',sheet=null,docKey='';
-try{code=sessionStorage.getItem('tp-code')||''}catch(e){}
-const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);try{sessionStorage.setItem('tp-code',code)}catch(e){}};
+let host=null,conn=null,code='',sheet=null,docKey='',tries=0,again=null;
+// o código é fixo por aparelho e a ligação volta sozinha depois de recarregar
+const keep=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k)||'';localStorage.setItem(k,v)}catch(e){return''}};
+try{code=keep('tp-code')||sessionStorage.getItem('tp-code')||''}catch(e){}
+const newCode=()=>{code=String(100000+crypto.getRandomValues(new Uint32Array(1))[0]%900000);keep('tp-code',code)};
 const closeSheet=()=>{sheet&&sheet.remove();sheet=null};
 function showCode(msg){
   closeSheet();
   sheet=el(`<div class="sheet"><p>No celular, abra o Teleprompter, toque em <b>Controlar teleprompter</b> e digite:</p><strong>${code}</strong><p class="msg">${msg}</p><button>Fechar</button></div>`);
   sheet.querySelector('button').onclick=closeSheet;document.body.append(sheet);
 }
-function startHost(){
-  if(host&&!host.destroyed)return showCode(conn&&conn.open?'Celular conectado.':'Aguardando o celular…');
-  if(!code)newCode();
-  showCode('Conectando…');
-  host=make(PREFIX+code);
-  host.on('open',()=>sheet&&showCode('Aguardando o celular…'));
-  host.on('connection',c=>{
+const hostText=()=>conn&&conn.open?'Celular conectado.':host&&host.open?'Aguardando o celular…':'Conectando…';
+const update=msg=>{if(sheet){sheet.querySelector('strong').textContent=code;sheet.querySelector('.msg').textContent=msg||hostText()}};
+function retryHost(ms){clearTimeout(again);again=setTimeout(ensureHost,ms)}
+function ensureHost(){
+  if(!keep('tp-host'))return;
+  if(host&&!host.destroyed){if(host.disconnected)host.reconnect();return}
+  const peer=host=make(PREFIX+code);
+  peer.on('open',()=>{tries=0;update()});
+  peer.on('connection',c=>{
     c.on('open',()=>{if(conn&&conn!==c)conn.close();conn=c;docKey='';closeSheet()});
     c.on('data',command);
   });
-  host.on('disconnected',()=>setTimeout(()=>host&&!host.destroyed&&host.reconnect(),1500));
-  host.on('error',e=>{
-    if(e.type==='unavailable-id'){host.destroy();newCode();startHost()}
-    else if(sheet)showCode('Não consegui conectar. Confira a internet e tente de novo.');
-    if(e.type!=='unavailable-id'&&!host.open){host.destroy();host=null}
+  peer.on('disconnected',()=>retryHost(1500));
+  peer.on('error',e=>{
+    if(peer!==host||(peer.open&&e.type!=='unavailable-id'))return;
+    peer.destroy();host=null;
+    // logo após recarregar o servidor ainda segura o código antigo: espera em vez de trocar
+    if(e.type==='unavailable-id'&&++tries>30){tries=0;newCode()}
+    update(e.type==='unavailable-id'?'Liberando o código, aguarde…':'Sem conexão. Tentando de novo…');
+    retryHost(3000);
   });
+}
+function startHost(){
+  if(!code)newCode();
+  keep('tp-host','1');
+  showCode(hostText());
+  ensureHost();update();
 }
 const playing=()=>$('play').style.display==='block';
 function load(m){
@@ -68,7 +81,7 @@ function command(m){
 lim.d={speed:2,font:4};
 setInterval(()=>{
   if(!conn||!conn.open)return;
-  if(!playing()){if(docKey!=='idle'){conn.send({t:'idle'});docKey='idle'}return}
+  if(!playing()){conn.send({t:'idle'});docKey='';return}
   const doc={t:'doc',text:roll.textContent,font:roll.style.fontSize,pad:roll.style.padding,w:stage.clientWidth,h:stage.clientHeight};
   const k=JSON.stringify(doc);
   if(k!==docKey){conn.send(doc);docKey=k}
@@ -76,7 +89,7 @@ setInterval(()=>{
 },100);
 
 // ---------- celular: cópia sem espelhamento + controles ----------
-let me=null,link=null,view=null,doc=null,last='',retry=null;
+let me=null,link=null,view=null,doc=null,last=keep('tp-last'),retry=null,seen=0;
 const q=s=>view.querySelector(s);
 const send=m=>link&&link.open&&link.send(m);
 const status=t=>view&&(q('#rem-status').textContent=t);
@@ -89,6 +102,7 @@ function fit(){
 }
 function receive(m){
   if(!view)return;
+  seen=Date.now();
   if(m.t==='idle'){doc=null;q('#rem-box').style.display='none';status('Conectado. Abra um texto no teleprompter.');return}
   if(m.t==='doc'){doc=m;const r=q('#rem-roll');r.textContent=m.text;r.style.fontSize=m.font;r.style.padding=m.pad;
     const f=parseFloat(m.font),top=m.h*0.35,end=top+f*1.4*2;
@@ -119,13 +133,14 @@ $('totab').onclick=()=>sendText(current,$('title').value,$('txt').value);
 function connect(){
   clearTimeout(retry);
   if(!view)return;
+  seen=Date.now();link=null;
   if(me)me.destroy();
   status('Conectando…');
   const peer=me=make();
   const again=t=>{if(!view||peer!==me)return;status(t);clearTimeout(retry);retry=setTimeout(connect,3000)};
   peer.on('open',()=>{
     link=peer.connect(PREFIX+last,{reliable:true});
-    link.on('open',()=>{status('Conectado');refresh()});
+    link.on('open',()=>{seen=Date.now();status('Conectado');refresh()});
     link.on('data',receive);
     link.on('close',()=>{again('Conexão perdida. Tentando de novo…');refresh()});
   });
@@ -157,11 +172,19 @@ function openRemote(){
 }
 function askCode(){
   const s=el(`<div class="sheet"><p>Digite o código que aparece no teleprompter</p><form class="row"><input inputmode="numeric" maxlength="6" placeholder="000000" autocomplete="off"><button class="go">Conectar</button></form><button>Voltar</button></div>`);
-  s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.replace(/\D/g,'');if(v.length!==6)return;last=v;s.remove();openRemote()};
+  s.querySelector('form').onsubmit=e=>{e.preventDefault();const v=s.querySelector('input').value.replace(/\D/g,'');if(v.length!==6)return;last=v;keep('tp-last',v);s.remove();openRemote()};
   s.querySelector(':scope>button').onclick=()=>s.remove();
-  document.body.append(s);s.querySelector('input').focus();
+  s.querySelector('input').value=last;document.body.append(s);s.querySelector('input').focus();
 }
 addEventListener('resize',fit);
+// se a ligação travar sem avisar, o celular refaz sozinho
+setInterval(()=>{if(view&&!document.hidden&&Date.now()-seen>(linked()?6000:12000))connect()},1000);
+// libera o código na hora ao recarregar ou fechar
+addEventListener('pagehide',()=>{host&&host.destroy();host=null;me&&me.destroy()});
+addEventListener('pageshow',ensureHost);
+addEventListener('online',ensureHost);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)ensureHost()});
+ensureHost();
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&view&&!(link&&link.open))connect()});
 $('phone').onclick=startHost;
 $('control').onclick=askCode;
