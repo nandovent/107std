@@ -181,8 +181,15 @@ function render(){
   });
 }
 async function call(body){
-  const r=await fetch('/api/teleprompter',{method:body?'POST':'GET',cache:'no-store',headers:{'x-admin-password':pass,'Content-Type':'application/json'},body:body&&JSON.stringify(body)});
-  const d=await r.json().catch(()=>({}));
+  const stop=new AbortController(),limit=setTimeout(()=>stop.abort(),15000);
+  let r,d;
+  try{
+    r=await fetch('/api/teleprompter',{signal:stop.signal,method:body?'POST':'GET',cache:'no-store',headers:{'x-admin-password':pass,'Content-Type':'application/json'},body:body&&JSON.stringify(body)});
+    d=await r.json().catch(()=>({}));
+  }catch(e){
+    if(!stop.signal.aborted)throw e;
+    throw new Error('O site não respondeu em 15 segundos. Confira a internet deste aparelho'+(body?' (o texto pode não ter sido salvo).':'.'));
+  }finally{clearTimeout(limit)}
   if(r.status===401){pass='';store('tp-pass','');$('login').hidden=false}
   if(!r.ok)throw new Error(d.error||'Erro ao acessar os textos.');
   texts=d.textos;store('tp-list',JSON.stringify(texts));render();
