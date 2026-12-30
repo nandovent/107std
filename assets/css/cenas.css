@@ -135,3 +135,80 @@ details.raw{display:none}
 .ck-notes{padding-bottom:clamp(40px,8vh,90px)}
 .ck-notes ul{margin:0;padding-left:20px;display:grid;gap:8px;max-width:80ch;color:var(--muted);font-size:15px;line-height:1.55}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* cenas animadas (ilustrações dos takes sem referência) */
+.an{padding:0!important;background:#101010!important;border:0!important;display:block!important;overflow:hidden}
+.noimg.an{aspect-ratio:16/9}
+.imgs.vert .noimg.an{aspect-ratio:9/16;max-height:300px;margin:0 auto;width:100%}
+.noref.an{padding:0;border:0;overflow:hidden;background:#101010}
+.noref.an svg{width:100%;height:100%}
+.sc{display:block;width:100%;height:100%;background:#101010}
+.sc .l{fill:none;stroke:#FCFAE3;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.sc .o{fill:#EF431D}.sc .ol{fill:none;stroke:#EF431D;stroke-width:2.5;stroke-linecap:round}.sc .f{fill:#FCFAE3}
+.sc .gr{stroke:#FCFAE3;stroke-opacity:.25;stroke-width:1.5;fill:none}
+.sc .tx{font:800 9px Montserrat,sans-serif;letter-spacing:.14em;fill:#AAA89B}
+.sc .br{fill:none;stroke:#EF431D;stroke-width:2}
+.sc .rec{animation:k-b 1.2s steps(1) infinite}
+@keyframes k-b{50%{opacity:0}}
+.sc [class^=k-]{will-change:transform}
+.k-sway{animation:k-sway 3s ease-in-out infinite}@keyframes k-sway{50%{transform:translateY(-3px) rotate(1.5deg)}}
+.k-dance{animation:k-dance .9s ease-in-out infinite}@keyframes k-dance{50%{transform:translateY(-8px) rotate(-4deg)}}
+.k-cheer{animation:k-cheer 2.4s ease-in-out infinite}@keyframes k-cheer{0%,100%{transform:rotate(14deg)}50%{transform:rotate(-34deg)}}
+.k-wv1{animation:k-wv1 1s ease-in-out infinite}@keyframes k-wv1{50%{transform:rotate(-18deg)}}
+.k-wv2{animation:k-wv2 1s ease-in-out infinite -.5s}@keyframes k-wv2{50%{transform:rotate(18deg)}}
+.k-point{animation:k-point 1.6s ease-in-out infinite}@keyframes k-point{50%{transform:scale(1.35,1)}}
+.k-bob{animation:k-bob 1.8s ease-in-out infinite}@keyframes k-bob{50%{transform:translateY(-6px) rotate(8deg)}}
+.k-serve{animation:k-serve 2.4s ease-in-out infinite}@keyframes k-serve{50%{transform:translateX(10px)}}
+.k-tongue{animation:k-tongue 1.6s ease-in-out infinite}@keyframes k-tongue{0%,100%{transform:scaleY(.2)}50%{transform:scaleY(1)}}
+.k-heart{animation:k-heart 2.6s ease-in infinite}@keyframes k-heart{0%{transform:translateY(0) scale(.6);opacity:0}20%{opacity:1}100%{transform:translateY(-26px) scale(1.2);opacity:0}}
+.k-tw{animation:k-tw 1.8s ease-in-out infinite}@keyframes k-tw{0%,100%{transform:scale(.3);opacity:.2}50%{transform:scale(1);opacity:1}}
+.k-spark{animation:k-tw 2.4s ease-in-out infinite}
+.k-beam{animation:k-beam 3.2s ease-in-out infinite}@keyframes k-beam{0%,100%{transform:rotate(-22deg)}50%{transform:rotate(22deg)}}
+.k-steam{animation:k-steam 2.2s ease-out infinite}@keyframes k-steam{0%{transform:translateY(6px);opacity:0}30%{opacity:.8}100%{transform:translateY(-8px);opacity:0}}
+.k-shine{animation:k-shine 2.6s linear infinite}@keyframes k-shine{from{transform:translateX(-80px)}to{transform:translateX(80px)}}
+.k-up{animation:k-up 2.4s ease-in-out infinite}@keyframes k-up{50%{transform:translateY(-14px)}}
+.k-bub{animation:k-bub 2.2s linear infinite}@keyframes k-bub{from{transform:translateY(0);opacity:1}to{transform:translateY(-34px);opacity:0}}
+.k-bobr{animation:k-bobr 2.6s ease-in-out infinite}@keyframes k-bobr{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-5px) rotate(3deg)}}
+.k-jit{animation:k-jit 1.8s ease-in-out infinite}@keyframes k-jit{50%{transform:translateY(-3px) rotate(10deg)}}
+.k-drip{animation:k-drip 1.8s ease-in infinite}@keyframes k-drip{0%{transform:translateY(0);opacity:0}30%{opacity:1}100%{transform:translateY(60px);opacity:0}}
+.k-flag{animation:k-flag 1.6s ease-in-out infinite}@keyframes k-flag{0%,100%{transform:skewY(-8deg)}50%{transform:skewY(8deg)}}
+.k-slide{animation:k-slide 3s linear infinite}@keyframes k-slide{to{transform:translateX(-60px)}}
+.k-slide2{animation:k-slide2 3s linear infinite}@keyframes k-slide2{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+.k-slide3{animation:k-slide3 3.4s ease-in-out infinite}@keyframes k-slide3{0%,100%{transform:translateX(0)}50%{transform:translateX(90px)}}
+.k-hs{animation:k-hs 3s ease-in-out infinite;transform-box:fill-box;transform-origin:top}@keyframes k-hs{0%{transform:scaleY(.2)}60%,100%{transform:scaleY(1)}}
+.k-hd{animation:k-hd 3s ease-in infinite}@keyframes k-hd{0%,55%{transform:translateY(0);opacity:0}60%{opacity:1}100%{transform:translateY(34px);opacity:0}}
+.k-pour{animation:k-pour 3s ease-in-out infinite}@keyframes k-pour{0%,100%{transform:rotate(0)}40%,70%{transform:rotate(-100deg)}}
+.k-stream{animation:k-stream 3s ease-in-out infinite;transform-box:fill-box;transform-origin:top}@keyframes k-stream{0%,30%{opacity:0;transform:scaleY(0)}45%,70%{opacity:1;transform:scaleY(1)}85%,100%{opacity:0}}
+.k-burst{animation:k-burst 3.6s ease-out infinite}@keyframes k-burst{0%{transform:scale(.1);opacity:0}15%{opacity:1}80%{transform:scale(1.6);opacity:.2}100%{transform:scale(1.7);opacity:0}}
+.k-spin{animation:k-spin 6s linear infinite}@keyframes k-spin{to{transform:rotate(360deg)}}
+.k-spin2{animation:k-spin 30s linear infinite}
+.k-rise{animation:k-rise 5s ease-in-out infinite}@keyframes k-rise{0%,100%{transform:translateY(24px)}50%{transform:translateY(-6px)}}
+.k-lip{animation:k-lip 2s ease-in-out infinite}@keyframes k-lip{50%{transform:translate(-10px,-4px) rotate(-30deg)}}
+.k-drive{animation:k-drive 6s linear infinite}@keyframes k-drive{from{transform:translateX(-60px)}to{transform:translateX(340px)}}
+.k-stack{animation:k-stack 2.7s ease-in-out infinite}@keyframes k-stack{0%{transform:translateY(-40px);opacity:0}40%,100%{transform:translateY(0);opacity:1}}
+.k-lift{animation:k-lift 3s ease-in-out infinite}@keyframes k-lift{50%{transform:translateY(40px)}}
+.k-sun{animation:k-sun 6s ease-in-out infinite}@keyframes k-sun{0%,100%{transform:translate(0,0)}50%{transform:translate(0,70px)}}
+.k-moon{animation:k-moon 6s ease-in-out infinite}@keyframes k-moon{0%,100%{transform:translate(0,0)}50%{transform:translate(0,-80px)}}
+.k-spin3{animation:k-spin3 2.4s ease-in-out infinite}@keyframes k-spin3{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.18)}}
+.k-vortex{animation:k-vortex 3s ease-in-out infinite}@keyframes k-vortex{50%{transform:rotate(180deg) scale(.85)}}
+.k-scan{animation:k-scan 3s linear infinite}@keyframes k-scan{to{transform:translateX(240px)}}
+.k-fizz{animation:k-fizz 1.6s ease-out infinite}@keyframes k-fizz{0%{transform:translateY(0);opacity:1}100%{transform:translateY(-40px);opacity:0}}
+.k-hair{animation:k-hair 2s ease-in-out infinite}@keyframes k-hair{50%{transform:rotate(8deg)}}
+.k-pan{animation:k-pan 4s ease-in-out infinite}@keyframes k-pan{0%,25%{transform:translateX(70px)}50%,75%{transform:translateX(-30px)}100%{transform:translateX(-130px)}}
+.k-cover{animation:k-cover 3.4s ease-in-out infinite}@keyframes k-cover{0%{transform:translateX(-200px)}35%,55%{transform:translateX(30px)}100%{transform:translateX(360px)}}
+.k-whip{animation:k-whip 2.6s ease-in-out infinite}@keyframes k-whip{0%,100%{transform:translateX(-110px)}50%{transform:translateX(110px)}}
+.k-focus{animation:k-focus 3s ease-in-out infinite}@keyframes k-focus{0%{transform:scale(.7);opacity:.15}50%,100%{transform:scale(1);opacity:1}}
+.k-sparkle{animation:k-tw 1.8s ease-in-out infinite}
+.k-print{animation:k-print 3s ease-in-out infinite}@keyframes k-print{0%{transform:translateY(0)}60%,100%{transform:translateY(44px)}}
+.k-draw{animation:k-draw 3s ease-in-out infinite}@keyframes k-draw{0%{transform:translateX(-14px);opacity:0}50%,100%{transform:translateX(0);opacity:1}}
+.k-jumpw{animation:k-jumpw 2s ease-in-out infinite}@keyframes k-jumpw{50%{transform:translateY(-34px)}}
+.k-sp2{animation:k-sp2 2s ease-out infinite}@keyframes k-sp2{40%,100%{transform:scale(1.6);opacity:0}0%{opacity:1}}
+.k-fly{animation:k-fly 3s ease-in infinite}@keyframes k-fly{from{transform:scale(.2);opacity:0}to{transform:scale(10);opacity:1}}
+.k-fly1{animation:k-fly1 5s ease-in-out infinite}@keyframes k-fly1{33%{transform:translate(120px,-20px)}66%{transform:translate(180px,25px)}}
+.k-fly2{animation:k-fly2 6s ease-in-out infinite}@keyframes k-fly2{50%{transform:translate(120px,0)}}
+@media(prefers-reduced-motion:reduce){.sc *{animation:none!important}}
+label.take{cursor:pointer}
+label.take>.mv img,label.take>img{width:100%;aspect-ratio:9/16;object-fit:cover;max-height:300px;background:#000}
+label.take>.noref{width:100%;height:auto;aspect-ratio:9/16;max-height:300px;border-radius:0}
+label.take>.noref.an svg{width:100%;height:100%}
+label.take>input{position:absolute;top:10px;right:10px;width:24px;height:24px;margin:0}
