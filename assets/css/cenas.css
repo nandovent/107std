@@ -18,7 +18,7 @@
 .cenas .page-head{padding-top:clamp(30px,6vh,60px)}
 .cenas .page-head .lead{max-width:62ch}
 .cenas .title{max-width:none;font-size:clamp(38px,6.4vw,88px)}
-.ck-status{position:fixed;right:14px;bottom:14px;z-index:60;padding:8px 14px;border-radius:99px;background:rgba(16,16,16,.9);border:1px solid var(--border);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);pointer-events:none}
+.ck-status{position:fixed;left:14px;bottom:14px;z-index:60;padding:8px 14px;border-radius:99px;background:rgba(16,16,16,.9);border:1px solid var(--border);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);pointer-events:none}
 
 /* blocos */
 .cenas section.blk{padding:clamp(40px,7vh,80px) 0 0}
