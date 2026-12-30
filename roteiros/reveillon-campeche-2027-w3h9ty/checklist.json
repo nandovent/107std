@@ -1,0 +1,1180 @@
+{
+ "groups": [
+  "Aéreas e locação",
+  "Chegada e credenciamento",
+  "Marcas",
+  "1 · Bares dos patrocinadores",
+  "2 · Alimentação VIP by Chef Narbal Correa",
+  "3 · Queima de fogos, baixo ruído",
+  "4 · Carrinho Absolut",
+  "5 · Banheiro feminino Cotton Baby",
+  "Pessoas, casais e famílias",
+  "Palco e atrações"
+ ],
+ "items": [
+  {
+   "id": "c1-0-0",
+   "group": "Aéreas e locação",
+   "text": "Praia do Campeche vista de cima, de dia, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-0-1",
+   "group": "Aéreas e locação",
+   "text": "Praia do Campeche vista de cima, de dia, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-1-0",
+   "group": "Aéreas e locação",
+   "text": "Festa à noite vista do drone, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-1-1",
+   "group": "Aéreas e locação",
+   "text": "Festa à noite vista do drone, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-2-0",
+   "group": "Aéreas e locação",
+   "text": "Multidão vista de cima, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-3-0",
+   "group": "Aéreas e locação",
+   "text": "Fachada e entrada do Casa di Praia, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-3-1",
+   "group": "Aéreas e locação",
+   "text": "Fachada e entrada do Casa di Praia, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-4-0",
+   "group": "Aéreas e locação",
+   "text": "Pés na areia e mar, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-4-1",
+   "group": "Aéreas e locação",
+   "text": "Pés na areia e mar, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-5-0",
+   "group": "Aéreas e locação",
+   "text": "Pista de bike e terreno ao lado, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-0-0",
+   "group": "Chegada e credenciamento",
+   "text": "Portal de entrada, plano aberto à noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-0-1",
+   "group": "Chegada e credenciamento",
+   "text": "Portal de entrada, plano aberto à noite, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-1-0",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-1-1",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-1-2",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-2-0",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close nas mãos, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-2-1",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close nas mãos, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-3-0",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-3-1",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-3-2",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-4-0",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-4-1",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-4-2",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-5-0",
+   "group": "Chegada e credenciamento",
+   "text": "Copo do evento em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-5-1",
+   "group": "Chegada e credenciamento",
+   "text": "Copo do evento em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-0-0",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-0-1",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-1-0",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-1-1",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-1-2",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-2-0",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-2-1",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-2-2",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-3-0",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-3-1",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-4-0",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-4-1",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-4-2",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-5-0",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-5-1",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-5-2",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-6-0",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-6-1",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-6-2",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-7-0",
+   "group": "Marcas",
+   "text": "Beefeater: pessoas com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-7-1",
+   "group": "Marcas",
+   "text": "Beefeater: pessoas com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-8-0",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-8-1",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-8-2",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-9-0",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-9-1",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-10-0",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-10-1",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-11-0",
+   "group": "Marcas",
+   "text": "Red Bull: lata gelada ou no drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-11-1",
+   "group": "Marcas",
+   "text": "Red Bull: lata gelada ou no drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-12-0",
+   "group": "Marcas",
+   "text": "Absolut (carrinho): garrafa e drink pronto, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-12-1",
+   "group": "Marcas",
+   "text": "Absolut (carrinho): garrafa e drink pronto, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-13-0",
+   "group": "Marcas",
+   "text": "Heineken (cerveja do open bar): garrafa ou copo, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-13-1",
+   "group": "Marcas",
+   "text": "Heineken (cerveja do open bar): garrafa ou copo, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-14-0",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-14-1",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-15-0",
+   "group": "Marcas",
+   "text": "Coca-Cola e soft drinks, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-0-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-0-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-0-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-1-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-1-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-1-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-2-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-2-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-2-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-3-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-3-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-3-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-4-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-4-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-4-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-0-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-0-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-0-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-1-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-1-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-1-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-2-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Frutas e queijos com mel direto do favo, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-2-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Frutas e queijos com mel direto do favo, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-3-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-3-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-3-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-4-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Tábua de frutos do mar, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-4-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Tábua de frutos do mar, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-5-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-5-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-5-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-6-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da sorte (lentilhas), 22h às 2h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-6-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da sorte (lentilhas), 22h às 2h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-7-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Doces a partir das 23h30, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-7-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Doces a partir das 23h30, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-8-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da energia, 2h às 3h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-8-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da energia, 2h às 3h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-9-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Café da madrugada, 4h às 5h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-9-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Café da madrugada, 4h às 5h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-10-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-10-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-10-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-11-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Chef Narbal e equipe, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-11-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Chef Narbal e equipe, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-0-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-0-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-0-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-1-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos distantes e horizonte, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-1-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos distantes e horizonte, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-2-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-2-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-2-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-3-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-3-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-3-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-4-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-4-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-4-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-5-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Pessoas filmando os fogos com o celular, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-5-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Pessoas filmando os fogos com o celular, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-6-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-6-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-6-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-7-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fim da queima: faíscas e fumaça, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-0-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-0-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c7-0-2",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c7-1-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Drinks em taças, barman de avental, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-1-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Drinks em taças, barman de avental, take 2",
+   "done": false
+  },
+  {
+   "id": "c7-2-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Carrinho em plano aberto, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-3-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Pessoa recebendo e provando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-3-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Pessoa recebendo e provando o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-0-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-0-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-1-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-1-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-2-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-2-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-2-2",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 3",
+   "done": false
+  },
+  {
+   "id": "c8-3-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Brindes com a marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-0-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-0-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-0-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-1-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-1-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-1-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-2-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-2-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-2-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-3-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-3-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-3-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-4-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Homem dançando ou mexendo no cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-4-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Homem dançando ou mexendo no cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-5-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-5-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-5-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-6-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-6-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-6-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-7-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher bebendo com canudo, olhando de lado, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-7-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher bebendo com canudo, olhando de lado, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-8-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Grupo de branco posando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-8-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Grupo de branco posando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-9-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas no mar com copos, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-9-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas no mar com copos, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-10-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Pai ou mãe com criança no colo, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-10-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Pai ou mãe com criança no colo, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-11-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-11-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-11-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-12-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Língua pra fora ou careta, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-0-0",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up, DJ Guile, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-0-1",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up, DJ Guile, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-1-0",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-1-1",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-1-2",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-2-0",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-2-1",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-2-2",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-3-0",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-3-1",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-3-2",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-4-0",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-4-1",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-4-2",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-5-0",
+   "group": "Palco e atrações",
+   "text": "3h às 4h · DJ Tuca (Oculto), open format, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-5-1",
+   "group": "Palco e atrações",
+   "text": "3h às 4h · DJ Tuca (Oculto), open format, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-6-0",
+   "group": "Palco e atrações",
+   "text": "4h às 5h · Lange, eletrônico, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-6-1",
+   "group": "Palco e atrações",
+   "text": "4h às 5h · Lange, eletrônico, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-7-0",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-7-1",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 2",
+   "done": false
+  }
+ ]
+}

@@ -13,6 +13,7 @@ async function read(path,ref){
 }
 function apply(state,body){
   if(body.op==='toggle'){const item=state.items.find(i=>i.id===body.id);if(item)item.done=Boolean(body.done)}
+  else if(body.op==='setText'){const item=state.items.find(i=>i.id===body.id);if(!item||!item.editable)return false;item.text=String(body.text||'').trim().slice(0,80)}
   else if(body.op==='remove'){
     state.items=state.items.filter(i=>i.id!==body.id);
     // quem saiu da lista deixa de estar escalado nos roteiros
