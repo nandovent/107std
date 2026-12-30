@@ -39,7 +39,7 @@ const css=`#ag{position:fixed;right:16px;bottom:16px;z-index:150;width:min(380px
 #ag.c .b{display:none}
 #ag .vr{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:14px;background:#1c1c1c;border:1px solid #333}
 #ag .vr small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:#a8a39a;font-weight:800}
-#ag .vr strong{font-size:28px;letter-spacing:-.04em;font-weight:900;font-variant-numeric:tabular-nums}
+#ag .vr strong{white-space:nowrap;font-size:26px;letter-spacing:-.04em;font-weight:900;font-variant-numeric:tabular-nums}
 #ag .vr.hot{background:#ef431d;border-color:#ef431d;color:#101010}#ag .vr.hot small{color:#101010}
 #ag .al{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:14px;background:#262014;border:1px solid #6b4a12}
 #ag .al.u{background:#3d170b;border:2px solid #ef431d;padding:9px 11px}#ag .al.n{background:#ef431d;border-color:#ef431d;color:#101010}

@@ -253,3 +253,14 @@ body.rel-open{overflow:hidden}
  .rel-sum div,.rel-b h3 span{border-color:#bbb;background:#fff}
  .rel-b h3.ok,.rel-b h3.no,.rel-b h3.pe{color:#000}
 }
+
+/* como usar */
+.como{margin:26px 0 0;max-width:880px;border:1px solid var(--border);border-radius:var(--radius);background:var(--surface)}
+.como summary{cursor:pointer;list-style:none;padding:16px 20px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:var(--orange);display:flex;justify-content:space-between;align-items:center}
+.como summary::-webkit-details-marker{display:none}
+.como summary::after{content:'–';font-size:18px;color:var(--cream)}
+.como:not([open]) summary::after{content:'+'}
+.como ol{margin:0;padding:0 20px 18px 42px;display:grid;gap:10px;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.como li::marker{color:var(--orange);font-weight:900}
+.como b{color:var(--cream);font-weight:800}
+.como em{font-style:normal;color:var(--cream)}
