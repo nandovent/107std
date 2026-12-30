@@ -9,7 +9,10 @@
   "4 · Carrinho Absolut",
   "5 · Banheiro feminino Cotton Baby",
   "Pessoas, casais e famílias",
-  "Palco e atrações"
+  "Palco e atrações",
+  "PHE institucional (Campeche e Baile)",
+  "Pílula Jim Beam (40 s)",
+  "Pílula CB Skin (40 s)"
  ],
  "items": [
   {
@@ -1174,6 +1177,690 @@
    "id": "c10-7-1",
    "group": "Palco e atrações",
    "text": "Pista cheia vista do fundo, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-0-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Aérea da estrutura de dia, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-1-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Aérea da estrutura à noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-2-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Multidão vista de cima, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-2-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Multidão vista de cima, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-3-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista cheia em grande angular, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-3-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista cheia em grande angular, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-4-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Palco com luz e público, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-4-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Palco com luz e público, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-5-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-5-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-5-2",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 3",
+   "done": false
+  },
+  {
+   "id": "c11-6-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-6-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-6-2",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 3",
+   "done": false
+  },
+  {
+   "id": "c11-7-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fila e fluxo de gente na entrada, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-7-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fila e fluxo de gente na entrada, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-8-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Bares e cozinhas movimentados, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-8-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Bares e cozinhas movimentados, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-9-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Estacionamento e chegada dos carros, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-10-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Relógio ou telão da contagem regressiva, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-11-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fogos da virada em plano aberto, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-11-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fogos da virada em plano aberto, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-12-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Abraços e brindes na virada, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-12-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Abraços e brindes na virada, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-13-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Logo da PHE em uso, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-13-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Logo da PHE em uso, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-14-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista esvaziando ao fim da noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-0-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bares e lounge Jim Beam, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-0-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bares e lounge Jim Beam, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-1-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Close do rótulo na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-1-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Close do rótulo na mão, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-2-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no gelo ou balde, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-3-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Abrindo a lata ou garrafa, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-4-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-4-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-4-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-5-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no bar com cenografia, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-5-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no bar com cenografia, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-6-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Copo da marca em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-7-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Letreiro ou stand da marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-7-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Letreiro ou stand da marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-8-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Inflável ou peça gigante do produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-9-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto na lente tubo, efeito vórtice, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-10-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Linha de produtos alinhada na bancada, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-10-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Linha de produtos alinhada na bancada, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-11-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Copo cheio ou respingando, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-12-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bartender preparando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-13-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-13-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-13-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-14-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dupla ou casal com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-14-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dupla ou casal com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-15-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Brinde com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-15-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Brinde com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-16-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo o produto pra alguém, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-16-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo o produto pra alguém, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-17-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto em primeiro plano, amigos ao fundo, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-17-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto em primeiro plano, amigos ao fundo, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-18-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto erguido no meio da galera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-19-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bebendo direto do produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-20-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dançando com o produto na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-21-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Staff da marca mostrando o produto pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-22-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-22-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-22-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-22-3",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 4",
+   "done": false
+  },
+  {
+   "id": "c12-23-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Casal se beijando ou dançando junto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-24-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Câmera de cima ou de baixo na galera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-25-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Pista cheia em movimento, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-26-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "DJ no palco, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-27-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Detalhes: pulseira, copo, body paint, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-27-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Detalhes: pulseira, copo, body paint, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-28-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Passada rápida em pessoas, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-29-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Amigos olhando pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-30-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Fogos no céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-31-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Mulher jogando o cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-31-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Mulher jogando o cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-32-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Cabelo em movimento na dança, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-33-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Língua pra fora ou careta, grande angular, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-34-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Apontando ou mandando beijo pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-35-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Pés e pernas dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-36-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Galera na grade, mãos pro alto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-37-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Homem mexendo no cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-0-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto de frente, logo visível, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-0-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto de frente, logo visível, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-1-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Linha de produtos alinhada, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-2-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Embalagem em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-2-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Embalagem em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-3-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto na mão, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-3-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto na mão, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-4-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto no ambiente do banheiro, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-4-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto no ambiente do banheiro, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-5-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Promotora entregando o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-5-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Promotora entregando o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-6-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-6-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-6-2",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 3",
+   "done": false
+  },
+  {
+   "id": "c13-7-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher mostrando o produto pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-7-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher mostrando o produto pra câmera, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-8-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas juntas com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-8-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas juntas com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-9-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Brinde ou leque CB Skin na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-10-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas se arrumando no espelho, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-10-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas se arrumando no espelho, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-11-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Movimento e fila do banheiro, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-12-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-12-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-12-2",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 3",
+   "done": false
+  },
+  {
+   "id": "c13-13-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher jogando o cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-13-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher jogando o cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-14-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Pista com mulheres dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-15-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Detalhes: pulseira, copo, brilho, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-16-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Passada rápida em rostos, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-17-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Fogos no céu, take 1",
    "done": false
   }
  ]

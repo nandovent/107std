@@ -11,8 +11,8 @@
   "Palco e DJ",
   "Fogos da virada",
   "Pessoas na festa",
-  "Produto",
-  "Nomes dos patrocinadores das pílulas"
+  "Produtos da marca Imagina",
+  "Produto"
  ],
  "items": [
   {
@@ -1060,6 +1060,54 @@
    "done": false
   },
   {
+   "id": "mi0_0",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 1 de Copo Imagina",
+   "done": false
+  },
+  {
+   "id": "mi0_1",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 2 de Copo Imagina",
+   "done": false
+  },
+  {
+   "id": "mi1_0",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 1 de Bucket hat",
+   "done": false
+  },
+  {
+   "id": "mi1_1",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 2 de Bucket hat",
+   "done": false
+  },
+  {
+   "id": "mi2_0",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 1 de Sacolinha",
+   "done": false
+  },
+  {
+   "id": "mi2_1",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 2 de Sacolinha",
+   "done": false
+  },
+  {
+   "id": "mi3_0",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 1 de Camiseta",
+   "done": false
+  },
+  {
+   "id": "mi3_1",
+   "group": "Produtos da marca Imagina",
+   "text": "Take 2 de Camiseta",
+   "done": false
+  },
+  {
    "id": "pP0_0_0",
    "group": "Produto",
    "text": "Take 1 de 2, pílula 1",
@@ -1096,18 +1144,6 @@
    "done": false
   },
   {
-   "id": "pP0_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP0_3_1",
-   "group": "Produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP1_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1126,12 +1162,6 @@
    "done": false
   },
   {
-   "id": "pP1_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP2_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1147,12 +1177,6 @@
    "id": "pP2_2_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pP2_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1210,24 +1234,6 @@
    "done": false
   },
   {
-   "id": "pP3_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 3, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP3_3_1",
-   "group": "Produto",
-   "text": "Take 2 de 3, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP3_3_2",
-   "group": "Produto",
-   "text": "Take 3 de 3, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP4_0_0",
    "group": "Produto",
    "text": "Take 1 de 2, pílula 1",
@@ -1264,18 +1270,6 @@
    "done": false
   },
   {
-   "id": "pP4_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP4_3_1",
-   "group": "Produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP5_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1291,12 +1285,6 @@
    "id": "pP5_2_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pP5_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1336,18 +1324,6 @@
    "done": false
   },
   {
-   "id": "pP6_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP6_3_1",
-   "group": "Produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP7_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1366,12 +1342,6 @@
    "done": false
   },
   {
-   "id": "pP7_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP8_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1387,12 +1357,6 @@
    "id": "pP8_2_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pP8_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1432,18 +1396,6 @@
    "done": false
   },
   {
-   "id": "pP9_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pP9_3_1",
-   "group": "Produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP10_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1462,12 +1414,6 @@
    "done": false
   },
   {
-   "id": "pP10_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pP11_0_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1483,12 +1429,6 @@
    "id": "pP11_2_0",
    "group": "Produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pP11_3_0",
-   "group": "Produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1546,24 +1486,6 @@
    "done": false
   },
   {
-   "id": "pPF0_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 3, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF0_3_1",
-   "group": "Pessoas com produto",
-   "text": "Take 2 de 3, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF0_3_2",
-   "group": "Pessoas com produto",
-   "text": "Take 3 de 3, pílula 4",
-   "done": false
-  },
-  {
    "id": "pPF1_0_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 2, pílula 1",
@@ -1597,18 +1519,6 @@
    "id": "pPF1_2_1",
    "group": "Pessoas com produto",
    "text": "Take 2 de 2, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pPF1_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF1_3_1",
-   "group": "Pessoas com produto",
-   "text": "Take 2 de 2, pílula 4",
    "done": false
   },
   {
@@ -1648,18 +1558,6 @@
    "done": false
   },
   {
-   "id": "pPF2_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF2_3_1",
-   "group": "Pessoas com produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pPF3_0_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 2, pílula 1",
@@ -1693,18 +1591,6 @@
    "id": "pPF3_2_1",
    "group": "Pessoas com produto",
    "text": "Take 2 de 2, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pPF3_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF3_3_1",
-   "group": "Pessoas com produto",
-   "text": "Take 2 de 2, pílula 4",
    "done": false
   },
   {
@@ -1744,18 +1630,6 @@
    "done": false
   },
   {
-   "id": "pPF4_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pPF4_3_1",
-   "group": "Pessoas com produto",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pPF5_0_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1771,12 +1645,6 @@
    "id": "pPF5_2_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pPF5_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1798,12 +1666,6 @@
    "done": false
   },
   {
-   "id": "pPF6_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pPF7_0_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1822,12 +1684,6 @@
    "done": false
   },
   {
-   "id": "pPF7_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pPF8_0_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 1, pílula 1",
@@ -1843,12 +1699,6 @@
    "id": "pPF8_2_0",
    "group": "Pessoas com produto",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pPF8_3_0",
-   "group": "Pessoas com produto",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1924,30 +1774,6 @@
    "done": false
   },
   {
-   "id": "pF0_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 4, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pF0_3_1",
-   "group": "Pessoas na festa",
-   "text": "Take 2 de 4, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pF0_3_2",
-   "group": "Pessoas na festa",
-   "text": "Take 3 de 4, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pF0_3_3",
-   "group": "Pessoas na festa",
-   "text": "Take 4 de 4, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF1_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -1963,12 +1789,6 @@
    "id": "pF1_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF1_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -1990,12 +1810,6 @@
    "done": false
   },
   {
-   "id": "pF2_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF3_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2014,12 +1828,6 @@
    "done": false
   },
   {
-   "id": "pF3_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF4_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2035,12 +1843,6 @@
    "id": "pF4_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF4_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2080,18 +1882,6 @@
    "done": false
   },
   {
-   "id": "pF5_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pF5_3_1",
-   "group": "Pessoas na festa",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF6_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2107,12 +1897,6 @@
    "id": "pF6_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF6_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2134,12 +1918,6 @@
    "done": false
   },
   {
-   "id": "pF7_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF8_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2155,12 +1933,6 @@
    "id": "pF8_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF8_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2200,18 +1972,6 @@
    "done": false
   },
   {
-   "id": "pF9_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 2, pílula 4",
-   "done": false
-  },
-  {
-   "id": "pF9_3_1",
-   "group": "Pessoas na festa",
-   "text": "Take 2 de 2, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF10_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2227,12 +1987,6 @@
    "id": "pF10_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF10_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2254,12 +2008,6 @@
    "done": false
   },
   {
-   "id": "pF11_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF12_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2275,12 +2023,6 @@
    "id": "pF12_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF12_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2302,12 +2044,6 @@
    "done": false
   },
   {
-   "id": "pF13_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
    "id": "pF14_0_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 1",
@@ -2323,12 +2059,6 @@
    "id": "pF14_2_0",
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
-   "done": false
-  },
-  {
-   "id": "pF14_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
    "done": false
   },
   {
@@ -2348,40 +2078,6 @@
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
    "done": false
-  },
-  {
-   "id": "pF15_3_0",
-   "group": "Pessoas na festa",
-   "text": "Take 1 de 1, pílula 4",
-   "done": false
-  },
-  {
-   "id": "sp0",
-   "group": "Nomes dos patrocinadores das pílulas",
-   "text": "",
-   "done": false,
-   "editable": true
-  },
-  {
-   "id": "sp1",
-   "group": "Nomes dos patrocinadores das pílulas",
-   "text": "",
-   "done": false,
-   "editable": true
-  },
-  {
-   "id": "sp2",
-   "group": "Nomes dos patrocinadores das pílulas",
-   "text": "",
-   "done": false,
-   "editable": true
-  },
-  {
-   "id": "sp3",
-   "group": "Nomes dos patrocinadores das pílulas",
-   "text": "",
-   "done": false,
-   "editable": true
   }
  ]
 }
