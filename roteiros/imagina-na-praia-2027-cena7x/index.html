@@ -44,15 +44,7 @@ html.locked body::before{z-index:101}
 .lock-row .btn{min-height:54px}
 .lock-error{min-height:18px;margin-top:12px;color:#ff8f78;font-size:12px;font-weight:700}
 .lock-card.shake{animation:shake .4s}
-@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}
-.bar .wrap::before{content:none!important}
-.bar .brand{display:flex;align-items:center;flex:none}.bar .brand img{width:54px;height:auto;display:block}
-.ck-status{position:fixed;right:14px;bottom:14px;z-index:60;padding:8px 14px;border-radius:99px;background:rgba(16,16,16,.88);border:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);pointer-events:none}
-.mv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
-@media all{.bar .wrap{display:flex!important;align-items:center;flex-wrap:wrap;row-gap:4px;border-radius:26px;padding:8px 12px}.bar .brand{order:0}.bar .prog{order:1;flex:1;min-width:0}.bar .sw{order:2}.bar nav{order:3;flex:1 0 100%;display:flex;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin:0 -4px}.bar nav::-webkit-scrollbar{display:none}.bar nav a{flex:none;padding:8px 10px}.top{padding-top:132px!important}}@media(max-width:700px){.sw span{display:none}.sw::after{content:"Mover";font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}}
-.sf{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
-.sf a{color:var(--ink)}
-</style></head>
+@keyframes shake{20%,60%{transform:translateX(-8px)}40%,80%{transform:translateX(8px)}}</style></head>
 <body>
 <div class="lock" role="dialog" aria-modal="true" aria-label="Acesso"><form class="lock-card" id="lock-form"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"><h1>Cenas · Imagina na Praia</h1><p>Digite a senha enviada junto com o link.</p><div class="lock-row"><input id="lock-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="Senha" placeholder="Senha"><button class="btn" type="submit">Entrar</button></div><div class="lock-error" id="lock-error" role="alert"></div></form></div>
 <script>(()=>{const f=document.getElementById('lock-form'),i=document.getElementById('lock-pass'),e=document.getElementById('lock-error');if(!document.documentElement.classList.contains('locked'))return;setTimeout(()=>i.focus(),50);f.addEventListener('submit',ev=>{ev.preventDefault();if(i.value.trim()==='107'){try{sessionStorage.setItem('107-proposta','ok')}catch(_){}document.documentElement.classList.remove('locked');scrollTo(0,0)}else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}})})();</script>
@@ -357,7 +349,15 @@ body::after{content:"107 Studios · Itajaí/SC";display:block;max-width:1100px;m
 .djref{margin:6px 0 10px}
 @media (max-width:760px){.dj{grid-template-columns:1fr 1fr}.dj .sp-b{grid-column:1/-1}}
 </style>
-<span class="ck-status" id="ck-status" role="status">Carregando…</span><script>
+<style>
+.bar .wrap::before{content:none!important}
+.bar .brand{display:flex;align-items:center;flex:none}.bar .brand img{max-width:54px!important;width:54px;height:auto;display:block}
+.ck-status{position:fixed;right:14px;bottom:14px;z-index:60;padding:8px 14px;border-radius:99px;background:rgba(16,16,16,.88);border:1px solid var(--line);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);pointer-events:none}
+.mv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+@media all{.bar .wrap{display:flex!important;align-items:center;flex-wrap:wrap;row-gap:4px;border-radius:26px;padding:8px 12px}.bar .brand{order:0}.bar .prog{order:1;flex:1;min-width:0}.bar .sw{order:2}.bar nav{order:3;flex:1 0 100%;display:flex;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:none;margin:0 -4px}.bar nav::-webkit-scrollbar{display:none}.bar nav a{flex:none;padding:8px 10px}.top{padding-top:132px!important}}@media(max-width:700px){.sw span{display:none}.sw::after{content:"Mover";font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:800}}
+.sf{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.sf a{color:var(--ink)}
+</style><span class="ck-status" id="ck-status" role="status">Carregando…</span><script>
 (()=>{
 const SLUG=document.documentElement.dataset.slug,URL_='/api/checklist?slug='+SLUG;
 const boxes=[...document.querySelectorAll('input[type=checkbox][data-q]')];
