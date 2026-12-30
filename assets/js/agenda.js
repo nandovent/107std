@@ -20,7 +20,7 @@ const EV={
 };
 const FR={imagina:['Imagina na praia','Se réveillon já é bom, imagina na praia','2026 foi foda e eu tenho certeza que 2027 vai ser melhor ainda','Vem 2027']};
 const KIND={a:'Atração',f:'Comida',b:'Bloco',v:'Virada'};
-const slug=document.documentElement.dataset.slug||'';
+const slug=(location.pathname.match(/roteiros\/([^\/]+)/)||[])[1]||document.documentElement.dataset.slug||'';
 const key=window.AGENDA_EVENT||(/baile/.test(slug)?'baile':/campeche/.test(slug)?'campeche':'imagina');
 let cfg,items,sim=null,dis=new Set(),lastIds='',open=innerWidth>600,snz=0,popId='';
 function load(k){cfg=EV[k];items=cfg.it.map(([a,b,t,n])=>({s:T(a),e:T(b),t,n,as:a,bs:b})).sort((x,y)=>x.s-y.s);dis.clear();lastIds=''}
