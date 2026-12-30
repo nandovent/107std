@@ -1,0 +1,1200 @@
+{
+ "groups": [
+  "Aéreas e locação",
+  "Chegada e credenciamento",
+  "Marcas",
+  "1 · Lounge de Mixologia Jim Beam",
+  "2 · Área Kids by Snoopy Cotton Baby",
+  "3 · Espaço Garden by Sol",
+  "4 · Alimentação by Sobrallia",
+  "5 · Queima de fogos",
+  "6 · Carrinho Ramazzotti",
+  "7 · Banheiro feminino Cotton Baby",
+  "Famílias, casais e pista",
+  "Palco e atrações"
+ ],
+ "items": [
+  {
+   "id": "g1-0-0",
+   "group": "Aéreas e locação",
+   "text": "Aérea noturna do hotel com a multidão, take 1",
+   "done": false
+  },
+  {
+   "id": "g1-1-0",
+   "group": "Aéreas e locação",
+   "text": "Fachada do hotel à noite com o letreiro, take 1",
+   "done": false
+  },
+  {
+   "id": "g1-2-0",
+   "group": "Aéreas e locação",
+   "text": "Praia e pés na areia, take 1",
+   "done": false
+  },
+  {
+   "id": "g1-2-1",
+   "group": "Aéreas e locação",
+   "text": "Praia e pés na areia, take 2",
+   "done": false
+  },
+  {
+   "id": "g1-3-0",
+   "group": "Aéreas e locação",
+   "text": "Aérea do salão e das tendas, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-0-0",
+   "group": "Chegada e credenciamento",
+   "text": "Casais posando no painel do Baile, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-0-1",
+   "group": "Chegada e credenciamento",
+   "text": "Casais posando no painel do Baile, take 2",
+   "done": false
+  },
+  {
+   "id": "g2-0-2",
+   "group": "Chegada e credenciamento",
+   "text": "Casais posando no painel do Baile, take 3",
+   "done": false
+  },
+  {
+   "id": "g2-1-0",
+   "group": "Chegada e credenciamento",
+   "text": "Beijo ou carinho no painel, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-2-0",
+   "group": "Chegada e credenciamento",
+   "text": "Selfie em grupo no painel prateado, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-2-1",
+   "group": "Chegada e credenciamento",
+   "text": "Selfie em grupo no painel prateado, take 2",
+   "done": false
+  },
+  {
+   "id": "g2-3-0",
+   "group": "Chegada e credenciamento",
+   "text": "Balcão de credenciamento, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-3-1",
+   "group": "Chegada e credenciamento",
+   "text": "Balcão de credenciamento, take 2",
+   "done": false
+  },
+  {
+   "id": "g2-4-0",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-4-1",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close, take 2",
+   "done": false
+  },
+  {
+   "id": "g2-5-0",
+   "group": "Chegada e credenciamento",
+   "text": "Photo wall com patrocinadores, take 1",
+   "done": false
+  },
+  {
+   "id": "g2-5-1",
+   "group": "Chegada e credenciamento",
+   "text": "Photo wall com patrocinadores, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-0-0",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-0-1",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-1-0",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-1-1",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-1-2",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-2-0",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-2-1",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-2-2",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-3-0",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-3-1",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-4-0",
+   "group": "Marcas",
+   "text": "Jim Beam: os três drinks prontos, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-4-1",
+   "group": "Marcas",
+   "text": "Jim Beam: os três drinks prontos, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-4-2",
+   "group": "Marcas",
+   "text": "Jim Beam: os três drinks prontos, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-5-0",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-5-1",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-5-2",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-6-0",
+   "group": "Marcas",
+   "text": "Absolut (destaque alto): letreiro e bartender, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-6-1",
+   "group": "Marcas",
+   "text": "Absolut (destaque alto): letreiro e bartender, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-7-0",
+   "group": "Marcas",
+   "text": "Absolut: garrafa e drink pronto, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-7-1",
+   "group": "Marcas",
+   "text": "Absolut: garrafa e drink pronto, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-7-2",
+   "group": "Marcas",
+   "text": "Absolut: garrafa e drink pronto, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-8-0",
+   "group": "Marcas",
+   "text": "Absolut: pessoas com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-8-1",
+   "group": "Marcas",
+   "text": "Absolut: pessoas com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-9-0",
+   "group": "Marcas",
+   "text": "Sol (destaque alto): garrafa na mão em frente ao mural, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-9-1",
+   "group": "Marcas",
+   "text": "Sol (destaque alto): garrafa na mão em frente ao mural, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-9-2",
+   "group": "Marcas",
+   "text": "Sol (destaque alto): garrafa na mão em frente ao mural, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-10-0",
+   "group": "Marcas",
+   "text": "Sol: lata ou garrafa em close, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-10-1",
+   "group": "Marcas",
+   "text": "Sol: lata ou garrafa em close, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-10-2",
+   "group": "Marcas",
+   "text": "Sol: lata ou garrafa em close, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-11-0",
+   "group": "Marcas",
+   "text": "Sol: garrafa no balde de gelo, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-11-1",
+   "group": "Marcas",
+   "text": "Sol: garrafa no balde de gelo, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-12-0",
+   "group": "Marcas",
+   "text": "Sol: brinde de latas com respingo, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-13-0",
+   "group": "Marcas",
+   "text": "Sol: mural e balcão com a marca, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-13-1",
+   "group": "Marcas",
+   "text": "Sol: mural e balcão com a marca, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-14-0",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-14-1",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-14-2",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 3",
+   "done": false
+  },
+  {
+   "id": "g3-15-0",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-15-1",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-16-0",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-16-1",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-17-0",
+   "group": "Marcas",
+   "text": "Red Bull: lata no gelo ou no drink, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-17-1",
+   "group": "Marcas",
+   "text": "Red Bull: lata no gelo ou no drink, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-18-0",
+   "group": "Marcas",
+   "text": "Beefeater: taça vermelha em primeiro plano, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-18-1",
+   "group": "Marcas",
+   "text": "Beefeater: taça vermelha em primeiro plano, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-19-0",
+   "group": "Marcas",
+   "text": "Coca-Cola: lata ou copo na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-20-0",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-20-1",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-21-0",
+   "group": "Marcas",
+   "text": "Copo do Baile em close, take 1",
+   "done": false
+  },
+  {
+   "id": "g3-21-1",
+   "group": "Marcas",
+   "text": "Copo do Baile em close, take 2",
+   "done": false
+  },
+  {
+   "id": "g3-21-2",
+   "group": "Marcas",
+   "text": "Copo do Baile em close, take 3",
+   "done": false
+  },
+  {
+   "id": "g4-0-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Foto ampla do espaço ambientado, take 1",
+   "done": false
+  },
+  {
+   "id": "g4-0-1",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Foto ampla do espaço ambientado, take 2",
+   "done": false
+  },
+  {
+   "id": "g4-1-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Backdrop da marca, take 1",
+   "done": false
+  },
+  {
+   "id": "g4-1-1",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Backdrop da marca, take 2",
+   "done": false
+  },
+  {
+   "id": "g4-2-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Bar com os drinks, take 1",
+   "done": false
+  },
+  {
+   "id": "g4-2-1",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Bar com os drinks, take 2",
+   "done": false
+  },
+  {
+   "id": "g4-2-2",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Bar com os drinks, take 3",
+   "done": false
+  },
+  {
+   "id": "g4-3-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Copos do lounge, take 1",
+   "done": false
+  },
+  {
+   "id": "g4-3-1",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Copos do lounge, take 2",
+   "done": false
+  },
+  {
+   "id": "g4-4-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Bar match, avental e bags, take 1",
+   "done": false
+  },
+  {
+   "id": "g4-4-1",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Bar match, avental e bags, take 2",
+   "done": false
+  },
+  {
+   "id": "g4-5-0",
+   "group": "1 · Lounge de Mixologia Jim Beam",
+   "text": "Área de descanso com pufes, take 1",
+   "done": false
+  },
+  {
+   "id": "g5-0-0",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Uniforme dos recreadores, take 1",
+   "done": false
+  },
+  {
+   "id": "g5-0-1",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Uniforme dos recreadores, take 2",
+   "done": false
+  },
+  {
+   "id": "g5-1-0",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Display com produtos Snoopy, take 1",
+   "done": false
+  },
+  {
+   "id": "g5-1-1",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Display com produtos Snoopy, take 2",
+   "done": false
+  },
+  {
+   "id": "g5-2-0",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Sampling para as mamães, take 1",
+   "done": false
+  },
+  {
+   "id": "g5-2-1",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Sampling para as mamães, take 2",
+   "done": false
+  },
+  {
+   "id": "g5-3-0",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Crianças brincando na área Kids, take 1",
+   "done": false
+  },
+  {
+   "id": "g5-3-1",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Crianças brincando na área Kids, take 2",
+   "done": false
+  },
+  {
+   "id": "g5-3-2",
+   "group": "2 · Área Kids by Snoopy Cotton Baby",
+   "text": "Crianças brincando na área Kids, take 3",
+   "done": false
+  },
+  {
+   "id": "g6-0-0",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Ambiente com varal de luz, take 1",
+   "done": false
+  },
+  {
+   "id": "g6-0-1",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Ambiente com varal de luz, take 2",
+   "done": false
+  },
+  {
+   "id": "g6-1-0",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Parede de comunicação e bar, take 1",
+   "done": false
+  },
+  {
+   "id": "g6-1-1",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Parede de comunicação e bar, take 2",
+   "done": false
+  },
+  {
+   "id": "g6-2-0",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Mesas coletivas de madeira, take 1",
+   "done": false
+  },
+  {
+   "id": "g6-2-1",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Mesas coletivas de madeira, take 2",
+   "done": false
+  },
+  {
+   "id": "g6-3-0",
+   "group": "3 · Espaço Garden by Sol",
+   "text": "Garrafa e gelo no Garden, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-0-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Backdrop com os horários, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-1-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Antepasto Sobrallia, 21h às 23h, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-1-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Antepasto Sobrallia, 21h às 23h, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-1-2",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Antepasto Sobrallia, 21h às 23h, take 3",
+   "done": false
+  },
+  {
+   "id": "g7-2-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Ilha de massas, 22h às 0h, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-2-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Ilha de massas, 22h às 0h, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-3-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Ilha de risoto, 1h às 2h, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-3-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Ilha de risoto, 1h às 2h, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-4-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Lentilha da prosperidade, 2h às 3h, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-4-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Lentilha da prosperidade, 2h às 3h, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-5-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Lanche da madrugada, 3h às 4h, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-5-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Lanche da madrugada, 3h às 4h, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-6-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Garçom servindo as pessoas, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-6-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Garçom servindo as pessoas, take 2",
+   "done": false
+  },
+  {
+   "id": "g7-6-2",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Garçom servindo as pessoas, take 3",
+   "done": false
+  },
+  {
+   "id": "g7-7-0",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Apresentação dos pratos para a câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "g7-7-1",
+   "group": "4 · Alimentação by Sobrallia",
+   "text": "Apresentação dos pratos para a câmera, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-0-0",
+   "group": "5 · Queima de fogos",
+   "text": "Fogos vistos de cima, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-0-1",
+   "group": "5 · Queima de fogos",
+   "text": "Fogos vistos de cima, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-1-0",
+   "group": "5 · Queima de fogos",
+   "text": "Contagem: braços pro alto e gritos, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-1-1",
+   "group": "5 · Queima de fogos",
+   "text": "Contagem: braços pro alto e gritos, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-1-2",
+   "group": "5 · Queima de fogos",
+   "text": "Contagem: braços pro alto e gritos, take 3",
+   "done": false
+  },
+  {
+   "id": "g8-2-0",
+   "group": "5 · Queima de fogos",
+   "text": "Brinde de taças na virada, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-2-1",
+   "group": "5 · Queima de fogos",
+   "text": "Brinde de taças na virada, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-2-2",
+   "group": "5 · Queima de fogos",
+   "text": "Brinde de taças na virada, take 3",
+   "done": false
+  },
+  {
+   "id": "g8-3-0",
+   "group": "5 · Queima de fogos",
+   "text": "Casal se beijando na virada, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-3-1",
+   "group": "5 · Queima de fogos",
+   "text": "Casal se beijando na virada, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-3-2",
+   "group": "5 · Queima de fogos",
+   "text": "Casal se beijando na virada, take 3",
+   "done": false
+  },
+  {
+   "id": "g8-4-0",
+   "group": "5 · Queima de fogos",
+   "text": "Família ou casal olhando o céu, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-4-1",
+   "group": "5 · Queima de fogos",
+   "text": "Família ou casal olhando o céu, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-4-2",
+   "group": "5 · Queima de fogos",
+   "text": "Família ou casal olhando o céu, take 3",
+   "done": false
+  },
+  {
+   "id": "g8-5-0",
+   "group": "5 · Queima de fogos",
+   "text": "Pessoas filmando os fogos com o celular, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-5-1",
+   "group": "5 · Queima de fogos",
+   "text": "Pessoas filmando os fogos com o celular, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-6-0",
+   "group": "5 · Queima de fogos",
+   "text": "Reação aos fogos: rindo e gritando, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-6-1",
+   "group": "5 · Queima de fogos",
+   "text": "Reação aos fogos: rindo e gritando, take 2",
+   "done": false
+  },
+  {
+   "id": "g8-6-2",
+   "group": "5 · Queima de fogos",
+   "text": "Reação aos fogos: rindo e gritando, take 3",
+   "done": false
+  },
+  {
+   "id": "g8-7-0",
+   "group": "5 · Queima de fogos",
+   "text": "Abraços entre amigos, take 1",
+   "done": false
+  },
+  {
+   "id": "g8-7-1",
+   "group": "5 · Queima de fogos",
+   "text": "Abraços entre amigos, take 2",
+   "done": false
+  },
+  {
+   "id": "g9-0-0",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Barman fazendo o Ramazzotti Spritz, take 1",
+   "done": false
+  },
+  {
+   "id": "g9-0-1",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Barman fazendo o Ramazzotti Spritz, take 2",
+   "done": false
+  },
+  {
+   "id": "g9-0-2",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Barman fazendo o Ramazzotti Spritz, take 3",
+   "done": false
+  },
+  {
+   "id": "g9-1-0",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Drinks em taças, barman de avental, take 1",
+   "done": false
+  },
+  {
+   "id": "g9-1-1",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Drinks em taças, barman de avental, take 2",
+   "done": false
+  },
+  {
+   "id": "g9-2-0",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Carrinho em plano aberto, take 1",
+   "done": false
+  },
+  {
+   "id": "g9-3-0",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Pessoa recebendo e provando o spritz, take 1",
+   "done": false
+  },
+  {
+   "id": "g9-3-1",
+   "group": "6 · Carrinho Ramazzotti",
+   "text": "Pessoa recebendo e provando o spritz, take 2",
+   "done": false
+  },
+  {
+   "id": "g10-0-0",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 1",
+   "done": false
+  },
+  {
+   "id": "g10-0-1",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 2",
+   "done": false
+  },
+  {
+   "id": "g10-1-0",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 1",
+   "done": false
+  },
+  {
+   "id": "g10-1-1",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 2",
+   "done": false
+  },
+  {
+   "id": "g10-2-0",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 1",
+   "done": false
+  },
+  {
+   "id": "g10-2-1",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 2",
+   "done": false
+  },
+  {
+   "id": "g10-2-2",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 3",
+   "done": false
+  },
+  {
+   "id": "g10-3-0",
+   "group": "7 · Banheiro feminino Cotton Baby",
+   "text": "Brindes com a marca, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-0-0",
+   "group": "Famílias, casais e pista",
+   "text": "Pai ou mãe com criança no colo, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-0-1",
+   "group": "Famílias, casais e pista",
+   "text": "Pai ou mãe com criança no colo, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-1-0",
+   "group": "Famílias, casais e pista",
+   "text": "Pai e filha sorrindo para a câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-2-0",
+   "group": "Famílias, casais e pista",
+   "text": "Casal dançando junto, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-2-1",
+   "group": "Famílias, casais e pista",
+   "text": "Casal dançando junto, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-2-2",
+   "group": "Famílias, casais e pista",
+   "text": "Casal dançando junto, take 3",
+   "done": false
+  },
+  {
+   "id": "g11-3-0",
+   "group": "Famílias, casais e pista",
+   "text": "Casal abraçado dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-3-1",
+   "group": "Famílias, casais e pista",
+   "text": "Casal abraçado dançando, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-4-0",
+   "group": "Famílias, casais e pista",
+   "text": "Amigas rindo em plano médio, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-4-1",
+   "group": "Famílias, casais e pista",
+   "text": "Amigas rindo em plano médio, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-4-2",
+   "group": "Famílias, casais e pista",
+   "text": "Amigas rindo em plano médio, take 3",
+   "done": false
+  },
+  {
+   "id": "g11-5-0",
+   "group": "Famílias, casais e pista",
+   "text": "Rosto sorrindo em close, câmera baixa, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-5-1",
+   "group": "Famílias, casais e pista",
+   "text": "Rosto sorrindo em close, câmera baixa, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-5-2",
+   "group": "Famílias, casais e pista",
+   "text": "Rosto sorrindo em close, câmera baixa, take 3",
+   "done": false
+  },
+  {
+   "id": "g11-6-0",
+   "group": "Famílias, casais e pista",
+   "text": "Braços pro alto e dança livre, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-6-1",
+   "group": "Famílias, casais e pista",
+   "text": "Braços pro alto e dança livre, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-6-2",
+   "group": "Famílias, casais e pista",
+   "text": "Braços pro alto e dança livre, take 3",
+   "done": false
+  },
+  {
+   "id": "g11-7-0",
+   "group": "Famílias, casais e pista",
+   "text": "Chapéu country e dança animada, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-7-1",
+   "group": "Famílias, casais e pista",
+   "text": "Chapéu country e dança animada, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-8-0",
+   "group": "Famílias, casais e pista",
+   "text": "Sorrindo para a câmera, fundo desfocado, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-8-1",
+   "group": "Famílias, casais e pista",
+   "text": "Sorrindo para a câmera, fundo desfocado, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-9-0",
+   "group": "Famílias, casais e pista",
+   "text": "Língua pra fora ou careta, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-10-0",
+   "group": "Famílias, casais e pista",
+   "text": "Amigos brindando copos, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-10-1",
+   "group": "Famílias, casais e pista",
+   "text": "Amigos brindando copos, take 2",
+   "done": false
+  },
+  {
+   "id": "g11-10-2",
+   "group": "Famílias, casais e pista",
+   "text": "Amigos brindando copos, take 3",
+   "done": false
+  },
+  {
+   "id": "g11-11-0",
+   "group": "Famílias, casais e pista",
+   "text": "Artistas de rua e personagens, take 1",
+   "done": false
+  },
+  {
+   "id": "g11-11-1",
+   "group": "Famílias, casais e pista",
+   "text": "Artistas de rua e personagens, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-0-0",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up (set pronto), take 1",
+   "done": false
+  },
+  {
+   "id": "g12-0-1",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up (set pronto), take 2",
+   "done": false
+  },
+  {
+   "id": "g12-1-0",
+   "group": "Palco e atrações",
+   "text": "21h30 às 23h · Gabriel Melo, acústico, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-1-1",
+   "group": "Palco e atrações",
+   "text": "21h30 às 23h · Gabriel Melo, acústico, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-1-2",
+   "group": "Palco e atrações",
+   "text": "21h30 às 23h · Gabriel Melo, acústico, take 3",
+   "done": false
+  },
+  {
+   "id": "g12-2-0",
+   "group": "Palco e atrações",
+   "text": "23h às 0h30 · DJ Sarkis, set da virada, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-2-1",
+   "group": "Palco e atrações",
+   "text": "23h às 0h30 · DJ Sarkis, set da virada, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-2-2",
+   "group": "Palco e atrações",
+   "text": "23h às 0h30 · DJ Sarkis, set da virada, take 3",
+   "done": false
+  },
+  {
+   "id": "g12-3-0",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Em Cima da Hora, samba, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-3-1",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Em Cima da Hora, samba, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-3-2",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Em Cima da Hora, samba, take 3",
+   "done": false
+  },
+  {
+   "id": "g12-4-0",
+   "group": "Palco e atrações",
+   "text": "1h45 às 2h30 · DJ Sarkis, open format, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-4-1",
+   "group": "Palco e atrações",
+   "text": "1h45 às 2h30 · DJ Sarkis, open format, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-5-0",
+   "group": "Palco e atrações",
+   "text": "2h30 às 3h45 · Em Cima da Hora, pagode, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-5-1",
+   "group": "Palco e atrações",
+   "text": "2h30 às 3h45 · Em Cima da Hora, pagode, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-5-2",
+   "group": "Palco e atrações",
+   "text": "2h30 às 3h45 · Em Cima da Hora, pagode, take 3",
+   "done": false
+  },
+  {
+   "id": "g12-6-0",
+   "group": "Palco e atrações",
+   "text": "3h45 às 5h · Sarkis, eletrônico, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-6-1",
+   "group": "Palco e atrações",
+   "text": "3h45 às 5h · Sarkis, eletrônico, take 2",
+   "done": false
+  },
+  {
+   "id": "g12-7-0",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 1",
+   "done": false
+  },
+  {
+   "id": "g12-7-1",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 2",
+   "done": false
+  }
+ ]
+}

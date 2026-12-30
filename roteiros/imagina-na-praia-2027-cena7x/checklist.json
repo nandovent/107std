@@ -1,0 +1,2387 @@
+{
+ "groups": [
+  "Line-up",
+  "Marcas",
+  "Ativações",
+  "O que o briefing pede e não estava na lista",
+  "Chegada e detalhes",
+  "Bar e produtos",
+  "Pessoas com produto",
+  "Locação e aéreas",
+  "Palco e DJ",
+  "Fogos da virada",
+  "Pessoas na festa",
+  "Produto",
+  "Nomes dos patrocinadores das pílulas"
+ ],
+ "items": [
+  {
+   "id": "dj0_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Mingal",
+   "done": false
+  },
+  {
+   "id": "dj0_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Mingal",
+   "done": false
+  },
+  {
+   "id": "dj1_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Lorac",
+   "done": false
+  },
+  {
+   "id": "dj1_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Lorac",
+   "done": false
+  },
+  {
+   "id": "dj2_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Romano (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj2_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Romano (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj3_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Sena (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj3_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Sena (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj4_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Vini (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj4_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Vini (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj5_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Maurício (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj5_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Maurício (CO2)",
+   "done": false
+  },
+  {
+   "id": "dj6_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Cenoura",
+   "done": false
+  },
+  {
+   "id": "dj6_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Cenoura",
+   "done": false
+  },
+  {
+   "id": "dj7_0",
+   "group": "Line-up",
+   "text": "Take 1 de DJ Brinquinho",
+   "done": false
+  },
+  {
+   "id": "dj7_1",
+   "group": "Line-up",
+   "text": "Take 2 de DJ Brinquinho",
+   "done": false
+  },
+  {
+   "id": "br0_0",
+   "group": "Marcas",
+   "text": "Take 1 de Praya",
+   "done": false
+  },
+  {
+   "id": "br0_1",
+   "group": "Marcas",
+   "text": "Take 2 de Praya",
+   "done": false
+  },
+  {
+   "id": "br0_2",
+   "group": "Marcas",
+   "text": "Take 3 de Praya",
+   "done": false
+  },
+  {
+   "id": "br0_3",
+   "group": "Marcas",
+   "text": "Take 4 de Praya",
+   "done": false
+  },
+  {
+   "id": "br0_4",
+   "group": "Marcas",
+   "text": "Take 5 de Praya",
+   "done": false
+  },
+  {
+   "id": "br1_0",
+   "group": "Marcas",
+   "text": "Take 1 de CBskin",
+   "done": false
+  },
+  {
+   "id": "br1_1",
+   "group": "Marcas",
+   "text": "Take 2 de CBskin",
+   "done": false
+  },
+  {
+   "id": "br1_2",
+   "group": "Marcas",
+   "text": "Take 3 de CBskin",
+   "done": false
+  },
+  {
+   "id": "br2_0",
+   "group": "Marcas",
+   "text": "Take 1 de Ramazzotti",
+   "done": false
+  },
+  {
+   "id": "br2_1",
+   "group": "Marcas",
+   "text": "Take 2 de Ramazzotti",
+   "done": false
+  },
+  {
+   "id": "br2_2",
+   "group": "Marcas",
+   "text": "Take 3 de Ramazzotti",
+   "done": false
+  },
+  {
+   "id": "br3_0",
+   "group": "Marcas",
+   "text": "Take 1 de Absolut",
+   "done": false
+  },
+  {
+   "id": "br3_1",
+   "group": "Marcas",
+   "text": "Take 2 de Absolut",
+   "done": false
+  },
+  {
+   "id": "br3_2",
+   "group": "Marcas",
+   "text": "Take 3 de Absolut",
+   "done": false
+  },
+  {
+   "id": "br4_0",
+   "group": "Marcas",
+   "text": "Take 1 de Beefeater",
+   "done": false
+  },
+  {
+   "id": "br4_1",
+   "group": "Marcas",
+   "text": "Take 2 de Beefeater",
+   "done": false
+  },
+  {
+   "id": "br4_2",
+   "group": "Marcas",
+   "text": "Take 3 de Beefeater",
+   "done": false
+  },
+  {
+   "id": "br5_0",
+   "group": "Marcas",
+   "text": "Take 1 de Jim Beam",
+   "done": false
+  },
+  {
+   "id": "br5_1",
+   "group": "Marcas",
+   "text": "Take 2 de Jim Beam",
+   "done": false
+  },
+  {
+   "id": "br5_2",
+   "group": "Marcas",
+   "text": "Take 3 de Jim Beam",
+   "done": false
+  },
+  {
+   "id": "br6_0",
+   "group": "Marcas",
+   "text": "Take 1 de Red Bull",
+   "done": false
+  },
+  {
+   "id": "br6_1",
+   "group": "Marcas",
+   "text": "Take 2 de Red Bull",
+   "done": false
+  },
+  {
+   "id": "br6_2",
+   "group": "Marcas",
+   "text": "Take 3 de Red Bull",
+   "done": false
+  },
+  {
+   "id": "at0_0",
+   "group": "Ativações",
+   "text": "Take 1 de Espaço Encontrinho",
+   "done": false
+  },
+  {
+   "id": "at0_1",
+   "group": "Ativações",
+   "text": "Take 2 de Espaço Encontrinho",
+   "done": false
+  },
+  {
+   "id": "at0_2",
+   "group": "Ativações",
+   "text": "Take 3 de Espaço Encontrinho",
+   "done": false
+  },
+  {
+   "id": "at0_3",
+   "group": "Ativações",
+   "text": "Take 4 de Espaço Encontrinho",
+   "done": false
+  },
+  {
+   "id": "at1_0",
+   "group": "Ativações",
+   "text": "Take 1 de Pintura corporal",
+   "done": false
+  },
+  {
+   "id": "at1_1",
+   "group": "Ativações",
+   "text": "Take 2 de Pintura corporal",
+   "done": false
+  },
+  {
+   "id": "at2_0",
+   "group": "Ativações",
+   "text": "Take 1 de Ativação da Instax",
+   "done": false
+  },
+  {
+   "id": "at2_1",
+   "group": "Ativações",
+   "text": "Take 2 de Ativação da Instax",
+   "done": false
+  },
+  {
+   "id": "at3_0",
+   "group": "Ativações",
+   "text": "Take 1 de Banner interativo",
+   "done": false
+  },
+  {
+   "id": "at3_1",
+   "group": "Ativações",
+   "text": "Take 2 de Banner interativo",
+   "done": false
+  },
+  {
+   "id": "ms0_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Chegada do público na portaria",
+   "done": false
+  },
+  {
+   "id": "ms0_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Chegada do público na portaria",
+   "done": false
+  },
+  {
+   "id": "ms0_2",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 3 de Chegada do público na portaria",
+   "done": false
+  },
+  {
+   "id": "ms1_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Público saindo para a praia",
+   "done": false
+  },
+  {
+   "id": "ms1_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Público saindo para a praia",
+   "done": false
+  },
+  {
+   "id": "ms2_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Casais se beijando na virada",
+   "done": false
+  },
+  {
+   "id": "ms2_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Casais se beijando na virada",
+   "done": false
+  },
+  {
+   "id": "ms3_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Amigos se abraçando na virada",
+   "done": false
+  },
+  {
+   "id": "ms3_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Amigos se abraçando na virada",
+   "done": false
+  },
+  {
+   "id": "ms4_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Pulando as sete ondas",
+   "done": false
+  },
+  {
+   "id": "ms4_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Pulando as sete ondas",
+   "done": false
+  },
+  {
+   "id": "ms4_2",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 3 de Pulando as sete ondas",
+   "done": false
+  },
+  {
+   "id": "ms5_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Correndo pro mar",
+   "done": false
+  },
+  {
+   "id": "ms5_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Correndo pro mar",
+   "done": false
+  },
+  {
+   "id": "ms6_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Nascer do sol",
+   "done": false
+  },
+  {
+   "id": "ms6_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Nascer do sol",
+   "done": false
+  },
+  {
+   "id": "ms7_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Panorâmica da pista e do palco",
+   "done": false
+  },
+  {
+   "id": "ms7_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Panorâmica da pista e do palco",
+   "done": false
+  },
+  {
+   "id": "ms8_0",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 1 de Paisagem da Barra da Lagoa",
+   "done": false
+  },
+  {
+   "id": "ms8_1",
+   "group": "O que o briefing pede e não estava na lista",
+   "text": "Take 2 de Paisagem da Barra da Lagoa",
+   "done": false
+  },
+  {
+   "id": "a_25A2",
+   "group": "Chegada e detalhes",
+   "text": "a_25A2",
+   "done": false
+  },
+  {
+   "id": "a_25A3",
+   "group": "Chegada e detalhes",
+   "text": "a_25A3",
+   "done": false
+  },
+  {
+   "id": "a_25A4",
+   "group": "Chegada e detalhes",
+   "text": "a_25A4",
+   "done": false
+  },
+  {
+   "id": "a_25A5",
+   "group": "Chegada e detalhes",
+   "text": "a_25A5",
+   "done": false
+  },
+  {
+   "id": "a_25A6",
+   "group": "Chegada e detalhes",
+   "text": "a_25A6",
+   "done": false
+  },
+  {
+   "id": "a_25A7",
+   "group": "Chegada e detalhes",
+   "text": "a_25A7",
+   "done": false
+  },
+  {
+   "id": "a_25A8",
+   "group": "Chegada e detalhes",
+   "text": "a_25A8",
+   "done": false
+  },
+  {
+   "id": "a_25A9",
+   "group": "Chegada e detalhes",
+   "text": "a_25A9",
+   "done": false
+  },
+  {
+   "id": "a_25A10",
+   "group": "Chegada e detalhes",
+   "text": "a_25A10",
+   "done": false
+  },
+  {
+   "id": "a_25A11",
+   "group": "Chegada e detalhes",
+   "text": "a_25A11",
+   "done": false
+  },
+  {
+   "id": "a_25A12",
+   "group": "Chegada e detalhes",
+   "text": "a_25A12",
+   "done": false
+  },
+  {
+   "id": "a_25A15",
+   "group": "Bar e produtos",
+   "text": "a_25A15",
+   "done": false
+  },
+  {
+   "id": "a_25A16",
+   "group": "Bar e produtos",
+   "text": "a_25A16",
+   "done": false
+  },
+  {
+   "id": "a_25A18",
+   "group": "Bar e produtos",
+   "text": "a_25A18",
+   "done": false
+  },
+  {
+   "id": "a_25A21",
+   "group": "Bar e produtos",
+   "text": "a_25A21",
+   "done": false
+  },
+  {
+   "id": "a_25A46",
+   "group": "Bar e produtos",
+   "text": "a_25A46",
+   "done": false
+  },
+  {
+   "id": "a_25A17",
+   "group": "Pessoas com produto",
+   "text": "a_25A17",
+   "done": false
+  },
+  {
+   "id": "a_25A19",
+   "group": "Pessoas com produto",
+   "text": "a_25A19",
+   "done": false
+  },
+  {
+   "id": "a_25A24",
+   "group": "Pessoas com produto",
+   "text": "a_25A24",
+   "done": false
+  },
+  {
+   "id": "a_25A35",
+   "group": "Pessoas com produto",
+   "text": "a_25A35",
+   "done": false
+  },
+  {
+   "id": "a_25A37",
+   "group": "Pessoas com produto",
+   "text": "a_25A37",
+   "done": false
+  },
+  {
+   "id": "a_25A43",
+   "group": "Pessoas com produto",
+   "text": "a_25A43",
+   "done": false
+  },
+  {
+   "id": "a_25A45",
+   "group": "Pessoas com produto",
+   "text": "a_25A45",
+   "done": false
+  },
+  {
+   "id": "a_25A51",
+   "group": "Pessoas com produto",
+   "text": "a_25A51",
+   "done": false
+  },
+  {
+   "id": "a_25A53",
+   "group": "Pessoas com produto",
+   "text": "a_25A53",
+   "done": false
+  },
+  {
+   "id": "a_25A59",
+   "group": "Pessoas com produto",
+   "text": "a_25A59",
+   "done": false
+  },
+  {
+   "id": "a_25A62",
+   "group": "Pessoas com produto",
+   "text": "a_25A62",
+   "done": false
+  },
+  {
+   "id": "a_24A1",
+   "group": "Locação e aéreas",
+   "text": "a_24A1",
+   "done": false
+  },
+  {
+   "id": "a_24A12",
+   "group": "Locação e aéreas",
+   "text": "a_24A12",
+   "done": false
+  },
+  {
+   "id": "a_24A47",
+   "group": "Locação e aéreas",
+   "text": "a_24A47",
+   "done": false
+  },
+  {
+   "id": "a_25A14",
+   "group": "Palco e DJ",
+   "text": "a_25A14",
+   "done": false
+  },
+  {
+   "id": "a_25A42",
+   "group": "Palco e DJ",
+   "text": "a_25A42",
+   "done": false
+  },
+  {
+   "id": "a_25A47",
+   "group": "Palco e DJ",
+   "text": "a_25A47",
+   "done": false
+  },
+  {
+   "id": "a_25A52",
+   "group": "Palco e DJ",
+   "text": "a_25A52",
+   "done": false
+  },
+  {
+   "id": "a_25A55",
+   "group": "Palco e DJ",
+   "text": "a_25A55",
+   "done": false
+  },
+  {
+   "id": "a_25A56",
+   "group": "Palco e DJ",
+   "text": "a_25A56",
+   "done": false
+  },
+  {
+   "id": "a_25A28",
+   "group": "Fogos da virada",
+   "text": "a_25A28",
+   "done": false
+  },
+  {
+   "id": "a_25A29",
+   "group": "Fogos da virada",
+   "text": "a_25A29",
+   "done": false
+  },
+  {
+   "id": "a_25A30",
+   "group": "Fogos da virada",
+   "text": "a_25A30",
+   "done": false
+  },
+  {
+   "id": "a_25A32",
+   "group": "Fogos da virada",
+   "text": "a_25A32",
+   "done": false
+  },
+  {
+   "id": "a_25A39",
+   "group": "Fogos da virada",
+   "text": "a_25A39",
+   "done": false
+  },
+  {
+   "id": "a_25A40",
+   "group": "Fogos da virada",
+   "text": "a_25A40",
+   "done": false
+  },
+  {
+   "id": "a_25A54",
+   "group": "Fogos da virada",
+   "text": "a_25A54",
+   "done": false
+  },
+  {
+   "id": "a_25A13",
+   "group": "Pessoas na festa",
+   "text": "a_25A13",
+   "done": false
+  },
+  {
+   "id": "a_25A20",
+   "group": "Pessoas na festa",
+   "text": "a_25A20",
+   "done": false
+  },
+  {
+   "id": "a_25A22",
+   "group": "Pessoas na festa",
+   "text": "a_25A22",
+   "done": false
+  },
+  {
+   "id": "a_25A23",
+   "group": "Pessoas na festa",
+   "text": "a_25A23",
+   "done": false
+  },
+  {
+   "id": "a_25A25",
+   "group": "Pessoas na festa",
+   "text": "a_25A25",
+   "done": false
+  },
+  {
+   "id": "a_25A26",
+   "group": "Pessoas na festa",
+   "text": "a_25A26",
+   "done": false
+  },
+  {
+   "id": "a_25A27",
+   "group": "Pessoas na festa",
+   "text": "a_25A27",
+   "done": false
+  },
+  {
+   "id": "a_25A31",
+   "group": "Pessoas na festa",
+   "text": "a_25A31",
+   "done": false
+  },
+  {
+   "id": "a_25A33",
+   "group": "Pessoas na festa",
+   "text": "a_25A33",
+   "done": false
+  },
+  {
+   "id": "a_25A34",
+   "group": "Pessoas na festa",
+   "text": "a_25A34",
+   "done": false
+  },
+  {
+   "id": "a_25A36",
+   "group": "Pessoas na festa",
+   "text": "a_25A36",
+   "done": false
+  },
+  {
+   "id": "a_25A38",
+   "group": "Pessoas na festa",
+   "text": "a_25A38",
+   "done": false
+  },
+  {
+   "id": "a_25A41",
+   "group": "Pessoas na festa",
+   "text": "a_25A41",
+   "done": false
+  },
+  {
+   "id": "a_25A44",
+   "group": "Pessoas na festa",
+   "text": "a_25A44",
+   "done": false
+  },
+  {
+   "id": "a_25A49",
+   "group": "Pessoas na festa",
+   "text": "a_25A49",
+   "done": false
+  },
+  {
+   "id": "a_25A50",
+   "group": "Pessoas na festa",
+   "text": "a_25A50",
+   "done": false
+  },
+  {
+   "id": "a_25A57",
+   "group": "Pessoas na festa",
+   "text": "a_25A57",
+   "done": false
+  },
+  {
+   "id": "a_25A58",
+   "group": "Pessoas na festa",
+   "text": "a_25A58",
+   "done": false
+  },
+  {
+   "id": "a_25A60",
+   "group": "Pessoas na festa",
+   "text": "a_25A60",
+   "done": false
+  },
+  {
+   "id": "a_25A61",
+   "group": "Pessoas na festa",
+   "text": "a_25A61",
+   "done": false
+  },
+  {
+   "id": "a_24S29",
+   "group": "Pessoas na festa",
+   "text": "a_24S29",
+   "done": false
+  },
+  {
+   "id": "a_24J4",
+   "group": "Pessoas na festa",
+   "text": "a_24J4",
+   "done": false
+  },
+  {
+   "id": "a_25J14",
+   "group": "Pessoas na festa",
+   "text": "a_25J14",
+   "done": false
+  },
+  {
+   "id": "h_24A1",
+   "group": "Locação e aéreas",
+   "text": "h_24A1",
+   "done": false
+  },
+  {
+   "id": "h_24A12",
+   "group": "Locação e aéreas",
+   "text": "h_24A12",
+   "done": false
+  },
+  {
+   "id": "h_24A47",
+   "group": "Locação e aéreas",
+   "text": "h_24A47",
+   "done": false
+  },
+  {
+   "id": "h_24A17",
+   "group": "Palco e DJ",
+   "text": "h_24A17",
+   "done": false
+  },
+  {
+   "id": "h_24A18",
+   "group": "Palco e DJ",
+   "text": "h_24A18",
+   "done": false
+  },
+  {
+   "id": "h_24A22",
+   "group": "Palco e DJ",
+   "text": "h_24A22",
+   "done": false
+  },
+  {
+   "id": "h_24A30",
+   "group": "Palco e DJ",
+   "text": "h_24A30",
+   "done": false
+  },
+  {
+   "id": "h_24A33",
+   "group": "Palco e DJ",
+   "text": "h_24A33",
+   "done": false
+  },
+  {
+   "id": "h_23A12",
+   "group": "Palco e DJ",
+   "text": "h_23A12",
+   "done": false
+  },
+  {
+   "id": "h_24A2",
+   "group": "Fogos da virada",
+   "text": "h_24A2",
+   "done": false
+  },
+  {
+   "id": "h_24A6",
+   "group": "Fogos da virada",
+   "text": "h_24A6",
+   "done": false
+  },
+  {
+   "id": "h_24A7",
+   "group": "Fogos da virada",
+   "text": "h_24A7",
+   "done": false
+  },
+  {
+   "id": "h_24A19",
+   "group": "Fogos da virada",
+   "text": "h_24A19",
+   "done": false
+  },
+  {
+   "id": "h_24A34",
+   "group": "Fogos da virada",
+   "text": "h_24A34",
+   "done": false
+  },
+  {
+   "id": "h_23A10",
+   "group": "Fogos da virada",
+   "text": "h_23A10",
+   "done": false
+  },
+  {
+   "id": "h_23A15",
+   "group": "Fogos da virada",
+   "text": "h_23A15",
+   "done": false
+  },
+  {
+   "id": "h_24A3",
+   "group": "Pessoas na festa",
+   "text": "h_24A3",
+   "done": false
+  },
+  {
+   "id": "h_24A4",
+   "group": "Pessoas na festa",
+   "text": "h_24A4",
+   "done": false
+  },
+  {
+   "id": "h_24A8",
+   "group": "Pessoas na festa",
+   "text": "h_24A8",
+   "done": false
+  },
+  {
+   "id": "h_24A10",
+   "group": "Pessoas na festa",
+   "text": "h_24A10",
+   "done": false
+  },
+  {
+   "id": "h_24A11",
+   "group": "Pessoas na festa",
+   "text": "h_24A11",
+   "done": false
+  },
+  {
+   "id": "h_24A13",
+   "group": "Pessoas na festa",
+   "text": "h_24A13",
+   "done": false
+  },
+  {
+   "id": "h_24A21",
+   "group": "Pessoas na festa",
+   "text": "h_24A21",
+   "done": false
+  },
+  {
+   "id": "h_24A24",
+   "group": "Pessoas na festa",
+   "text": "h_24A24",
+   "done": false
+  },
+  {
+   "id": "h_24A25",
+   "group": "Pessoas na festa",
+   "text": "h_24A25",
+   "done": false
+  },
+  {
+   "id": "h_24A26",
+   "group": "Pessoas na festa",
+   "text": "h_24A26",
+   "done": false
+  },
+  {
+   "id": "h_24A28",
+   "group": "Pessoas na festa",
+   "text": "h_24A28",
+   "done": false
+  },
+  {
+   "id": "h_24A32",
+   "group": "Pessoas na festa",
+   "text": "h_24A32",
+   "done": false
+  },
+  {
+   "id": "h_24A36",
+   "group": "Pessoas na festa",
+   "text": "h_24A36",
+   "done": false
+  },
+  {
+   "id": "h_24A37",
+   "group": "Pessoas na festa",
+   "text": "h_24A37",
+   "done": false
+  },
+  {
+   "id": "h_24A39",
+   "group": "Pessoas na festa",
+   "text": "h_24A39",
+   "done": false
+  },
+  {
+   "id": "h_24A44",
+   "group": "Pessoas na festa",
+   "text": "h_24A44",
+   "done": false
+  },
+  {
+   "id": "h_24A45",
+   "group": "Pessoas na festa",
+   "text": "h_24A45",
+   "done": false
+  },
+  {
+   "id": "h_23A5",
+   "group": "Pessoas na festa",
+   "text": "h_23A5",
+   "done": false
+  },
+  {
+   "id": "h_23A6",
+   "group": "Pessoas na festa",
+   "text": "h_23A6",
+   "done": false
+  },
+  {
+   "id": "h_23A8",
+   "group": "Pessoas na festa",
+   "text": "h_23A8",
+   "done": false
+  },
+  {
+   "id": "h_23A9",
+   "group": "Pessoas na festa",
+   "text": "h_23A9",
+   "done": false
+  },
+  {
+   "id": "h_23A14",
+   "group": "Pessoas na festa",
+   "text": "h_23A14",
+   "done": false
+  },
+  {
+   "id": "h_23A17",
+   "group": "Pessoas na festa",
+   "text": "h_23A17",
+   "done": false
+  },
+  {
+   "id": "pP0_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP0_0_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP0_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP0_1_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP0_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP0_2_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP0_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP0_3_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP1_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP1_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP1_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP1_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP2_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP2_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP2_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP2_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP3_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP3_0_1",
+   "group": "Produto",
+   "text": "Take 2 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP3_0_2",
+   "group": "Produto",
+   "text": "Take 3 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP3_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP3_1_1",
+   "group": "Produto",
+   "text": "Take 2 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP3_1_2",
+   "group": "Produto",
+   "text": "Take 3 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP3_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP3_2_1",
+   "group": "Produto",
+   "text": "Take 2 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP3_2_2",
+   "group": "Produto",
+   "text": "Take 3 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP3_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP3_3_1",
+   "group": "Produto",
+   "text": "Take 2 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP3_3_2",
+   "group": "Produto",
+   "text": "Take 3 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP4_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP4_0_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP4_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP4_1_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP4_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP4_2_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP4_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP4_3_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP5_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP5_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP5_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP5_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP6_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP6_0_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP6_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP6_1_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP6_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP6_2_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP6_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP6_3_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP7_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP7_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP7_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP7_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP8_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP8_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP8_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP8_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP9_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP9_0_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP9_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP9_1_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP9_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP9_2_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP9_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP9_3_1",
+   "group": "Produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP10_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP10_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP10_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP10_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pP11_0_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pP11_1_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pP11_2_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pP11_3_0",
+   "group": "Produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF0_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF0_0_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF0_0_2",
+   "group": "Pessoas com produto",
+   "text": "Take 3 de 3, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF0_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF0_1_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF0_1_2",
+   "group": "Pessoas com produto",
+   "text": "Take 3 de 3, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF0_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF0_2_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF0_2_2",
+   "group": "Pessoas com produto",
+   "text": "Take 3 de 3, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF0_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF0_3_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF0_3_2",
+   "group": "Pessoas com produto",
+   "text": "Take 3 de 3, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF1_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF1_0_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF1_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF1_1_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF1_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF1_2_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF1_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF1_3_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF2_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF2_0_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF2_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF2_1_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF2_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF2_2_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF2_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF2_3_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF3_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF3_0_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF3_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF3_1_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF3_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF3_2_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF3_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF3_3_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF4_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF4_0_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF4_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF4_1_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF4_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF4_2_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF4_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF4_3_1",
+   "group": "Pessoas com produto",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF5_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF5_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF5_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF5_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF6_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF6_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF6_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF6_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF7_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF7_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF7_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF7_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pPF8_0_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pPF8_1_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pPF8_2_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pPF8_3_0",
+   "group": "Pessoas com produto",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF0_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 4, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF0_0_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 4, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF0_0_2",
+   "group": "Pessoas na festa",
+   "text": "Take 3 de 4, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF0_0_3",
+   "group": "Pessoas na festa",
+   "text": "Take 4 de 4, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF0_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 4, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF0_1_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 4, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF0_1_2",
+   "group": "Pessoas na festa",
+   "text": "Take 3 de 4, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF0_1_3",
+   "group": "Pessoas na festa",
+   "text": "Take 4 de 4, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF0_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 4, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF0_2_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 4, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF0_2_2",
+   "group": "Pessoas na festa",
+   "text": "Take 3 de 4, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF0_2_3",
+   "group": "Pessoas na festa",
+   "text": "Take 4 de 4, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF0_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 4, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF0_3_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 4, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF0_3_2",
+   "group": "Pessoas na festa",
+   "text": "Take 3 de 4, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF0_3_3",
+   "group": "Pessoas na festa",
+   "text": "Take 4 de 4, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF1_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF1_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF1_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF1_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF2_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF2_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF2_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF2_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF3_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF3_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF3_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF3_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF4_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF4_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF4_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF4_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF5_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF5_0_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF5_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF5_1_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF5_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF5_2_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF5_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF5_3_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF6_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF6_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF6_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF6_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF7_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF7_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF7_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF7_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF8_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF8_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF8_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF8_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF9_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF9_0_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF9_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF9_1_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF9_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF9_2_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF9_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF9_3_1",
+   "group": "Pessoas na festa",
+   "text": "Take 2 de 2, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF10_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF10_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF10_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF10_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF11_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF11_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF11_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF11_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF12_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF12_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF12_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF12_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF13_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF13_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF13_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF13_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF14_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF14_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF14_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF14_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "pF15_0_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 1",
+   "done": false
+  },
+  {
+   "id": "pF15_1_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 2",
+   "done": false
+  },
+  {
+   "id": "pF15_2_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 3",
+   "done": false
+  },
+  {
+   "id": "pF15_3_0",
+   "group": "Pessoas na festa",
+   "text": "Take 1 de 1, pílula 4",
+   "done": false
+  },
+  {
+   "id": "sp0",
+   "group": "Nomes dos patrocinadores das pílulas",
+   "text": "",
+   "done": false,
+   "editable": true
+  },
+  {
+   "id": "sp1",
+   "group": "Nomes dos patrocinadores das pílulas",
+   "text": "",
+   "done": false,
+   "editable": true
+  },
+  {
+   "id": "sp2",
+   "group": "Nomes dos patrocinadores das pílulas",
+   "text": "",
+   "done": false,
+   "editable": true
+  },
+  {
+   "id": "sp3",
+   "group": "Nomes dos patrocinadores das pílulas",
+   "text": "",
+   "done": false,
+   "editable": true
+  }
+ ]
+}
