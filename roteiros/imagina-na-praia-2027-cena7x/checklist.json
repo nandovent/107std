@@ -11,6 +11,7 @@
   "Palco e DJ",
   "Fogos da virada",
   "Pessoas na festa",
+  "Efeitos, colagem e transições",
   "Produtos da marca Imagina",
   "Produto"
  ],
@@ -1057,6 +1058,150 @@
    "id": "h_23A17",
    "group": "Pessoas na festa",
    "text": "h_23A17",
+   "done": false
+  },
+  {
+   "id": "ed0_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Letreiro e logo do evento, limpos",
+   "done": false
+  },
+  {
+   "id": "ed0_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Letreiro e logo do evento, limpos",
+   "done": false
+  },
+  {
+   "id": "ed1_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Placas e painéis dos patrocinadores, de frente",
+   "done": false
+  },
+  {
+   "id": "ed1_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Placas e painéis dos patrocinadores, de frente",
+   "done": false
+  },
+  {
+   "id": "ed1_2",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 3 de Placas e painéis dos patrocinadores, de frente",
+   "done": false
+  },
+  {
+   "id": "ed2_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Câmera atravessando o letreiro",
+   "done": false
+  },
+  {
+   "id": "ed3_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Pessoa sozinha em plano fixo",
+   "done": false
+  },
+  {
+   "id": "ed3_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Pessoa sozinha em plano fixo",
+   "done": false
+  },
+  {
+   "id": "ed4_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Produto sozinho girando",
+   "done": false
+  },
+  {
+   "id": "ed4_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Produto sozinho girando",
+   "done": false
+  },
+  {
+   "id": "ed5_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Pista em plano fixo e longo",
+   "done": false
+  },
+  {
+   "id": "ed5_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Pista em plano fixo e longo",
+   "done": false
+  },
+  {
+   "id": "ed6_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Gesto cobrindo a lente",
+   "done": false
+  },
+  {
+   "id": "ed6_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Gesto cobrindo a lente",
+   "done": false
+  },
+  {
+   "id": "ed6_2",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 3 de Gesto cobrindo a lente",
+   "done": false
+  },
+  {
+   "id": "ed6_3",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 4 de Gesto cobrindo a lente",
+   "done": false
+  },
+  {
+   "id": "ed7_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Chicote entre retratos",
+   "done": false
+  },
+  {
+   "id": "ed7_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Chicote entre retratos",
+   "done": false
+  },
+  {
+   "id": "ed7_2",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 3 de Chicote entre retratos",
+   "done": false
+  },
+  {
+   "id": "ed8_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Voo ou travelling pela pista",
+   "done": false
+  },
+  {
+   "id": "ed9_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Foco que chega",
+   "done": false
+  },
+  {
+   "id": "ed9_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Foco que chega",
+   "done": false
+  },
+  {
+   "id": "ed10_0",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 1 de Câmera deslizando com primeiro plano",
+   "done": false
+  },
+  {
+   "id": "ed10_1",
+   "group": "Efeitos, colagem e transições",
+   "text": "Take 2 de Câmera deslizando com primeiro plano",
    "done": false
   },
   {

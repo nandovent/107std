@@ -14,7 +14,8 @@
   "Palco e atrações",
   "PHE institucional (Baile e Campeche)",
   "Pílula Sol (40 s)",
-  "Pílula Ramazzotti (40 s)"
+  "Pílula Ramazzotti (40 s)",
+  "Planos para a edição"
  ],
  "items": [
   {
@@ -2031,6 +2032,156 @@
    "id": "g15-37-0",
    "group": "Pílula Ramazzotti (40 s)",
    "text": "Homem mexendo no cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-0-0",
+   "group": "Planos para a edição",
+   "text": "Letreiro e logo do evento, limpos, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-0-1",
+   "group": "Planos para a edição",
+   "text": "Letreiro e logo do evento, limpos, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-1-0",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-1-1",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-1-2",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 3",
+   "done": false
+  },
+  {
+   "id": "g16-2-0",
+   "group": "Planos para a edição",
+   "text": "Câmera atravessando o letreiro, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-3-0",
+   "group": "Planos para a edição",
+   "text": "Pessoa sozinha em plano fixo, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-3-1",
+   "group": "Planos para a edição",
+   "text": "Pessoa sozinha em plano fixo, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-4-0",
+   "group": "Planos para a edição",
+   "text": "Produto sozinho girando, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-4-1",
+   "group": "Planos para a edição",
+   "text": "Produto sozinho girando, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-5-0",
+   "group": "Planos para a edição",
+   "text": "Pista em plano fixo e longo, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-5-1",
+   "group": "Planos para a edição",
+   "text": "Pista em plano fixo e longo, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-6-0",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-6-1",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-6-2",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 3",
+   "done": false
+  },
+  {
+   "id": "g16-6-3",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 4",
+   "done": false
+  },
+  {
+   "id": "g16-7-0",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-7-1",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-7-2",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 3",
+   "done": false
+  },
+  {
+   "id": "g16-8-0",
+   "group": "Planos para a edição",
+   "text": "Voo ou travelling pela pista, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-9-0",
+   "group": "Planos para a edição",
+   "text": "Foco que chega, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-9-1",
+   "group": "Planos para a edição",
+   "text": "Foco que chega, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-10-0",
+   "group": "Planos para a edição",
+   "text": "Câmera deslizando com primeiro plano, take 1",
+   "done": false
+  },
+  {
+   "id": "g16-10-1",
+   "group": "Planos para a edição",
+   "text": "Câmera deslizando com primeiro plano, take 2",
+   "done": false
+  },
+  {
+   "id": "g16-11-0",
+   "group": "Planos para a edição",
+   "text": "Do dia para a noite, enquadramento fixo, take 1",
    "done": false
   }
  ]
