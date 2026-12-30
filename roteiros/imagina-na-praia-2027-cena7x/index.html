@@ -233,12 +233,18 @@ const SLUG=document.documentElement.dataset.slug,URL_='/api/checklist?slug='+SLU
 const boxes=[...document.querySelectorAll('input[type=checkbox][data-q]')];
 const names=[...document.querySelectorAll('input[id^="sp"][type=text]')];
 const st=document.getElementById('ck-status');const say=t=>{if(st)st.textContent=t};
-let applying=false,pending=0,queue=Promise.resolve();
+const SEL='.take,.row,.dj';
+const units=[...document.querySelectorAll(SEL)].filter(u=>!u.parentElement.closest(SEL)&&u.querySelector('input[type=checkbox][data-q]')).map(u=>{const bx=[...u.querySelectorAll('input[type=checkbox][data-q]')];return{el:u,bx,key:'na:'+bx[0].id}});
+let applying=false,pending=0,queue=Promise.resolve(),last=null;
 const call=async b=>{const r=await fetch(URL_,{method:b?'POST':'GET',cache:'no-store',headers:{'x-roteiro-senha':'107','content-type':'application/json'},body:b&&JSON.stringify(b)});if(!r.ok)throw new Error(r.status);return r.json()};
+units.forEach(u=>{const b=document.createElement('button');b.type='button';b.className='na-btn';b.textContent='Não feito';b.title='Esta cena não aconteceu no evento';b.setAttribute('aria-pressed','false');
+  (u.el.querySelector('.tk-b,.tk-body,.row-t')||u.el).appendChild(b);u.btn=b;
+  b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const on=!u.el.classList.contains('na');send({op:'toggle',id:u.key,done:on});if(last){const i=last.items.find(x=>x.id===u.key);if(i){i.done=on;apply(last)}}})});
 function apply(d){
-  const m=new Map(d.items.map(i=>[i.id,i]));applying=true;
+  last=d;const m=new Map(d.items.map(i=>[i.id,i]));applying=true;
   boxes.forEach(b=>{const i=m.get(b.id);if(i)b.checked=!!i.done});
   names.forEach(n=>{const i=m.get(n.id);if(i&&document.activeElement!==n&&n.value!==i.text){n.value=i.text;n.dispatchEvent(new Event('input',{bubbles:true}))}});
+  units.forEach(u=>{const on=!!(m.get(u.key)&&m.get(u.key).done);u.el.classList.toggle('na',on);u.bx.forEach(b=>{if(on)b.checked=true;b.disabled=on});u.btn.textContent=on?'Desfazer':'Não feito';u.btn.setAttribute('aria-pressed',on)});
   if(boxes[0])boxes[0].dispatchEvent(new Event('change',{bubbles:true}));applying=false;
 }
 function send(b){pending++;say('Salvando…');queue=queue.then(async()=>{try{const d=await call(b);pending--;if(!pending){apply(d);say('Salvo para toda a equipe')}}catch(e){pending--;say('Não salvou. Confira a internet.');try{apply(await call())}catch(_){}}})}
@@ -247,6 +253,34 @@ document.addEventListener('change',e=>{if(applying)return;const t=e.target;
   else if(t.matches&&t.matches('input[id^="sp"][type=text]'))send({op:'setText',id:t.id,text:t.value})});
 async function refresh(){if(pending||document.hidden)return;try{const d=await call();if(!pending){apply(d);say('Sincronizado')}}catch(e){say('Sem conexão com o checklist')}}
 refresh();setInterval(refresh,10000);document.addEventListener('visibilitychange',refresh);
+
+/* relatório */
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function rows(){return units.map(u=>{const na=u.el.classList.contains('na'),total=u.bx.length,done=na?0:u.bx.filter(b=>b.checked).length;
+  const nome=((u.el.querySelector('.tk-t,.row-n,.dj-n')||{}).textContent||'(sem nome)').trim();
+  const g=u.el.closest('.grp'),grupo=(((g&&g.querySelector('h3'))||(u.el.closest('section')||{querySelector:()=>null}).querySelector('h2')||{}).textContent||'').trim();
+  return{grupo,nome,total,done,s:na?'nao':done===total?'feita':done?'parcial':'pend'}})}
+function groupBy(a){const o=new Map();a.forEach(r=>{if(!o.has(r.grupo))o.set(r.grupo,[]);o.get(r.grupo).push(r)});return o}
+function summary(r){const c=k=>r.filter(x=>x.s===k).length,t=(k)=>r.filter(x=>x.s===k).reduce((a,x)=>a+x.done,0);
+  return{feitas:c('feita'),nao:c('nao'),pend:r.filter(x=>x.s==='pend'||x.s==='parcial').length,total:r.length,takes:r.reduce((a,x)=>a+x.done,0),takesTotal:r.reduce((a,x)=>a+x.total,0)}}
+const title=()=>((document.querySelector('.page-head h1')||document.querySelector('h1')||{}).textContent||document.title).replace(/\s+/g,' ').trim();
+function html(){const r=rows(),s=summary(r);
+  const sec=(t,k,cls)=>{const list=r.filter(x=>k.includes(x.s));let o=`<h3 class="${cls}">${t} <span>${list.length}</span></h3>`;if(!list.length)return o+'<p class="rel-vazio">Nenhuma.</p>';
+    groupBy(list).forEach((v,g)=>{o+=`<h4>${esc(g||'Geral')}</h4><ul>`+v.map(x=>`<li>${esc(x.nome)}${x.s==='parcial'?` <em>${x.done}/${x.total} takes</em>`:''}</li>`).join('')+'</ul>'});return o};
+  return `<div class="rel-sum"><div><b>${s.feitas}</b><small>cenas feitas</small></div><div><b>${s.nao}</b><small>não feitas</small></div><div><b>${s.pend}</b><small>pendentes</small></div><div><b>${s.takes}/${s.takesTotal}</b><small>takes gravados</small></div></div>`+sec('Feitas',['feita'],'ok')+sec('Não feitas (marcadas, não aconteceram no evento)',['nao'],'no')+sec('Pendentes (sem marcação ou incompletas)',['pend','parcial'],'pe')}
+function text(){const r=rows(),s=summary(r);let o=`RELATÓRIO DE CENAS · ${title()}\nGerado em ${new Date().toLocaleString('pt-BR')}\n\nCenas feitas: ${s.feitas} · Não feitas: ${s.nao} · Pendentes: ${s.pend} · Takes gravados: ${s.takes}/${s.takesTotal}\n`;
+  [['FEITAS',['feita']],['NÃO FEITAS (não aconteceram no evento)',['nao']],['PENDENTES',['pend','parcial']]].forEach(([t,k])=>{const list=r.filter(x=>k.includes(x.s));o+=`\n${t} (${list.length})\n`;groupBy(list).forEach((v,g)=>{o+=`\n${g||'Geral'}\n`+v.map(x=>`- ${x.nome}${x.s==='parcial'?` (${x.done}/${x.total} takes)`:''}`).join('\n')+'\n'})});return o}
+function csv(){const q=v=>'"'+String(v).replace(/"/g,'""')+'"',lab={feita:'Feita',nao:'Não feita',parcial:'Pendente (incompleta)',pend:'Pendente'};
+  return '\ufeff'+['Bloco,Cena,Situação,Takes gravados,Takes previstos'].concat(rows().map(x=>[q(x.grupo),q(x.nome),q(lab[x.s]),x.done,x.total].join(','))).join('\r\n')}
+let ov;function open(){if(!ov){ov=document.createElement('div');ov.id='rel';ov.className='rel';ov.hidden=true;ov.innerHTML='<div class="rel-card" role="dialog" aria-modal="true" aria-label="Relatório de cenas"><div class="rel-h"><div><span class="eyebrow">Relatório</span><h2></h2><small class="rel-d"></small></div><div class="rel-a"><button type="button" class="btn" data-a="copy">Copiar texto</button><button type="button" class="btn ghost" data-a="csv">Baixar planilha</button><button type="button" class="btn ghost" data-a="print">Imprimir ou PDF</button><button type="button" class="btn ghost" data-a="x">Fechar</button></div></div><div class="rel-b"></div></div>';document.body.appendChild(ov);
+  ov.addEventListener('click',e=>{const a=e.target.dataset&&e.target.dataset.a;if(e.target===ov||a==='x'){ov.hidden=true;document.body.classList.remove('rel-open')}
+   else if(a==='copy'){const t=text();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say('Relatório copiado'),()=>{const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();say('Relatório copiado')})}
+   else if(a==='csv'){const b=new Blob([csv()],{type:'text/csv;charset=utf-8'}),l=document.createElement('a');l.href=URL.createObjectURL(b);l.download='relatorio-cenas-'+SLUG+'.csv';document.body.appendChild(l);l.click();l.remove()}
+   else if(a==='print')window.print()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!ov.hidden){ov.hidden=true;document.body.classList.remove('rel-open')}})}
+  ov.querySelector('h2').textContent=title();ov.querySelector('.rel-d').textContent='Gerado em '+new Date().toLocaleString('pt-BR');ov.querySelector('.rel-b').innerHTML=html();ov.hidden=false;document.body.classList.add('rel-open')}
+const rb=document.createElement('button');rb.type='button';rb.className='btn rel-btn';rb.textContent='Relatório';rb.addEventListener('click',open);
+(document.querySelector('.ck-top')||document.body).appendChild(rb);
 })();
 </script>
 </body></html>

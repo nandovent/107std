@@ -118,6 +118,8 @@ export default async function handler(req,res){
         for(const g of t.groups||[])if(!d.groups.includes(g))d.groups.push(g);
         if(t.placeholders)d.placeholders={...(d.placeholders||{}),...t.placeholders};
         if(t.codes)d.codes=[...new Set([...t.codes,...(d.codes||[])])];
+        // roteiros com syncItems recebem também os itens novos da lista inicial (nunca apaga nem desmarca)
+        if(t.syncItems)for(const it of t.items||[])if(!d.items.some(x=>x.id===it.id))d.items.push(JSON.parse(JSON.stringify(it)));
         if(t.peopleGroup)d.peopleGroup=t.peopleGroup;
         if(t.multi)d.multi=t.multi;
         if(t.codes&&!d.assign)d.assign={};

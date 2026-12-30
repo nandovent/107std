@@ -13,7 +13,8 @@
   "Pessoas na festa",
   "Efeitos, colagem e transições",
   "Produtos da marca Imagina",
-  "Produto"
+  "Produto",
+  "Não feito"
  ],
  "items": [
   {
@@ -2223,6 +2224,1855 @@
    "group": "Pessoas na festa",
    "text": "Take 1 de 1, pílula 3",
    "done": false
+  },
+  {
+   "id": "na:dj0_0",
+   "group": "Não feito",
+   "text": "Mingal",
+   "done": false,
+   "boxes": [
+    "dj0_0",
+    "dj0_1"
+   ]
+  },
+  {
+   "id": "na:dj1_0",
+   "group": "Não feito",
+   "text": "Lorac",
+   "done": false,
+   "boxes": [
+    "dj1_0",
+    "dj1_1"
+   ]
+  },
+  {
+   "id": "na:dj2_0",
+   "group": "Não feito",
+   "text": "Romano (CO2)",
+   "done": false,
+   "boxes": [
+    "dj2_0",
+    "dj2_1"
+   ]
+  },
+  {
+   "id": "na:dj3_0",
+   "group": "Não feito",
+   "text": "Sena (CO2)",
+   "done": false,
+   "boxes": [
+    "dj3_0",
+    "dj3_1"
+   ]
+  },
+  {
+   "id": "na:dj4_0",
+   "group": "Não feito",
+   "text": "Vini (CO2)",
+   "done": false,
+   "boxes": [
+    "dj4_0",
+    "dj4_1"
+   ]
+  },
+  {
+   "id": "na:dj5_0",
+   "group": "Não feito",
+   "text": "Maurício (CO2)",
+   "done": false,
+   "boxes": [
+    "dj5_0",
+    "dj5_1"
+   ]
+  },
+  {
+   "id": "na:dj6_0",
+   "group": "Não feito",
+   "text": "Cenoura",
+   "done": false,
+   "boxes": [
+    "dj6_0",
+    "dj6_1"
+   ]
+  },
+  {
+   "id": "na:dj7_0",
+   "group": "Não feito",
+   "text": "Brinquinho",
+   "done": false,
+   "boxes": [
+    "dj7_0",
+    "dj7_1"
+   ]
+  },
+  {
+   "id": "na:br0_0",
+   "group": "Não feito",
+   "text": "Praya PRIORIDADE",
+   "done": false,
+   "boxes": [
+    "br0_0",
+    "br0_1",
+    "br0_2",
+    "br0_3",
+    "br0_4"
+   ]
+  },
+  {
+   "id": "na:br1_0",
+   "group": "Não feito",
+   "text": "CBskin",
+   "done": false,
+   "boxes": [
+    "br1_0",
+    "br1_1",
+    "br1_2"
+   ]
+  },
+  {
+   "id": "na:br2_0",
+   "group": "Não feito",
+   "text": "Ramazzotti",
+   "done": false,
+   "boxes": [
+    "br2_0",
+    "br2_1",
+    "br2_2"
+   ]
+  },
+  {
+   "id": "na:br3_0",
+   "group": "Não feito",
+   "text": "Absolut",
+   "done": false,
+   "boxes": [
+    "br3_0",
+    "br3_1",
+    "br3_2"
+   ]
+  },
+  {
+   "id": "na:br4_0",
+   "group": "Não feito",
+   "text": "Beefeater",
+   "done": false,
+   "boxes": [
+    "br4_0",
+    "br4_1",
+    "br4_2"
+   ]
+  },
+  {
+   "id": "na:br5_0",
+   "group": "Não feito",
+   "text": "Jim Beam",
+   "done": false,
+   "boxes": [
+    "br5_0",
+    "br5_1",
+    "br5_2"
+   ]
+  },
+  {
+   "id": "na:br6_0",
+   "group": "Não feito",
+   "text": "Red Bull",
+   "done": false,
+   "boxes": [
+    "br6_0",
+    "br6_1",
+    "br6_2"
+   ]
+  },
+  {
+   "id": "na:at0_0",
+   "group": "Não feito",
+   "text": "Espaço Encontrinho",
+   "done": false,
+   "boxes": [
+    "at0_0",
+    "at0_1",
+    "at0_2",
+    "at0_3"
+   ]
+  },
+  {
+   "id": "na:at1_0",
+   "group": "Não feito",
+   "text": "Pintura corporal",
+   "done": false,
+   "boxes": [
+    "at1_0",
+    "at1_1"
+   ]
+  },
+  {
+   "id": "na:at2_0",
+   "group": "Não feito",
+   "text": "Ativação da Instax",
+   "done": false,
+   "boxes": [
+    "at2_0",
+    "at2_1"
+   ]
+  },
+  {
+   "id": "na:at3_0",
+   "group": "Não feito",
+   "text": "Banner interativo",
+   "done": false,
+   "boxes": [
+    "at3_0",
+    "at3_1"
+   ]
+  },
+  {
+   "id": "na:ms0_0",
+   "group": "Não feito",
+   "text": "Chegada do público na portaria",
+   "done": false,
+   "boxes": [
+    "ms0_0",
+    "ms0_1",
+    "ms0_2"
+   ]
+  },
+  {
+   "id": "na:ms1_0",
+   "group": "Não feito",
+   "text": "Público saindo para a praia",
+   "done": false,
+   "boxes": [
+    "ms1_0",
+    "ms1_1"
+   ]
+  },
+  {
+   "id": "na:ms2_0",
+   "group": "Não feito",
+   "text": "Casais se beijando na virada",
+   "done": false,
+   "boxes": [
+    "ms2_0",
+    "ms2_1"
+   ]
+  },
+  {
+   "id": "na:ms3_0",
+   "group": "Não feito",
+   "text": "Amigos se abraçando na virada",
+   "done": false,
+   "boxes": [
+    "ms3_0",
+    "ms3_1"
+   ]
+  },
+  {
+   "id": "na:ms4_0",
+   "group": "Não feito",
+   "text": "Pulando as sete ondas",
+   "done": false,
+   "boxes": [
+    "ms4_0",
+    "ms4_1",
+    "ms4_2"
+   ]
+  },
+  {
+   "id": "na:ms5_0",
+   "group": "Não feito",
+   "text": "Correndo pro mar",
+   "done": false,
+   "boxes": [
+    "ms5_0",
+    "ms5_1"
+   ]
+  },
+  {
+   "id": "na:ms6_0",
+   "group": "Não feito",
+   "text": "Nascer do sol",
+   "done": false,
+   "boxes": [
+    "ms6_0",
+    "ms6_1"
+   ]
+  },
+  {
+   "id": "na:ms7_0",
+   "group": "Não feito",
+   "text": "Panorâmica da pista e do palco",
+   "done": false,
+   "boxes": [
+    "ms7_0",
+    "ms7_1"
+   ]
+  },
+  {
+   "id": "na:ms8_0",
+   "group": "Não feito",
+   "text": "Paisagem da Barra da Lagoa",
+   "done": false,
+   "boxes": [
+    "ms8_0",
+    "ms8_1"
+   ]
+  },
+  {
+   "id": "na:a_25A2",
+   "group": "Não feito",
+   "text": "Pulseiras penduradas (detalhe)",
+   "done": false,
+   "boxes": [
+    "a_25A2"
+   ]
+  },
+  {
+   "id": "na:a_25A3",
+   "group": "Não feito",
+   "text": "Pulseira sendo colocada no pulso",
+   "done": false,
+   "boxes": [
+    "a_25A3"
+   ]
+  },
+  {
+   "id": "na:a_25A4",
+   "group": "Não feito",
+   "text": "Pulseira em close, mãos",
+   "done": false,
+   "boxes": [
+    "a_25A4"
+   ]
+  },
+  {
+   "id": "na:a_25A5",
+   "group": "Não feito",
+   "text": "Copo do evento com pulseira",
+   "done": false,
+   "boxes": [
+    "a_25A5"
+   ]
+  },
+  {
+   "id": "na:a_25A6",
+   "group": "Não feito",
+   "text": "Portal de entrada, plano aberto à noite",
+   "done": false,
+   "boxes": [
+    "a_25A6"
+   ]
+  },
+  {
+   "id": "na:a_25A7",
+   "group": "Não feito",
+   "text": "Body paint sendo pintado (close)",
+   "done": false,
+   "boxes": [
+    "a_25A7"
+   ]
+  },
+  {
+   "id": "na:a_25A8",
+   "group": "Não feito",
+   "text": "Copo Réveillon em close",
+   "done": false,
+   "boxes": [
+    "a_25A8"
+   ]
+  },
+  {
+   "id": "na:a_25A9",
+   "group": "Não feito",
+   "text": "Ativação de marca no stand",
+   "done": false,
+   "boxes": [
+    "a_25A9"
+   ]
+  },
+  {
+   "id": "na:a_25A10",
+   "group": "Não feito",
+   "text": "Detalhe de luz neon na ativação",
+   "done": false,
+   "boxes": [
+    "a_25A10"
+   ]
+  },
+  {
+   "id": "na:a_25A11",
+   "group": "Não feito",
+   "text": "Impressora de foto instantânea",
+   "done": false,
+   "boxes": [
+    "a_25A11"
+   ]
+  },
+  {
+   "id": "na:a_25A12",
+   "group": "Não feito",
+   "text": "Celular mostrando a foto da ativação",
+   "done": false,
+   "boxes": [
+    "a_25A12"
+   ]
+  },
+  {
+   "id": "na:a_25A15",
+   "group": "Não feito",
+   "text": "Garrafa no bar, luz baixa",
+   "done": false,
+   "boxes": [
+    "a_25A15"
+   ]
+  },
+  {
+   "id": "na:a_25A16",
+   "group": "Não feito",
+   "text": "Drink sendo preparado no copo",
+   "done": false,
+   "boxes": [
+    "a_25A16"
+   ]
+  },
+  {
+   "id": "na:a_25A18",
+   "group": "Não feito",
+   "text": "Garrafa no balde de gelo",
+   "done": false,
+   "boxes": [
+    "a_25A18"
+   ]
+  },
+  {
+   "id": "na:a_25A21",
+   "group": "Não feito",
+   "text": "Lata em close na mão",
+   "done": false,
+   "boxes": [
+    "a_25A21"
+   ]
+  },
+  {
+   "id": "na:a_25A46",
+   "group": "Não feito",
+   "text": "Garrafa em close, mão entrando no quadro",
+   "done": false,
+   "boxes": [
+    "a_25A46"
+   ]
+  },
+  {
+   "id": "na:a_25A17",
+   "group": "Não feito",
+   "text": "Duas amigas com latas erguidas",
+   "done": false,
+   "boxes": [
+    "a_25A17"
+   ]
+  },
+  {
+   "id": "na:a_25A19",
+   "group": "Não feito",
+   "text": "Mulher rindo com copo e lata",
+   "done": false,
+   "boxes": [
+    "a_25A19"
+   ]
+  },
+  {
+   "id": "na:a_25A24",
+   "group": "Não feito",
+   "text": "Servindo destilado no copo",
+   "done": false,
+   "boxes": [
+    "a_25A24"
+   ]
+  },
+  {
+   "id": "na:a_25A35",
+   "group": "Não feito",
+   "text": "Brinde de taças",
+   "done": false,
+   "boxes": [
+    "a_25A35"
+   ]
+  },
+  {
+   "id": "na:a_25A37",
+   "group": "Não feito",
+   "text": "Servindo espumante na taça",
+   "done": false,
+   "boxes": [
+    "a_25A37"
+   ]
+  },
+  {
+   "id": "na:a_25A43",
+   "group": "Não feito",
+   "text": "Mulher sorrindo com taça",
+   "done": false,
+   "boxes": [
+    "a_25A43"
+   ]
+  },
+  {
+   "id": "na:a_25A45",
+   "group": "Não feito",
+   "text": "Garrafa colada no rosto, sorrindo",
+   "done": false,
+   "boxes": [
+    "a_25A45"
+   ]
+  },
+  {
+   "id": "na:a_25A51",
+   "group": "Não feito",
+   "text": "Amigas abraçadas com lata",
+   "done": false,
+   "boxes": [
+    "a_25A51"
+   ]
+  },
+  {
+   "id": "na:a_25A53",
+   "group": "Não feito",
+   "text": "Mulher dançando com copo",
+   "done": false,
+   "boxes": [
+    "a_25A53"
+   ]
+  },
+  {
+   "id": "na:a_25A59",
+   "group": "Não feito",
+   "text": "Homem bebendo, copo no alto",
+   "done": false,
+   "boxes": [
+    "a_25A59"
+   ]
+  },
+  {
+   "id": "na:a_25A62",
+   "group": "Não feito",
+   "text": "Homem com lata olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "a_25A62"
+   ]
+  },
+  {
+   "id": "na:a_24A1",
+   "group": "Não feito",
+   "text": "Praia vista de cima, de dia",
+   "done": false,
+   "boxes": [
+    "a_24A1"
+   ]
+  },
+  {
+   "id": "na:a_24A12",
+   "group": "Não feito",
+   "text": "Festa à noite vista do drone",
+   "done": false,
+   "boxes": [
+    "a_24A12"
+   ]
+  },
+  {
+   "id": "na:a_24A47",
+   "group": "Não feito",
+   "text": "Multidão vista de cima",
+   "done": false,
+   "boxes": [
+    "a_24A47"
+   ]
+  },
+  {
+   "id": "na:a_25A14",
+   "group": "Não feito",
+   "text": "DJ em movimento, luz azul",
+   "done": false,
+   "boxes": [
+    "a_25A14"
+   ]
+  },
+  {
+   "id": "na:a_25A42",
+   "group": "Não feito",
+   "text": "DJ atrás do equipamento",
+   "done": false,
+   "boxes": [
+    "a_25A42"
+   ]
+  },
+  {
+   "id": "na:a_25A47",
+   "group": "Não feito",
+   "text": "DJ em close, luz laranja",
+   "done": false,
+   "boxes": [
+    "a_25A47"
+   ]
+  },
+  {
+   "id": "na:a_25A52",
+   "group": "Não feito",
+   "text": "DJ no telão",
+   "done": false,
+   "boxes": [
+    "a_25A52"
+   ]
+  },
+  {
+   "id": "na:a_25A55",
+   "group": "Não feito",
+   "text": "Pessoa na cabine do DJ",
+   "done": false,
+   "boxes": [
+    "a_25A55"
+   ]
+  },
+  {
+   "id": "na:a_25A56",
+   "group": "Não feito",
+   "text": "DJ com fumaça amarela",
+   "done": false,
+   "boxes": [
+    "a_25A56"
+   ]
+  },
+  {
+   "id": "na:a_25A28",
+   "group": "Não feito",
+   "text": "Fogos distantes",
+   "done": false,
+   "boxes": [
+    "a_25A28"
+   ]
+  },
+  {
+   "id": "na:a_25A29",
+   "group": "Não feito",
+   "text": "Fogos abrindo",
+   "done": false,
+   "boxes": [
+    "a_25A29"
+   ]
+  },
+  {
+   "id": "na:a_25A30",
+   "group": "Não feito",
+   "text": "Fogo branco grande",
+   "done": false,
+   "boxes": [
+    "a_25A30"
+   ]
+  },
+  {
+   "id": "na:a_25A32",
+   "group": "Não feito",
+   "text": "Fogos pequenos no horizonte",
+   "done": false,
+   "boxes": [
+    "a_25A32"
+   ]
+  },
+  {
+   "id": "na:a_25A39",
+   "group": "Não feito",
+   "text": "Fogos vermelhos",
+   "done": false,
+   "boxes": [
+    "a_25A39"
+   ]
+  },
+  {
+   "id": "na:a_25A40",
+   "group": "Não feito",
+   "text": "Fogos vermelhos, segundo ângulo",
+   "done": false,
+   "boxes": [
+    "a_25A40"
+   ]
+  },
+  {
+   "id": "na:a_25A54",
+   "group": "Não feito",
+   "text": "Faíscas no fim da queima",
+   "done": false,
+   "boxes": [
+    "a_25A54"
+   ]
+  },
+  {
+   "id": "na:a_25A13",
+   "group": "Não feito",
+   "text": "Grupo de branco posando",
+   "done": false,
+   "boxes": [
+    "a_25A13"
+   ]
+  },
+  {
+   "id": "na:a_25A20",
+   "group": "Não feito",
+   "text": "Garoto de branco, plano de baixo",
+   "done": false,
+   "boxes": [
+    "a_25A20"
+   ]
+  },
+  {
+   "id": "na:a_25A22",
+   "group": "Não feito",
+   "text": "Duas amigas dançando",
+   "done": false,
+   "boxes": [
+    "a_25A22"
+   ]
+  },
+  {
+   "id": "na:a_25A23",
+   "group": "Não feito",
+   "text": "Braço levantado no escuro",
+   "done": false,
+   "boxes": [
+    "a_25A23"
+   ]
+  },
+  {
+   "id": "na:a_25A25",
+   "group": "Não feito",
+   "text": "Mulher de tranças dançando",
+   "done": false,
+   "boxes": [
+    "a_25A25"
+   ]
+  },
+  {
+   "id": "na:a_25A26",
+   "group": "Não feito",
+   "text": "Pernas dançando, plano baixo",
+   "done": false,
+   "boxes": [
+    "a_25A26"
+   ]
+  },
+  {
+   "id": "na:a_25A27",
+   "group": "Não feito",
+   "text": "Mulher sorrindo no escuro",
+   "done": false,
+   "boxes": [
+    "a_25A27"
+   ]
+  },
+  {
+   "id": "na:a_25A31",
+   "group": "Não feito",
+   "text": "Amigas no mar com copos",
+   "done": false,
+   "boxes": [
+    "a_25A31"
+   ]
+  },
+  {
+   "id": "na:a_25A33",
+   "group": "Não feito",
+   "text": "Pessoa pulando na água",
+   "done": false,
+   "boxes": [
+    "a_25A33"
+   ]
+  },
+  {
+   "id": "na:a_25A34",
+   "group": "Não feito",
+   "text": "Casal em silhueta",
+   "done": false,
+   "boxes": [
+    "a_25A34"
+   ]
+  },
+  {
+   "id": "na:a_25A36",
+   "group": "Não feito",
+   "text": "Abraço sorrindo, close",
+   "done": false,
+   "boxes": [
+    "a_25A36"
+   ]
+  },
+  {
+   "id": "na:a_25A38",
+   "group": "Não feito",
+   "text": "Champanhe espirrando",
+   "done": false,
+   "boxes": [
+    "a_25A38"
+   ]
+  },
+  {
+   "id": "na:a_25A41",
+   "group": "Não feito",
+   "text": "Mulher com leque, borrão",
+   "done": false,
+   "boxes": [
+    "a_25A41"
+   ]
+  },
+  {
+   "id": "na:a_25A44",
+   "group": "Não feito",
+   "text": "Grupo na água, olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "a_25A44"
+   ]
+  },
+  {
+   "id": "na:a_25A49",
+   "group": "Não feito",
+   "text": "Mulher de costas virando",
+   "done": false,
+   "boxes": [
+    "a_25A49"
+   ]
+  },
+  {
+   "id": "na:a_25A50",
+   "group": "Não feito",
+   "text": "Mulher com body paint no braço",
+   "done": false,
+   "boxes": [
+    "a_25A50"
+   ]
+  },
+  {
+   "id": "na:a_25A57",
+   "group": "Não feito",
+   "text": "Amigas fazendo moldura com as mãos",
+   "done": false,
+   "boxes": [
+    "a_25A57"
+   ]
+  },
+  {
+   "id": "na:a_25A58",
+   "group": "Não feito",
+   "text": "Cara de chapéu pra câmera",
+   "done": false,
+   "boxes": [
+    "a_25A58"
+   ]
+  },
+  {
+   "id": "na:a_25A60",
+   "group": "Não feito",
+   "text": "Mulher dançando de vestido",
+   "done": false,
+   "boxes": [
+    "a_25A60"
+   ]
+  },
+  {
+   "id": "na:a_25A61",
+   "group": "Não feito",
+   "text": "Mulher loira dançando",
+   "done": false,
+   "boxes": [
+    "a_25A61"
+   ]
+  },
+  {
+   "id": "na:a_24S29",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo, loira",
+   "done": false,
+   "boxes": [
+    "a_24S29"
+   ]
+  },
+  {
+   "id": "na:a_24J4",
+   "group": "Não feito",
+   "text": "Cabelo em movimento, sacudindo a cabeça",
+   "done": false,
+   "boxes": [
+    "a_24J4"
+   ]
+  },
+  {
+   "id": "na:a_25J14",
+   "group": "Não feito",
+   "text": "Homem dançando, cabelo cacheado",
+   "done": false,
+   "boxes": [
+    "a_25J14"
+   ]
+  },
+  {
+   "id": "na:h_24A1",
+   "group": "Não feito",
+   "text": "Praia vista de cima, de dia",
+   "done": false,
+   "boxes": [
+    "h_24A1"
+   ]
+  },
+  {
+   "id": "na:h_24A12",
+   "group": "Não feito",
+   "text": "Festa à noite vista do drone",
+   "done": false,
+   "boxes": [
+    "h_24A12"
+   ]
+  },
+  {
+   "id": "na:h_24A47",
+   "group": "Não feito",
+   "text": "Multidão vista de cima",
+   "done": false,
+   "boxes": [
+    "h_24A47"
+   ]
+  },
+  {
+   "id": "na:h_24A17",
+   "group": "Não feito",
+   "text": "DJ com a pista cheia atrás",
+   "done": false,
+   "boxes": [
+    "h_24A17"
+   ]
+  },
+  {
+   "id": "na:h_24A18",
+   "group": "Não feito",
+   "text": "DJ no palco com o logo do evento",
+   "done": false,
+   "boxes": [
+    "h_24A18"
+   ]
+  },
+  {
+   "id": "na:h_24A22",
+   "group": "Não feito",
+   "text": "DJ em luz roxa",
+   "done": false,
+   "boxes": [
+    "h_24A22"
+   ]
+  },
+  {
+   "id": "na:h_24A30",
+   "group": "Não feito",
+   "text": "Mãos do DJ no equipamento, close",
+   "done": false,
+   "boxes": [
+    "h_24A30"
+   ]
+  },
+  {
+   "id": "na:h_24A33",
+   "group": "Não feito",
+   "text": "DJ em túnel de neon",
+   "done": false,
+   "boxes": [
+    "h_24A33"
+   ]
+  },
+  {
+   "id": "na:h_23A12",
+   "group": "Não feito",
+   "text": "DJ de costas, palco ao fundo",
+   "done": false,
+   "boxes": [
+    "h_23A12"
+   ]
+  },
+  {
+   "id": "na:h_24A2",
+   "group": "Não feito",
+   "text": "Casal se beijando com fogos atrás",
+   "done": false,
+   "boxes": [
+    "h_24A2"
+   ]
+  },
+  {
+   "id": "na:h_24A6",
+   "group": "Não feito",
+   "text": "Taças erguidas e fagulha",
+   "done": false,
+   "boxes": [
+    "h_24A6"
+   ]
+  },
+  {
+   "id": "na:h_24A7",
+   "group": "Não feito",
+   "text": "Celular filmando uma fagulha",
+   "done": false,
+   "boxes": [
+    "h_24A7"
+   ]
+  },
+  {
+   "id": "na:h_24A19",
+   "group": "Não feito",
+   "text": "Fogos no escuro",
+   "done": false,
+   "boxes": [
+    "h_24A19"
+   ]
+  },
+  {
+   "id": "na:h_24A34",
+   "group": "Não feito",
+   "text": "Garrafa erguida com fagulha",
+   "done": false,
+   "boxes": [
+    "h_24A34"
+   ]
+  },
+  {
+   "id": "na:h_23A10",
+   "group": "Não feito",
+   "text": "Fogos distantes",
+   "done": false,
+   "boxes": [
+    "h_23A10"
+   ]
+  },
+  {
+   "id": "na:h_23A15",
+   "group": "Não feito",
+   "text": "Jatos de fumaça fria no palco",
+   "done": false,
+   "boxes": [
+    "h_23A15"
+   ]
+  },
+  {
+   "id": "na:h_24A3",
+   "group": "Não feito",
+   "text": "Grupo de braços pro alto",
+   "done": false,
+   "boxes": [
+    "h_24A3"
+   ]
+  },
+  {
+   "id": "na:h_24A4",
+   "group": "Não feito",
+   "text": "Amigas mandando beijo pra câmera",
+   "done": false,
+   "boxes": [
+    "h_24A4"
+   ]
+  },
+  {
+   "id": "na:h_24A8",
+   "group": "Não feito",
+   "text": "Homem erguendo o copo azul",
+   "done": false,
+   "boxes": [
+    "h_24A8"
+   ]
+  },
+  {
+   "id": "na:h_24A10",
+   "group": "Não feito",
+   "text": "Mulher cacheada rindo e dançando, cabelo em movimento",
+   "done": false,
+   "boxes": [
+    "h_24A10"
+   ]
+  },
+  {
+   "id": "na:h_24A11",
+   "group": "Não feito",
+   "text": "Homem erguendo a lata com a loira rindo",
+   "done": false,
+   "boxes": [
+    "h_24A11"
+   ]
+  },
+  {
+   "id": "na:h_24A13",
+   "group": "Não feito",
+   "text": "Mulher bebendo com canudo",
+   "done": false,
+   "boxes": [
+    "h_24A13"
+   ]
+  },
+  {
+   "id": "na:h_24A21",
+   "group": "Não feito",
+   "text": "Loira de óculos dançando, mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "h_24A21"
+   ]
+  },
+  {
+   "id": "na:h_24A24",
+   "group": "Não feito",
+   "text": "Homem de óculos e boné, braço no alto, mexendo no boné",
+   "done": false,
+   "boxes": [
+    "h_24A24"
+   ]
+  },
+  {
+   "id": "na:h_24A25",
+   "group": "Não feito",
+   "text": "Amigas abraçadas sorrindo",
+   "done": false,
+   "boxes": [
+    "h_24A25"
+   ]
+  },
+  {
+   "id": "na:h_24A26",
+   "group": "Não feito",
+   "text": "Mulher sorrindo com o copo",
+   "done": false,
+   "boxes": [
+    "h_24A26"
+   ]
+  },
+  {
+   "id": "na:h_24A28",
+   "group": "Não feito",
+   "text": "Mulher de cabelo curto rindo, olhando de lado",
+   "done": false,
+   "boxes": [
+    "h_24A28"
+   ]
+  },
+  {
+   "id": "na:h_24A32",
+   "group": "Não feito",
+   "text": "Mulher sorrindo com o copo, perto da câmera",
+   "done": false,
+   "boxes": [
+    "h_24A32"
+   ]
+  },
+  {
+   "id": "na:h_24A36",
+   "group": "Não feito",
+   "text": "Mulheres dançando juntas",
+   "done": false,
+   "boxes": [
+    "h_24A36"
+   ]
+  },
+  {
+   "id": "na:h_24A37",
+   "group": "Não feito",
+   "text": "Mulher de cabelo solto sorrindo",
+   "done": false,
+   "boxes": [
+    "h_24A37"
+   ]
+  },
+  {
+   "id": "na:h_24A39",
+   "group": "Não feito",
+   "text": "Homem de bigode brindando",
+   "done": false,
+   "boxes": [
+    "h_24A39"
+   ]
+  },
+  {
+   "id": "na:h_24A44",
+   "group": "Não feito",
+   "text": "Mulher de costas, cabelo balançando",
+   "done": false,
+   "boxes": [
+    "h_24A44"
+   ]
+  },
+  {
+   "id": "na:h_24A45",
+   "group": "Não feito",
+   "text": "Mulher bebendo com canudo, olhando de lado",
+   "done": false,
+   "boxes": [
+    "h_24A45"
+   ]
+  },
+  {
+   "id": "na:h_23A5",
+   "group": "Não feito",
+   "text": "Mulher dançando de perfil",
+   "done": false,
+   "boxes": [
+    "h_23A5"
+   ]
+  },
+  {
+   "id": "na:h_23A6",
+   "group": "Não feito",
+   "text": "Amigos de braços pro alto",
+   "done": false,
+   "boxes": [
+    "h_23A6"
+   ]
+  },
+  {
+   "id": "na:h_23A8",
+   "group": "Não feito",
+   "text": "Galera dançando sob luz azul",
+   "done": false,
+   "boxes": [
+    "h_23A8"
+   ]
+  },
+  {
+   "id": "na:h_23A9",
+   "group": "Não feito",
+   "text": "Mulher de óculos fazendo sinal de paz",
+   "done": false,
+   "boxes": [
+    "h_23A9"
+   ]
+  },
+  {
+   "id": "na:h_23A14",
+   "group": "Não feito",
+   "text": "Três amigos posando com copos",
+   "done": false,
+   "boxes": [
+    "h_23A14"
+   ]
+  },
+  {
+   "id": "na:h_23A17",
+   "group": "Não feito",
+   "text": "Casal de óculos abraçado",
+   "done": false,
+   "boxes": [
+    "h_23A17"
+   ]
+  },
+  {
+   "id": "na:ed0_0",
+   "group": "Não feito",
+   "text": "Letreiro e logo do evento, limpos",
+   "done": false,
+   "boxes": [
+    "ed0_0",
+    "ed0_1"
+   ]
+  },
+  {
+   "id": "na:ed1_0",
+   "group": "Não feito",
+   "text": "Placas e painéis dos patrocinadores, de frente",
+   "done": false,
+   "boxes": [
+    "ed1_0",
+    "ed1_1",
+    "ed1_2"
+   ]
+  },
+  {
+   "id": "na:ed2_0",
+   "group": "Não feito",
+   "text": "Câmera atravessando o letreiro",
+   "done": false,
+   "boxes": [
+    "ed2_0"
+   ]
+  },
+  {
+   "id": "na:ed3_0",
+   "group": "Não feito",
+   "text": "Pessoa sozinha em plano fixo",
+   "done": false,
+   "boxes": [
+    "ed3_0",
+    "ed3_1"
+   ]
+  },
+  {
+   "id": "na:ed4_0",
+   "group": "Não feito",
+   "text": "Produto sozinho girando",
+   "done": false,
+   "boxes": [
+    "ed4_0",
+    "ed4_1"
+   ]
+  },
+  {
+   "id": "na:ed5_0",
+   "group": "Não feito",
+   "text": "Pista em plano fixo e longo",
+   "done": false,
+   "boxes": [
+    "ed5_0",
+    "ed5_1"
+   ]
+  },
+  {
+   "id": "na:ed6_0",
+   "group": "Não feito",
+   "text": "Gesto cobrindo a lente",
+   "done": false,
+   "boxes": [
+    "ed6_0",
+    "ed6_1",
+    "ed6_2",
+    "ed6_3"
+   ]
+  },
+  {
+   "id": "na:ed7_0",
+   "group": "Não feito",
+   "text": "Chicote entre retratos",
+   "done": false,
+   "boxes": [
+    "ed7_0",
+    "ed7_1",
+    "ed7_2"
+   ]
+  },
+  {
+   "id": "na:ed8_0",
+   "group": "Não feito",
+   "text": "Voo ou travelling pela pista",
+   "done": false,
+   "boxes": [
+    "ed8_0"
+   ]
+  },
+  {
+   "id": "na:ed9_0",
+   "group": "Não feito",
+   "text": "Foco que chega",
+   "done": false,
+   "boxes": [
+    "ed9_0",
+    "ed9_1"
+   ]
+  },
+  {
+   "id": "na:ed10_0",
+   "group": "Não feito",
+   "text": "Câmera deslizando com primeiro plano",
+   "done": false,
+   "boxes": [
+    "ed10_0",
+    "ed10_1"
+   ]
+  },
+  {
+   "id": "na:mi0_0",
+   "group": "Não feito",
+   "text": "Copo Imagina",
+   "done": false,
+   "boxes": [
+    "mi0_0",
+    "mi0_1"
+   ]
+  },
+  {
+   "id": "na:mi1_0",
+   "group": "Não feito",
+   "text": "Bucket hat",
+   "done": false,
+   "boxes": [
+    "mi1_0",
+    "mi1_1"
+   ]
+  },
+  {
+   "id": "na:mi2_0",
+   "group": "Não feito",
+   "text": "Sacolinha",
+   "done": false,
+   "boxes": [
+    "mi2_0",
+    "mi2_1"
+   ]
+  },
+  {
+   "id": "na:mi3_0",
+   "group": "Não feito",
+   "text": "Camiseta",
+   "done": false,
+   "boxes": [
+    "mi3_0",
+    "mi3_1"
+   ]
+  },
+  {
+   "id": "na:pP0_0_0",
+   "group": "Não feito",
+   "text": "Close do rótulo na mão",
+   "done": false,
+   "boxes": [
+    "pP0_0_0",
+    "pP0_0_1",
+    "pP0_1_0",
+    "pP0_1_1",
+    "pP0_2_0",
+    "pP0_2_1"
+   ]
+  },
+  {
+   "id": "na:pP1_0_0",
+   "group": "Não feito",
+   "text": "Produto no gelo ou balde",
+   "done": false,
+   "boxes": [
+    "pP1_0_0",
+    "pP1_1_0",
+    "pP1_2_0"
+   ]
+  },
+  {
+   "id": "na:pP2_0_0",
+   "group": "Não feito",
+   "text": "Abrindo a lata ou garrafa",
+   "done": false,
+   "boxes": [
+    "pP2_0_0",
+    "pP2_1_0",
+    "pP2_2_0"
+   ]
+  },
+  {
+   "id": "na:pP3_0_0",
+   "group": "Não feito",
+   "text": "Servindo no copo oficial do evento",
+   "done": false,
+   "boxes": [
+    "pP3_0_0",
+    "pP3_0_1",
+    "pP3_0_2",
+    "pP3_1_0",
+    "pP3_1_1",
+    "pP3_1_2",
+    "pP3_2_0",
+    "pP3_2_1",
+    "pP3_2_2"
+   ]
+  },
+  {
+   "id": "na:pP4_0_0",
+   "group": "Não feito",
+   "text": "Produto no bar com cenografia",
+   "done": false,
+   "boxes": [
+    "pP4_0_0",
+    "pP4_0_1",
+    "pP4_1_0",
+    "pP4_1_1",
+    "pP4_2_0",
+    "pP4_2_1"
+   ]
+  },
+  {
+   "id": "na:pP5_0_0",
+   "group": "Não feito",
+   "text": "Copo da marca em close",
+   "done": false,
+   "boxes": [
+    "pP5_0_0",
+    "pP5_1_0",
+    "pP5_2_0"
+   ]
+  },
+  {
+   "id": "na:pP6_0_0",
+   "group": "Não feito",
+   "text": "Letreiro ou stand da marca",
+   "done": false,
+   "boxes": [
+    "pP6_0_0",
+    "pP6_0_1",
+    "pP6_1_0",
+    "pP6_1_1",
+    "pP6_2_0",
+    "pP6_2_1"
+   ]
+  },
+  {
+   "id": "na:pP7_0_0",
+   "group": "Não feito",
+   "text": "Inflável ou peça gigante do produto",
+   "done": false,
+   "boxes": [
+    "pP7_0_0",
+    "pP7_1_0",
+    "pP7_2_0"
+   ]
+  },
+  {
+   "id": "na:pP8_0_0",
+   "group": "Não feito",
+   "text": "Produto na lente tubo, efeito vórtice",
+   "done": false,
+   "boxes": [
+    "pP8_0_0",
+    "pP8_1_0",
+    "pP8_2_0"
+   ]
+  },
+  {
+   "id": "na:pP9_0_0",
+   "group": "Não feito",
+   "text": "Linha de produtos alinhada na bancada",
+   "done": false,
+   "boxes": [
+    "pP9_0_0",
+    "pP9_0_1",
+    "pP9_1_0",
+    "pP9_1_1",
+    "pP9_2_0",
+    "pP9_2_1"
+   ]
+  },
+  {
+   "id": "na:pP10_0_0",
+   "group": "Não feito",
+   "text": "Copo cheio ou respingando",
+   "done": false,
+   "boxes": [
+    "pP10_0_0",
+    "pP10_1_0",
+    "pP10_2_0"
+   ]
+  },
+  {
+   "id": "na:pP11_0_0",
+   "group": "Não feito",
+   "text": "Bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "pP11_0_0",
+    "pP11_1_0",
+    "pP11_2_0"
+   ]
+  },
+  {
+   "id": "na:pPF0_0_0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo com o produto colado",
+   "done": false,
+   "boxes": [
+    "pPF0_0_0",
+    "pPF0_0_1",
+    "pPF0_0_2",
+    "pPF0_1_0",
+    "pPF0_1_1",
+    "pPF0_1_2",
+    "pPF0_2_0",
+    "pPF0_2_1",
+    "pPF0_2_2"
+   ]
+  },
+  {
+   "id": "na:pPF1_0_0",
+   "group": "Não feito",
+   "text": "Dupla ou casal com o produto",
+   "done": false,
+   "boxes": [
+    "pPF1_0_0",
+    "pPF1_0_1",
+    "pPF1_1_0",
+    "pPF1_1_1",
+    "pPF1_2_0",
+    "pPF1_2_1"
+   ]
+  },
+  {
+   "id": "na:pPF2_0_0",
+   "group": "Não feito",
+   "text": "Brinde com o produto",
+   "done": false,
+   "boxes": [
+    "pPF2_0_0",
+    "pPF2_0_1",
+    "pPF2_1_0",
+    "pPF2_1_1",
+    "pPF2_2_0",
+    "pPF2_2_1"
+   ]
+  },
+  {
+   "id": "na:pPF3_0_0",
+   "group": "Não feito",
+   "text": "Servindo o produto pra alguém",
+   "done": false,
+   "boxes": [
+    "pPF3_0_0",
+    "pPF3_0_1",
+    "pPF3_1_0",
+    "pPF3_1_1",
+    "pPF3_2_0",
+    "pPF3_2_1"
+   ]
+  },
+  {
+   "id": "na:pPF4_0_0",
+   "group": "Não feito",
+   "text": "Produto em primeiro plano, amigos ao fundo",
+   "done": false,
+   "boxes": [
+    "pPF4_0_0",
+    "pPF4_0_1",
+    "pPF4_1_0",
+    "pPF4_1_1",
+    "pPF4_2_0",
+    "pPF4_2_1"
+   ]
+  },
+  {
+   "id": "na:pPF5_0_0",
+   "group": "Não feito",
+   "text": "Produto erguido no meio da galera",
+   "done": false,
+   "boxes": [
+    "pPF5_0_0",
+    "pPF5_1_0",
+    "pPF5_2_0"
+   ]
+  },
+  {
+   "id": "na:pPF6_0_0",
+   "group": "Não feito",
+   "text": "Bebendo direto do produto",
+   "done": false,
+   "boxes": [
+    "pPF6_0_0",
+    "pPF6_1_0",
+    "pPF6_2_0"
+   ]
+  },
+  {
+   "id": "na:pPF7_0_0",
+   "group": "Não feito",
+   "text": "Dançando com o produto na mão",
+   "done": false,
+   "boxes": [
+    "pPF7_0_0",
+    "pPF7_1_0",
+    "pPF7_2_0"
+   ]
+  },
+  {
+   "id": "na:pPF8_0_0",
+   "group": "Não feito",
+   "text": "Staff da marca mostrando o produto pra câmera",
+   "done": false,
+   "boxes": [
+    "pPF8_0_0",
+    "pPF8_1_0",
+    "pPF8_2_0"
+   ]
+  },
+  {
+   "id": "na:pF0_0_0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo ou gargalhando, close",
+   "done": false,
+   "boxes": [
+    "pF0_0_0",
+    "pF0_0_1",
+    "pF0_0_2",
+    "pF0_0_3",
+    "pF0_1_0",
+    "pF0_1_1",
+    "pF0_1_2",
+    "pF0_1_3",
+    "pF0_2_0",
+    "pF0_2_1",
+    "pF0_2_2",
+    "pF0_2_3"
+   ]
+  },
+  {
+   "id": "na:pF1_0_0",
+   "group": "Não feito",
+   "text": "Casal se beijando ou dançando junto",
+   "done": false,
+   "boxes": [
+    "pF1_0_0",
+    "pF1_1_0",
+    "pF1_2_0"
+   ]
+  },
+  {
+   "id": "na:pF2_0_0",
+   "group": "Não feito",
+   "text": "Câmera de cima ou de baixo na galera",
+   "done": false,
+   "boxes": [
+    "pF2_0_0",
+    "pF2_1_0",
+    "pF2_2_0"
+   ]
+  },
+  {
+   "id": "na:pF3_0_0",
+   "group": "Não feito",
+   "text": "Pista cheia em movimento",
+   "done": false,
+   "boxes": [
+    "pF3_0_0",
+    "pF3_1_0",
+    "pF3_2_0"
+   ]
+  },
+  {
+   "id": "na:pF4_0_0",
+   "group": "Não feito",
+   "text": "DJ no palco",
+   "done": false,
+   "boxes": [
+    "pF4_0_0",
+    "pF4_1_0",
+    "pF4_2_0"
+   ]
+  },
+  {
+   "id": "na:pF5_0_0",
+   "group": "Não feito",
+   "text": "Detalhes: pulseira, copo, body paint",
+   "done": false,
+   "boxes": [
+    "pF5_0_0",
+    "pF5_0_1",
+    "pF5_1_0",
+    "pF5_1_1",
+    "pF5_2_0",
+    "pF5_2_1"
+   ]
+  },
+  {
+   "id": "na:pF6_0_0",
+   "group": "Não feito",
+   "text": "Passada rápida em pessoas",
+   "done": false,
+   "boxes": [
+    "pF6_0_0",
+    "pF6_1_0",
+    "pF6_2_0"
+   ]
+  },
+  {
+   "id": "na:pF7_0_0",
+   "group": "Não feito",
+   "text": "Amigos olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "pF7_0_0",
+    "pF7_1_0",
+    "pF7_2_0"
+   ]
+  },
+  {
+   "id": "na:pF8_0_0",
+   "group": "Não feito",
+   "text": "Fogos no céu",
+   "done": false,
+   "boxes": [
+    "pF8_0_0",
+    "pF8_1_0",
+    "pF8_2_0"
+   ]
+  },
+  {
+   "id": "na:pF9_0_0",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo",
+   "done": false,
+   "boxes": [
+    "pF9_0_0",
+    "pF9_0_1",
+    "pF9_1_0",
+    "pF9_1_1",
+    "pF9_2_0",
+    "pF9_2_1"
+   ]
+  },
+  {
+   "id": "na:pF10_0_0",
+   "group": "Não feito",
+   "text": "Cabelo em movimento na dança, close",
+   "done": false,
+   "boxes": [
+    "pF10_0_0",
+    "pF10_1_0",
+    "pF10_2_0"
+   ]
+  },
+  {
+   "id": "na:pF11_0_0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta, grande angular",
+   "done": false,
+   "boxes": [
+    "pF11_0_0",
+    "pF11_1_0",
+    "pF11_2_0"
+   ]
+  },
+  {
+   "id": "na:pF12_0_0",
+   "group": "Não feito",
+   "text": "Apontando ou mandando beijo pra câmera",
+   "done": false,
+   "boxes": [
+    "pF12_0_0",
+    "pF12_1_0",
+    "pF12_2_0"
+   ]
+  },
+  {
+   "id": "na:pF13_0_0",
+   "group": "Não feito",
+   "text": "Pés e pernas dançando",
+   "done": false,
+   "boxes": [
+    "pF13_0_0",
+    "pF13_1_0",
+    "pF13_2_0"
+   ]
+  },
+  {
+   "id": "na:pF14_0_0",
+   "group": "Não feito",
+   "text": "Galera na grade, mãos pro alto",
+   "done": false,
+   "boxes": [
+    "pF14_0_0",
+    "pF14_1_0",
+    "pF14_2_0"
+   ]
+  },
+  {
+   "id": "na:pF15_0_0",
+   "group": "Não feito",
+   "text": "Homem mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "pF15_0_0",
+    "pF15_1_0",
+    "pF15_2_0"
+   ]
   }
- ]
+ ],
+ "syncItems": true
 }

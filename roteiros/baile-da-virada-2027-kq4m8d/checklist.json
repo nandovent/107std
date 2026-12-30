@@ -15,7 +15,8 @@
   "PHE institucional (Baile e Campeche)",
   "Pílula Sol (40 s)",
   "Pílula Ramazzotti (40 s)",
-  "Planos para a edição"
+  "Planos para a edição",
+  "Não feito"
  ],
  "items": [
   {
@@ -2183,6 +2184,1912 @@
    "group": "Planos para a edição",
    "text": "Do dia para a noite, enquadramento fixo, take 1",
    "done": false
+  },
+  {
+   "id": "na:g1-0-0",
+   "group": "Não feito",
+   "text": "Aérea noturna do hotel com a multidão",
+   "done": false,
+   "boxes": [
+    "g1-0-0"
+   ]
+  },
+  {
+   "id": "na:g1-1-0",
+   "group": "Não feito",
+   "text": "Fachada do hotel à noite com o letreiro",
+   "done": false,
+   "boxes": [
+    "g1-1-0"
+   ]
+  },
+  {
+   "id": "na:g1-2-0",
+   "group": "Não feito",
+   "text": "Praia e pés na areia",
+   "done": false,
+   "boxes": [
+    "g1-2-0",
+    "g1-2-1"
+   ]
+  },
+  {
+   "id": "na:g1-3-0",
+   "group": "Não feito",
+   "text": "Aérea do salão e das tendas",
+   "done": false,
+   "boxes": [
+    "g1-3-0"
+   ]
+  },
+  {
+   "id": "na:g2-0-0",
+   "group": "Não feito",
+   "text": "Casais posando no painel do Baile",
+   "done": false,
+   "boxes": [
+    "g2-0-0",
+    "g2-0-1",
+    "g2-0-2"
+   ]
+  },
+  {
+   "id": "na:g2-1-0",
+   "group": "Não feito",
+   "text": "Beijo ou carinho no painel",
+   "done": false,
+   "boxes": [
+    "g2-1-0"
+   ]
+  },
+  {
+   "id": "na:g2-2-0",
+   "group": "Não feito",
+   "text": "Selfie em grupo no painel prateado",
+   "done": false,
+   "boxes": [
+    "g2-2-0",
+    "g2-2-1"
+   ]
+  },
+  {
+   "id": "na:g2-3-0",
+   "group": "Não feito",
+   "text": "Balcão de credenciamento",
+   "done": false,
+   "boxes": [
+    "g2-3-0",
+    "g2-3-1"
+   ]
+  },
+  {
+   "id": "na:g2-4-0",
+   "group": "Não feito",
+   "text": "Pulseira em close",
+   "done": false,
+   "boxes": [
+    "g2-4-0",
+    "g2-4-1"
+   ]
+  },
+  {
+   "id": "na:g2-5-0",
+   "group": "Não feito",
+   "text": "Photo wall com patrocinadores",
+   "done": false,
+   "boxes": [
+    "g2-5-0",
+    "g2-5-1"
+   ]
+  },
+  {
+   "id": "na:g3-0-0",
+   "group": "Não feito",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada",
+   "done": false,
+   "boxes": [
+    "g3-0-0",
+    "g3-0-1"
+   ]
+  },
+  {
+   "id": "na:g3-1-0",
+   "group": "Não feito",
+   "text": "Jim Beam: copo do patrocinador em close",
+   "done": false,
+   "boxes": [
+    "g3-1-0",
+    "g3-1-1",
+    "g3-1-2"
+   ]
+  },
+  {
+   "id": "na:g3-2-0",
+   "group": "Não feito",
+   "text": "Jim Beam: bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "g3-2-0",
+    "g3-2-1",
+    "g3-2-2"
+   ]
+  },
+  {
+   "id": "na:g3-3-0",
+   "group": "Não feito",
+   "text": "Jim Beam: equipe mostrando a garrafa",
+   "done": false,
+   "boxes": [
+    "g3-3-0",
+    "g3-3-1"
+   ]
+  },
+  {
+   "id": "na:g3-4-0",
+   "group": "Não feito",
+   "text": "Jim Beam: os três drinks prontos",
+   "done": false,
+   "boxes": [
+    "g3-4-0",
+    "g3-4-1",
+    "g3-4-2"
+   ]
+  },
+  {
+   "id": "na:g3-5-0",
+   "group": "Não feito",
+   "text": "Jim Beam: pessoas brindando com o drink",
+   "done": false,
+   "boxes": [
+    "g3-5-0",
+    "g3-5-1",
+    "g3-5-2"
+   ]
+  },
+  {
+   "id": "na:g3-6-0",
+   "group": "Não feito",
+   "text": "Absolut (destaque alto): letreiro e bartender",
+   "done": false,
+   "boxes": [
+    "g3-6-0",
+    "g3-6-1"
+   ]
+  },
+  {
+   "id": "na:g3-7-0",
+   "group": "Não feito",
+   "text": "Absolut: garrafa e drink pronto",
+   "done": false,
+   "boxes": [
+    "g3-7-0",
+    "g3-7-1",
+    "g3-7-2"
+   ]
+  },
+  {
+   "id": "na:g3-8-0",
+   "group": "Não feito",
+   "text": "Absolut: pessoas com o drink",
+   "done": false,
+   "boxes": [
+    "g3-8-0",
+    "g3-8-1"
+   ]
+  },
+  {
+   "id": "na:g3-9-0",
+   "group": "Não feito",
+   "text": "Sol (destaque alto): garrafa na mão em frente ao mural",
+   "done": false,
+   "boxes": [
+    "g3-9-0",
+    "g3-9-1",
+    "g3-9-2"
+   ]
+  },
+  {
+   "id": "na:g3-10-0",
+   "group": "Não feito",
+   "text": "Sol: lata ou garrafa em close",
+   "done": false,
+   "boxes": [
+    "g3-10-0",
+    "g3-10-1",
+    "g3-10-2"
+   ]
+  },
+  {
+   "id": "na:g3-11-0",
+   "group": "Não feito",
+   "text": "Sol: garrafa no balde de gelo",
+   "done": false,
+   "boxes": [
+    "g3-11-0",
+    "g3-11-1"
+   ]
+  },
+  {
+   "id": "na:g3-12-0",
+   "group": "Não feito",
+   "text": "Sol: brinde de latas com respingo",
+   "done": false,
+   "boxes": [
+    "g3-12-0"
+   ]
+  },
+  {
+   "id": "na:g3-13-0",
+   "group": "Não feito",
+   "text": "Sol: mural e balcão com a marca",
+   "done": false,
+   "boxes": [
+    "g3-13-0",
+    "g3-13-1"
+   ]
+  },
+  {
+   "id": "na:g3-14-0",
+   "group": "Não feito",
+   "text": "Ramazzotti (médio): spritz em taça",
+   "done": false,
+   "boxes": [
+    "g3-14-0",
+    "g3-14-1",
+    "g3-14-2"
+   ]
+  },
+  {
+   "id": "na:g3-15-0",
+   "group": "Não feito",
+   "text": "Ramazzotti: garrafa de frente no bar",
+   "done": false,
+   "boxes": [
+    "g3-15-0",
+    "g3-15-1"
+   ]
+  },
+  {
+   "id": "na:g3-16-0",
+   "group": "Não feito",
+   "text": "Red Bull (médio): lata na mão",
+   "done": false,
+   "boxes": [
+    "g3-16-0",
+    "g3-16-1"
+   ]
+  },
+  {
+   "id": "na:g3-17-0",
+   "group": "Não feito",
+   "text": "Red Bull: lata no gelo ou no drink",
+   "done": false,
+   "boxes": [
+    "g3-17-0",
+    "g3-17-1"
+   ]
+  },
+  {
+   "id": "na:g3-18-0",
+   "group": "Não feito",
+   "text": "Beefeater: taça vermelha em primeiro plano",
+   "done": false,
+   "boxes": [
+    "g3-18-0",
+    "g3-18-1"
+   ]
+  },
+  {
+   "id": "na:g3-19-0",
+   "group": "Não feito",
+   "text": "Coca-Cola: lata ou copo na mão",
+   "done": false,
+   "boxes": [
+    "g3-19-0"
+   ]
+  },
+  {
+   "id": "na:g3-20-0",
+   "group": "Não feito",
+   "text": "Espumante Garibaldi: taça servida",
+   "done": false,
+   "boxes": [
+    "g3-20-0",
+    "g3-20-1"
+   ]
+  },
+  {
+   "id": "na:g3-21-0",
+   "group": "Não feito",
+   "text": "Copo do Baile em close",
+   "done": false,
+   "boxes": [
+    "g3-21-0",
+    "g3-21-1",
+    "g3-21-2"
+   ]
+  },
+  {
+   "id": "na:g4-0-0",
+   "group": "Não feito",
+   "text": "Foto ampla do espaço ambientado",
+   "done": false,
+   "boxes": [
+    "g4-0-0",
+    "g4-0-1"
+   ]
+  },
+  {
+   "id": "na:g4-1-0",
+   "group": "Não feito",
+   "text": "Backdrop da marca",
+   "done": false,
+   "boxes": [
+    "g4-1-0",
+    "g4-1-1"
+   ]
+  },
+  {
+   "id": "na:g4-2-0",
+   "group": "Não feito",
+   "text": "Bar com os drinks",
+   "done": false,
+   "boxes": [
+    "g4-2-0",
+    "g4-2-1",
+    "g4-2-2"
+   ]
+  },
+  {
+   "id": "na:g4-3-0",
+   "group": "Não feito",
+   "text": "Copos do lounge",
+   "done": false,
+   "boxes": [
+    "g4-3-0",
+    "g4-3-1"
+   ]
+  },
+  {
+   "id": "na:g4-4-0",
+   "group": "Não feito",
+   "text": "Bar match, avental e bags",
+   "done": false,
+   "boxes": [
+    "g4-4-0",
+    "g4-4-1"
+   ]
+  },
+  {
+   "id": "na:g4-5-0",
+   "group": "Não feito",
+   "text": "Área de descanso com pufes",
+   "done": false,
+   "boxes": [
+    "g4-5-0"
+   ]
+  },
+  {
+   "id": "na:g5-0-0",
+   "group": "Não feito",
+   "text": "Uniforme dos recreadores",
+   "done": false,
+   "boxes": [
+    "g5-0-0",
+    "g5-0-1"
+   ]
+  },
+  {
+   "id": "na:g5-1-0",
+   "group": "Não feito",
+   "text": "Display com produtos Snoopy",
+   "done": false,
+   "boxes": [
+    "g5-1-0",
+    "g5-1-1"
+   ]
+  },
+  {
+   "id": "na:g5-2-0",
+   "group": "Não feito",
+   "text": "Sampling para as mamães",
+   "done": false,
+   "boxes": [
+    "g5-2-0",
+    "g5-2-1"
+   ]
+  },
+  {
+   "id": "na:g5-3-0",
+   "group": "Não feito",
+   "text": "Crianças brincando na área Kids",
+   "done": false,
+   "boxes": [
+    "g5-3-0",
+    "g5-3-1",
+    "g5-3-2"
+   ]
+  },
+  {
+   "id": "na:g6-0-0",
+   "group": "Não feito",
+   "text": "Ambiente com varal de luz",
+   "done": false,
+   "boxes": [
+    "g6-0-0",
+    "g6-0-1"
+   ]
+  },
+  {
+   "id": "na:g6-1-0",
+   "group": "Não feito",
+   "text": "Parede de comunicação e bar",
+   "done": false,
+   "boxes": [
+    "g6-1-0",
+    "g6-1-1"
+   ]
+  },
+  {
+   "id": "na:g6-2-0",
+   "group": "Não feito",
+   "text": "Mesas coletivas de madeira",
+   "done": false,
+   "boxes": [
+    "g6-2-0",
+    "g6-2-1"
+   ]
+  },
+  {
+   "id": "na:g6-3-0",
+   "group": "Não feito",
+   "text": "Garrafa e gelo no Garden",
+   "done": false,
+   "boxes": [
+    "g6-3-0"
+   ]
+  },
+  {
+   "id": "na:g7-0-0",
+   "group": "Não feito",
+   "text": "Backdrop com os horários",
+   "done": false,
+   "boxes": [
+    "g7-0-0"
+   ]
+  },
+  {
+   "id": "na:g7-1-0",
+   "group": "Não feito",
+   "text": "Antepasto Sobrallia, 21h às 23h",
+   "done": false,
+   "boxes": [
+    "g7-1-0",
+    "g7-1-1",
+    "g7-1-2"
+   ]
+  },
+  {
+   "id": "na:g7-2-0",
+   "group": "Não feito",
+   "text": "Ilha de massas, 22h às 0h",
+   "done": false,
+   "boxes": [
+    "g7-2-0",
+    "g7-2-1"
+   ]
+  },
+  {
+   "id": "na:g7-3-0",
+   "group": "Não feito",
+   "text": "Ilha de risoto, 1h às 2h",
+   "done": false,
+   "boxes": [
+    "g7-3-0",
+    "g7-3-1"
+   ]
+  },
+  {
+   "id": "na:g7-4-0",
+   "group": "Não feito",
+   "text": "Lentilha da prosperidade, 2h às 3h",
+   "done": false,
+   "boxes": [
+    "g7-4-0",
+    "g7-4-1"
+   ]
+  },
+  {
+   "id": "na:g7-5-0",
+   "group": "Não feito",
+   "text": "Lanche da madrugada, 3h às 4h",
+   "done": false,
+   "boxes": [
+    "g7-5-0",
+    "g7-5-1"
+   ]
+  },
+  {
+   "id": "na:g7-6-0",
+   "group": "Não feito",
+   "text": "Garçom servindo as pessoas",
+   "done": false,
+   "boxes": [
+    "g7-6-0",
+    "g7-6-1",
+    "g7-6-2"
+   ]
+  },
+  {
+   "id": "na:g7-7-0",
+   "group": "Não feito",
+   "text": "Apresentação dos pratos para a câmera",
+   "done": false,
+   "boxes": [
+    "g7-7-0",
+    "g7-7-1"
+   ]
+  },
+  {
+   "id": "na:g8-0-0",
+   "group": "Não feito",
+   "text": "Fogos vistos de cima",
+   "done": false,
+   "boxes": [
+    "g8-0-0",
+    "g8-0-1"
+   ]
+  },
+  {
+   "id": "na:g8-1-0",
+   "group": "Não feito",
+   "text": "Contagem: braços pro alto e gritos",
+   "done": false,
+   "boxes": [
+    "g8-1-0",
+    "g8-1-1",
+    "g8-1-2"
+   ]
+  },
+  {
+   "id": "na:g8-2-0",
+   "group": "Não feito",
+   "text": "Brinde de taças na virada",
+   "done": false,
+   "boxes": [
+    "g8-2-0",
+    "g8-2-1",
+    "g8-2-2"
+   ]
+  },
+  {
+   "id": "na:g8-3-0",
+   "group": "Não feito",
+   "text": "Casal se beijando na virada",
+   "done": false,
+   "boxes": [
+    "g8-3-0",
+    "g8-3-1",
+    "g8-3-2"
+   ]
+  },
+  {
+   "id": "na:g8-4-0",
+   "group": "Não feito",
+   "text": "Família ou casal olhando o céu",
+   "done": false,
+   "boxes": [
+    "g8-4-0",
+    "g8-4-1",
+    "g8-4-2"
+   ]
+  },
+  {
+   "id": "na:g8-5-0",
+   "group": "Não feito",
+   "text": "Pessoas filmando os fogos com o celular",
+   "done": false,
+   "boxes": [
+    "g8-5-0",
+    "g8-5-1"
+   ]
+  },
+  {
+   "id": "na:g8-6-0",
+   "group": "Não feito",
+   "text": "Reação aos fogos: rindo e gritando",
+   "done": false,
+   "boxes": [
+    "g8-6-0",
+    "g8-6-1",
+    "g8-6-2"
+   ]
+  },
+  {
+   "id": "na:g8-7-0",
+   "group": "Não feito",
+   "text": "Abraços entre amigos",
+   "done": false,
+   "boxes": [
+    "g8-7-0",
+    "g8-7-1"
+   ]
+  },
+  {
+   "id": "na:g9-0-0",
+   "group": "Não feito",
+   "text": "Barman fazendo o Ramazzotti Spritz",
+   "done": false,
+   "boxes": [
+    "g9-0-0",
+    "g9-0-1",
+    "g9-0-2"
+   ]
+  },
+  {
+   "id": "na:g9-1-0",
+   "group": "Não feito",
+   "text": "Drinks em taças, barman de avental",
+   "done": false,
+   "boxes": [
+    "g9-1-0",
+    "g9-1-1"
+   ]
+  },
+  {
+   "id": "na:g9-2-0",
+   "group": "Não feito",
+   "text": "Carrinho em plano aberto",
+   "done": false,
+   "boxes": [
+    "g9-2-0"
+   ]
+  },
+  {
+   "id": "na:g9-3-0",
+   "group": "Não feito",
+   "text": "Pessoa recebendo e provando o spritz",
+   "done": false,
+   "boxes": [
+    "g9-3-0",
+    "g9-3-1"
+   ]
+  },
+  {
+   "id": "na:g10-0-0",
+   "group": "Não feito",
+   "text": "Promotora distribuindo o lenço íntimo",
+   "done": false,
+   "boxes": [
+    "g10-0-0",
+    "g10-0-1"
+   ]
+  },
+  {
+   "id": "na:g10-1-0",
+   "group": "Não feito",
+   "text": "Display completo e organizado",
+   "done": false,
+   "boxes": [
+    "g10-1-0",
+    "g10-1-1"
+   ]
+  },
+  {
+   "id": "na:g10-2-0",
+   "group": "Não feito",
+   "text": "Sampling CB Skin",
+   "done": false,
+   "boxes": [
+    "g10-2-0",
+    "g10-2-1",
+    "g10-2-2"
+   ]
+  },
+  {
+   "id": "na:g10-3-0",
+   "group": "Não feito",
+   "text": "Brindes com a marca",
+   "done": false,
+   "boxes": [
+    "g10-3-0"
+   ]
+  },
+  {
+   "id": "na:g11-0-0",
+   "group": "Não feito",
+   "text": "Pai ou mãe com criança no colo",
+   "done": false,
+   "boxes": [
+    "g11-0-0",
+    "g11-0-1"
+   ]
+  },
+  {
+   "id": "na:g11-1-0",
+   "group": "Não feito",
+   "text": "Pai e filha sorrindo para a câmera",
+   "done": false,
+   "boxes": [
+    "g11-1-0"
+   ]
+  },
+  {
+   "id": "na:g11-2-0",
+   "group": "Não feito",
+   "text": "Casal dançando junto",
+   "done": false,
+   "boxes": [
+    "g11-2-0",
+    "g11-2-1",
+    "g11-2-2"
+   ]
+  },
+  {
+   "id": "na:g11-3-0",
+   "group": "Não feito",
+   "text": "Casal abraçado dançando",
+   "done": false,
+   "boxes": [
+    "g11-3-0",
+    "g11-3-1"
+   ]
+  },
+  {
+   "id": "na:g11-4-0",
+   "group": "Não feito",
+   "text": "Amigas rindo em plano médio",
+   "done": false,
+   "boxes": [
+    "g11-4-0",
+    "g11-4-1",
+    "g11-4-2"
+   ]
+  },
+  {
+   "id": "na:g11-5-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo em close, câmera baixa",
+   "done": false,
+   "boxes": [
+    "g11-5-0",
+    "g11-5-1",
+    "g11-5-2"
+   ]
+  },
+  {
+   "id": "na:g11-6-0",
+   "group": "Não feito",
+   "text": "Braços pro alto e dança livre",
+   "done": false,
+   "boxes": [
+    "g11-6-0",
+    "g11-6-1",
+    "g11-6-2"
+   ]
+  },
+  {
+   "id": "na:g11-7-0",
+   "group": "Não feito",
+   "text": "Chapéu country e dança animada",
+   "done": false,
+   "boxes": [
+    "g11-7-0",
+    "g11-7-1"
+   ]
+  },
+  {
+   "id": "na:g11-8-0",
+   "group": "Não feito",
+   "text": "Sorrindo para a câmera, fundo desfocado",
+   "done": false,
+   "boxes": [
+    "g11-8-0",
+    "g11-8-1"
+   ]
+  },
+  {
+   "id": "na:g11-9-0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta",
+   "done": false,
+   "boxes": [
+    "g11-9-0"
+   ]
+  },
+  {
+   "id": "na:g11-10-0",
+   "group": "Não feito",
+   "text": "Amigos brindando copos",
+   "done": false,
+   "boxes": [
+    "g11-10-0",
+    "g11-10-1",
+    "g11-10-2"
+   ]
+  },
+  {
+   "id": "na:g11-11-0",
+   "group": "Não feito",
+   "text": "Artistas de rua e personagens",
+   "done": false,
+   "boxes": [
+    "g11-11-0",
+    "g11-11-1"
+   ]
+  },
+  {
+   "id": "na:g12-0-0",
+   "group": "Não feito",
+   "text": "21h00 · Warm-up (set pronto)",
+   "done": false,
+   "boxes": [
+    "g12-0-0",
+    "g12-0-1"
+   ]
+  },
+  {
+   "id": "na:g12-1-0",
+   "group": "Não feito",
+   "text": "21h30 às 23h · Gabriel Melo, acústico",
+   "done": false,
+   "boxes": [
+    "g12-1-0",
+    "g12-1-1",
+    "g12-1-2"
+   ]
+  },
+  {
+   "id": "na:g12-2-0",
+   "group": "Não feito",
+   "text": "23h às 0h30 · DJ Sarkis, set da virada",
+   "done": false,
+   "boxes": [
+    "g12-2-0",
+    "g12-2-1",
+    "g12-2-2"
+   ]
+  },
+  {
+   "id": "na:g12-3-0",
+   "group": "Não feito",
+   "text": "0h30 às 1h45 · Em Cima da Hora, samba",
+   "done": false,
+   "boxes": [
+    "g12-3-0",
+    "g12-3-1",
+    "g12-3-2"
+   ]
+  },
+  {
+   "id": "na:g12-4-0",
+   "group": "Não feito",
+   "text": "1h45 às 2h30 · DJ Sarkis, open format",
+   "done": false,
+   "boxes": [
+    "g12-4-0",
+    "g12-4-1"
+   ]
+  },
+  {
+   "id": "na:g12-5-0",
+   "group": "Não feito",
+   "text": "2h30 às 3h45 · Em Cima da Hora, pagode",
+   "done": false,
+   "boxes": [
+    "g12-5-0",
+    "g12-5-1",
+    "g12-5-2"
+   ]
+  },
+  {
+   "id": "na:g12-6-0",
+   "group": "Não feito",
+   "text": "3h45 às 5h · Sarkis, eletrônico",
+   "done": false,
+   "boxes": [
+    "g12-6-0",
+    "g12-6-1"
+   ]
+  },
+  {
+   "id": "na:g12-7-0",
+   "group": "Não feito",
+   "text": "Pista cheia vista do fundo",
+   "done": false,
+   "boxes": [
+    "g12-7-0",
+    "g12-7-1"
+   ]
+  },
+  {
+   "id": "na:g13-0-0",
+   "group": "Não feito",
+   "text": "Aérea da estrutura de dia",
+   "done": false,
+   "boxes": [
+    "g13-0-0"
+   ]
+  },
+  {
+   "id": "na:g13-1-0",
+   "group": "Não feito",
+   "text": "Aérea da estrutura à noite",
+   "done": false,
+   "boxes": [
+    "g13-1-0"
+   ]
+  },
+  {
+   "id": "na:g13-2-0",
+   "group": "Não feito",
+   "text": "Multidão vista de cima",
+   "done": false,
+   "boxes": [
+    "g13-2-0",
+    "g13-2-1"
+   ]
+  },
+  {
+   "id": "na:g13-3-0",
+   "group": "Não feito",
+   "text": "Pista cheia em grande angular",
+   "done": false,
+   "boxes": [
+    "g13-3-0",
+    "g13-3-1"
+   ]
+  },
+  {
+   "id": "na:g13-4-0",
+   "group": "Não feito",
+   "text": "Palco com luz e público",
+   "done": false,
+   "boxes": [
+    "g13-4-0",
+    "g13-4-1"
+   ]
+  },
+  {
+   "id": "na:g13-5-0",
+   "group": "Não feito",
+   "text": "Montagem da estrutura",
+   "done": false,
+   "boxes": [
+    "g13-5-0",
+    "g13-5-1",
+    "g13-5-2"
+   ]
+  },
+  {
+   "id": "na:g13-6-0",
+   "group": "Não feito",
+   "text": "Equipe PHE e staff trabalhando",
+   "done": false,
+   "boxes": [
+    "g13-6-0",
+    "g13-6-1",
+    "g13-6-2"
+   ]
+  },
+  {
+   "id": "na:g13-7-0",
+   "group": "Não feito",
+   "text": "Fila e fluxo de gente na entrada",
+   "done": false,
+   "boxes": [
+    "g13-7-0",
+    "g13-7-1"
+   ]
+  },
+  {
+   "id": "na:g13-8-0",
+   "group": "Não feito",
+   "text": "Bares e cozinhas movimentados",
+   "done": false,
+   "boxes": [
+    "g13-8-0",
+    "g13-8-1"
+   ]
+  },
+  {
+   "id": "na:g13-9-0",
+   "group": "Não feito",
+   "text": "Estacionamento e chegada dos carros",
+   "done": false,
+   "boxes": [
+    "g13-9-0"
+   ]
+  },
+  {
+   "id": "na:g13-10-0",
+   "group": "Não feito",
+   "text": "Relógio ou telão da contagem regressiva",
+   "done": false,
+   "boxes": [
+    "g13-10-0"
+   ]
+  },
+  {
+   "id": "na:g13-11-0",
+   "group": "Não feito",
+   "text": "Fogos da virada em plano aberto",
+   "done": false,
+   "boxes": [
+    "g13-11-0",
+    "g13-11-1"
+   ]
+  },
+  {
+   "id": "na:g13-12-0",
+   "group": "Não feito",
+   "text": "Abraços e brindes na virada",
+   "done": false,
+   "boxes": [
+    "g13-12-0",
+    "g13-12-1"
+   ]
+  },
+  {
+   "id": "na:g13-13-0",
+   "group": "Não feito",
+   "text": "Logo da PHE em uso",
+   "done": false,
+   "boxes": [
+    "g13-13-0",
+    "g13-13-1"
+   ]
+  },
+  {
+   "id": "na:g13-14-0",
+   "group": "Não feito",
+   "text": "Pista esvaziando ao fim da noite",
+   "done": false,
+   "boxes": [
+    "g13-14-0"
+   ]
+  },
+  {
+   "id": "na:g14-0-0",
+   "group": "Não feito",
+   "text": "Garden by Sol",
+   "done": false,
+   "boxes": [
+    "g14-0-0",
+    "g14-0-1"
+   ]
+  },
+  {
+   "id": "na:g14-1-0",
+   "group": "Não feito",
+   "text": "Close do rótulo na mão",
+   "done": false,
+   "boxes": [
+    "g14-1-0",
+    "g14-1-1"
+   ]
+  },
+  {
+   "id": "na:g14-2-0",
+   "group": "Não feito",
+   "text": "Produto no gelo ou balde",
+   "done": false,
+   "boxes": [
+    "g14-2-0"
+   ]
+  },
+  {
+   "id": "na:g14-3-0",
+   "group": "Não feito",
+   "text": "Abrindo a lata ou garrafa",
+   "done": false,
+   "boxes": [
+    "g14-3-0"
+   ]
+  },
+  {
+   "id": "na:g14-4-0",
+   "group": "Não feito",
+   "text": "Servindo no copo oficial do evento",
+   "done": false,
+   "boxes": [
+    "g14-4-0",
+    "g14-4-1",
+    "g14-4-2"
+   ]
+  },
+  {
+   "id": "na:g14-5-0",
+   "group": "Não feito",
+   "text": "Produto no bar com cenografia",
+   "done": false,
+   "boxes": [
+    "g14-5-0",
+    "g14-5-1"
+   ]
+  },
+  {
+   "id": "na:g14-6-0",
+   "group": "Não feito",
+   "text": "Copo da marca em close",
+   "done": false,
+   "boxes": [
+    "g14-6-0"
+   ]
+  },
+  {
+   "id": "na:g14-7-0",
+   "group": "Não feito",
+   "text": "Letreiro ou stand da marca",
+   "done": false,
+   "boxes": [
+    "g14-7-0",
+    "g14-7-1"
+   ]
+  },
+  {
+   "id": "na:g14-8-0",
+   "group": "Não feito",
+   "text": "Inflável ou peça gigante do produto",
+   "done": false,
+   "boxes": [
+    "g14-8-0"
+   ]
+  },
+  {
+   "id": "na:g14-9-0",
+   "group": "Não feito",
+   "text": "Produto na lente tubo, efeito vórtice",
+   "done": false,
+   "boxes": [
+    "g14-9-0"
+   ]
+  },
+  {
+   "id": "na:g14-10-0",
+   "group": "Não feito",
+   "text": "Linha de produtos alinhada na bancada",
+   "done": false,
+   "boxes": [
+    "g14-10-0",
+    "g14-10-1"
+   ]
+  },
+  {
+   "id": "na:g14-11-0",
+   "group": "Não feito",
+   "text": "Copo cheio ou respingando",
+   "done": false,
+   "boxes": [
+    "g14-11-0"
+   ]
+  },
+  {
+   "id": "na:g14-12-0",
+   "group": "Não feito",
+   "text": "Bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "g14-12-0"
+   ]
+  },
+  {
+   "id": "na:g14-13-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo com o produto colado",
+   "done": false,
+   "boxes": [
+    "g14-13-0",
+    "g14-13-1",
+    "g14-13-2"
+   ]
+  },
+  {
+   "id": "na:g14-14-0",
+   "group": "Não feito",
+   "text": "Dupla ou casal com o produto",
+   "done": false,
+   "boxes": [
+    "g14-14-0",
+    "g14-14-1"
+   ]
+  },
+  {
+   "id": "na:g14-15-0",
+   "group": "Não feito",
+   "text": "Brinde com o produto",
+   "done": false,
+   "boxes": [
+    "g14-15-0",
+    "g14-15-1"
+   ]
+  },
+  {
+   "id": "na:g14-16-0",
+   "group": "Não feito",
+   "text": "Servindo o produto pra alguém",
+   "done": false,
+   "boxes": [
+    "g14-16-0",
+    "g14-16-1"
+   ]
+  },
+  {
+   "id": "na:g14-17-0",
+   "group": "Não feito",
+   "text": "Produto em primeiro plano, amigos ao fundo",
+   "done": false,
+   "boxes": [
+    "g14-17-0",
+    "g14-17-1"
+   ]
+  },
+  {
+   "id": "na:g14-18-0",
+   "group": "Não feito",
+   "text": "Produto erguido no meio da galera",
+   "done": false,
+   "boxes": [
+    "g14-18-0"
+   ]
+  },
+  {
+   "id": "na:g14-19-0",
+   "group": "Não feito",
+   "text": "Bebendo direto do produto",
+   "done": false,
+   "boxes": [
+    "g14-19-0"
+   ]
+  },
+  {
+   "id": "na:g14-20-0",
+   "group": "Não feito",
+   "text": "Dançando com o produto na mão",
+   "done": false,
+   "boxes": [
+    "g14-20-0"
+   ]
+  },
+  {
+   "id": "na:g14-21-0",
+   "group": "Não feito",
+   "text": "Staff da marca mostrando o produto pra câmera",
+   "done": false,
+   "boxes": [
+    "g14-21-0"
+   ]
+  },
+  {
+   "id": "na:g14-22-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo ou gargalhando, close",
+   "done": false,
+   "boxes": [
+    "g14-22-0",
+    "g14-22-1",
+    "g14-22-2",
+    "g14-22-3"
+   ]
+  },
+  {
+   "id": "na:g14-23-0",
+   "group": "Não feito",
+   "text": "Casal se beijando ou dançando junto",
+   "done": false,
+   "boxes": [
+    "g14-23-0"
+   ]
+  },
+  {
+   "id": "na:g14-24-0",
+   "group": "Não feito",
+   "text": "Câmera de cima ou de baixo na galera",
+   "done": false,
+   "boxes": [
+    "g14-24-0"
+   ]
+  },
+  {
+   "id": "na:g14-25-0",
+   "group": "Não feito",
+   "text": "Pista cheia em movimento",
+   "done": false,
+   "boxes": [
+    "g14-25-0"
+   ]
+  },
+  {
+   "id": "na:g14-26-0",
+   "group": "Não feito",
+   "text": "DJ no palco",
+   "done": false,
+   "boxes": [
+    "g14-26-0"
+   ]
+  },
+  {
+   "id": "na:g14-27-0",
+   "group": "Não feito",
+   "text": "Detalhes: pulseira, copo, body paint",
+   "done": false,
+   "boxes": [
+    "g14-27-0",
+    "g14-27-1"
+   ]
+  },
+  {
+   "id": "na:g14-28-0",
+   "group": "Não feito",
+   "text": "Passada rápida em pessoas",
+   "done": false,
+   "boxes": [
+    "g14-28-0"
+   ]
+  },
+  {
+   "id": "na:g14-29-0",
+   "group": "Não feito",
+   "text": "Amigos olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "g14-29-0"
+   ]
+  },
+  {
+   "id": "na:g14-30-0",
+   "group": "Não feito",
+   "text": "Fogos no céu",
+   "done": false,
+   "boxes": [
+    "g14-30-0"
+   ]
+  },
+  {
+   "id": "na:g14-31-0",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo",
+   "done": false,
+   "boxes": [
+    "g14-31-0",
+    "g14-31-1"
+   ]
+  },
+  {
+   "id": "na:g14-32-0",
+   "group": "Não feito",
+   "text": "Cabelo em movimento na dança, close",
+   "done": false,
+   "boxes": [
+    "g14-32-0"
+   ]
+  },
+  {
+   "id": "na:g14-33-0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta, grande angular",
+   "done": false,
+   "boxes": [
+    "g14-33-0"
+   ]
+  },
+  {
+   "id": "na:g14-34-0",
+   "group": "Não feito",
+   "text": "Apontando ou mandando beijo pra câmera",
+   "done": false,
+   "boxes": [
+    "g14-34-0"
+   ]
+  },
+  {
+   "id": "na:g14-35-0",
+   "group": "Não feito",
+   "text": "Pés e pernas dançando",
+   "done": false,
+   "boxes": [
+    "g14-35-0"
+   ]
+  },
+  {
+   "id": "na:g14-36-0",
+   "group": "Não feito",
+   "text": "Galera na grade, mãos pro alto",
+   "done": false,
+   "boxes": [
+    "g14-36-0"
+   ]
+  },
+  {
+   "id": "na:g14-37-0",
+   "group": "Não feito",
+   "text": "Homem mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "g14-37-0"
+   ]
+  },
+  {
+   "id": "na:g15-0-0",
+   "group": "Não feito",
+   "text": "Carrinho Ramazzotti",
+   "done": false,
+   "boxes": [
+    "g15-0-0",
+    "g15-0-1"
+   ]
+  },
+  {
+   "id": "na:g15-1-0",
+   "group": "Não feito",
+   "text": "Close do rótulo na mão",
+   "done": false,
+   "boxes": [
+    "g15-1-0",
+    "g15-1-1"
+   ]
+  },
+  {
+   "id": "na:g15-2-0",
+   "group": "Não feito",
+   "text": "Produto no gelo ou balde",
+   "done": false,
+   "boxes": [
+    "g15-2-0"
+   ]
+  },
+  {
+   "id": "na:g15-3-0",
+   "group": "Não feito",
+   "text": "Abrindo a lata ou garrafa",
+   "done": false,
+   "boxes": [
+    "g15-3-0"
+   ]
+  },
+  {
+   "id": "na:g15-4-0",
+   "group": "Não feito",
+   "text": "Servindo no copo oficial do evento",
+   "done": false,
+   "boxes": [
+    "g15-4-0",
+    "g15-4-1",
+    "g15-4-2"
+   ]
+  },
+  {
+   "id": "na:g15-5-0",
+   "group": "Não feito",
+   "text": "Produto no bar com cenografia",
+   "done": false,
+   "boxes": [
+    "g15-5-0",
+    "g15-5-1"
+   ]
+  },
+  {
+   "id": "na:g15-6-0",
+   "group": "Não feito",
+   "text": "Copo da marca em close",
+   "done": false,
+   "boxes": [
+    "g15-6-0"
+   ]
+  },
+  {
+   "id": "na:g15-7-0",
+   "group": "Não feito",
+   "text": "Letreiro ou stand da marca",
+   "done": false,
+   "boxes": [
+    "g15-7-0",
+    "g15-7-1"
+   ]
+  },
+  {
+   "id": "na:g15-8-0",
+   "group": "Não feito",
+   "text": "Inflável ou peça gigante do produto",
+   "done": false,
+   "boxes": [
+    "g15-8-0"
+   ]
+  },
+  {
+   "id": "na:g15-9-0",
+   "group": "Não feito",
+   "text": "Produto na lente tubo, efeito vórtice",
+   "done": false,
+   "boxes": [
+    "g15-9-0"
+   ]
+  },
+  {
+   "id": "na:g15-10-0",
+   "group": "Não feito",
+   "text": "Linha de produtos alinhada na bancada",
+   "done": false,
+   "boxes": [
+    "g15-10-0",
+    "g15-10-1"
+   ]
+  },
+  {
+   "id": "na:g15-11-0",
+   "group": "Não feito",
+   "text": "Copo cheio ou respingando",
+   "done": false,
+   "boxes": [
+    "g15-11-0"
+   ]
+  },
+  {
+   "id": "na:g15-12-0",
+   "group": "Não feito",
+   "text": "Bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "g15-12-0"
+   ]
+  },
+  {
+   "id": "na:g15-13-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo com o produto colado",
+   "done": false,
+   "boxes": [
+    "g15-13-0",
+    "g15-13-1",
+    "g15-13-2"
+   ]
+  },
+  {
+   "id": "na:g15-14-0",
+   "group": "Não feito",
+   "text": "Dupla ou casal com o produto",
+   "done": false,
+   "boxes": [
+    "g15-14-0",
+    "g15-14-1"
+   ]
+  },
+  {
+   "id": "na:g15-15-0",
+   "group": "Não feito",
+   "text": "Brinde com o produto",
+   "done": false,
+   "boxes": [
+    "g15-15-0",
+    "g15-15-1"
+   ]
+  },
+  {
+   "id": "na:g15-16-0",
+   "group": "Não feito",
+   "text": "Servindo o produto pra alguém",
+   "done": false,
+   "boxes": [
+    "g15-16-0",
+    "g15-16-1"
+   ]
+  },
+  {
+   "id": "na:g15-17-0",
+   "group": "Não feito",
+   "text": "Produto em primeiro plano, amigos ao fundo",
+   "done": false,
+   "boxes": [
+    "g15-17-0",
+    "g15-17-1"
+   ]
+  },
+  {
+   "id": "na:g15-18-0",
+   "group": "Não feito",
+   "text": "Produto erguido no meio da galera",
+   "done": false,
+   "boxes": [
+    "g15-18-0"
+   ]
+  },
+  {
+   "id": "na:g15-19-0",
+   "group": "Não feito",
+   "text": "Bebendo direto do produto",
+   "done": false,
+   "boxes": [
+    "g15-19-0"
+   ]
+  },
+  {
+   "id": "na:g15-20-0",
+   "group": "Não feito",
+   "text": "Dançando com o produto na mão",
+   "done": false,
+   "boxes": [
+    "g15-20-0"
+   ]
+  },
+  {
+   "id": "na:g15-21-0",
+   "group": "Não feito",
+   "text": "Staff da marca mostrando o produto pra câmera",
+   "done": false,
+   "boxes": [
+    "g15-21-0"
+   ]
+  },
+  {
+   "id": "na:g15-22-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo ou gargalhando, close",
+   "done": false,
+   "boxes": [
+    "g15-22-0",
+    "g15-22-1",
+    "g15-22-2",
+    "g15-22-3"
+   ]
+  },
+  {
+   "id": "na:g15-23-0",
+   "group": "Não feito",
+   "text": "Casal se beijando ou dançando junto",
+   "done": false,
+   "boxes": [
+    "g15-23-0"
+   ]
+  },
+  {
+   "id": "na:g15-24-0",
+   "group": "Não feito",
+   "text": "Câmera de cima ou de baixo na galera",
+   "done": false,
+   "boxes": [
+    "g15-24-0"
+   ]
+  },
+  {
+   "id": "na:g15-25-0",
+   "group": "Não feito",
+   "text": "Pista cheia em movimento",
+   "done": false,
+   "boxes": [
+    "g15-25-0"
+   ]
+  },
+  {
+   "id": "na:g15-26-0",
+   "group": "Não feito",
+   "text": "DJ no palco",
+   "done": false,
+   "boxes": [
+    "g15-26-0"
+   ]
+  },
+  {
+   "id": "na:g15-27-0",
+   "group": "Não feito",
+   "text": "Detalhes: pulseira, copo, body paint",
+   "done": false,
+   "boxes": [
+    "g15-27-0",
+    "g15-27-1"
+   ]
+  },
+  {
+   "id": "na:g15-28-0",
+   "group": "Não feito",
+   "text": "Passada rápida em pessoas",
+   "done": false,
+   "boxes": [
+    "g15-28-0"
+   ]
+  },
+  {
+   "id": "na:g15-29-0",
+   "group": "Não feito",
+   "text": "Amigos olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "g15-29-0"
+   ]
+  },
+  {
+   "id": "na:g15-30-0",
+   "group": "Não feito",
+   "text": "Fogos no céu",
+   "done": false,
+   "boxes": [
+    "g15-30-0"
+   ]
+  },
+  {
+   "id": "na:g15-31-0",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo",
+   "done": false,
+   "boxes": [
+    "g15-31-0",
+    "g15-31-1"
+   ]
+  },
+  {
+   "id": "na:g15-32-0",
+   "group": "Não feito",
+   "text": "Cabelo em movimento na dança, close",
+   "done": false,
+   "boxes": [
+    "g15-32-0"
+   ]
+  },
+  {
+   "id": "na:g15-33-0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta, grande angular",
+   "done": false,
+   "boxes": [
+    "g15-33-0"
+   ]
+  },
+  {
+   "id": "na:g15-34-0",
+   "group": "Não feito",
+   "text": "Apontando ou mandando beijo pra câmera",
+   "done": false,
+   "boxes": [
+    "g15-34-0"
+   ]
+  },
+  {
+   "id": "na:g15-35-0",
+   "group": "Não feito",
+   "text": "Pés e pernas dançando",
+   "done": false,
+   "boxes": [
+    "g15-35-0"
+   ]
+  },
+  {
+   "id": "na:g15-36-0",
+   "group": "Não feito",
+   "text": "Galera na grade, mãos pro alto",
+   "done": false,
+   "boxes": [
+    "g15-36-0"
+   ]
+  },
+  {
+   "id": "na:g15-37-0",
+   "group": "Não feito",
+   "text": "Homem mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "g15-37-0"
+   ]
+  },
+  {
+   "id": "na:g16-0-0",
+   "group": "Não feito",
+   "text": "Letreiro e logo do evento, limpos",
+   "done": false,
+   "boxes": [
+    "g16-0-0",
+    "g16-0-1"
+   ]
+  },
+  {
+   "id": "na:g16-1-0",
+   "group": "Não feito",
+   "text": "Placas e painéis dos patrocinadores, de frente",
+   "done": false,
+   "boxes": [
+    "g16-1-0",
+    "g16-1-1",
+    "g16-1-2"
+   ]
+  },
+  {
+   "id": "na:g16-2-0",
+   "group": "Não feito",
+   "text": "Câmera atravessando o letreiro",
+   "done": false,
+   "boxes": [
+    "g16-2-0"
+   ]
+  },
+  {
+   "id": "na:g16-3-0",
+   "group": "Não feito",
+   "text": "Pessoa sozinha em plano fixo",
+   "done": false,
+   "boxes": [
+    "g16-3-0",
+    "g16-3-1"
+   ]
+  },
+  {
+   "id": "na:g16-4-0",
+   "group": "Não feito",
+   "text": "Produto sozinho girando",
+   "done": false,
+   "boxes": [
+    "g16-4-0",
+    "g16-4-1"
+   ]
+  },
+  {
+   "id": "na:g16-5-0",
+   "group": "Não feito",
+   "text": "Pista em plano fixo e longo",
+   "done": false,
+   "boxes": [
+    "g16-5-0",
+    "g16-5-1"
+   ]
+  },
+  {
+   "id": "na:g16-6-0",
+   "group": "Não feito",
+   "text": "Gesto cobrindo a lente",
+   "done": false,
+   "boxes": [
+    "g16-6-0",
+    "g16-6-1",
+    "g16-6-2",
+    "g16-6-3"
+   ]
+  },
+  {
+   "id": "na:g16-7-0",
+   "group": "Não feito",
+   "text": "Chicote entre retratos",
+   "done": false,
+   "boxes": [
+    "g16-7-0",
+    "g16-7-1",
+    "g16-7-2"
+   ]
+  },
+  {
+   "id": "na:g16-8-0",
+   "group": "Não feito",
+   "text": "Voo ou travelling pela pista",
+   "done": false,
+   "boxes": [
+    "g16-8-0"
+   ]
+  },
+  {
+   "id": "na:g16-9-0",
+   "group": "Não feito",
+   "text": "Foco que chega",
+   "done": false,
+   "boxes": [
+    "g16-9-0",
+    "g16-9-1"
+   ]
+  },
+  {
+   "id": "na:g16-10-0",
+   "group": "Não feito",
+   "text": "Câmera deslizando com primeiro plano",
+   "done": false,
+   "boxes": [
+    "g16-10-0",
+    "g16-10-1"
+   ]
+  },
+  {
+   "id": "na:g16-11-0",
+   "group": "Não feito",
+   "text": "Do dia para a noite, enquadramento fixo",
+   "done": false,
+   "boxes": [
+    "g16-11-0"
+   ]
   }
- ]
+ ],
+ "syncItems": true
 }

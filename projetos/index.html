@@ -47,7 +47,7 @@ h3.grp{margin:44px 0 16px;font-size:12px;letter-spacing:.16em;text-transform:upp
 <script>
 document.querySelectorAll('.pj-p[data-slug]').forEach(async el=>{try{
 const r=await fetch('/api/checklist?slug='+el.dataset.slug,{cache:'no-store',headers:{'x-roteiro-senha':'107'}});if(!r.ok)throw 0;
-const d=await r.json();const it=d.items.filter(i=>!i.editable);const done=it.filter(i=>i.done).length;
+const d=await r.json();const it=d.items.filter(i=>!i.editable&&i.group!=='Não feito');const res=new Set(it.filter(i=>i.done).map(i=>i.id));d.items.filter(i=>i.group==='Não feito'&&i.done).forEach(n=>(n.boxes||[]).forEach(b=>res.add(b)));const done=res.size;
 el.querySelector('i').style.setProperty('--w',(it.length?done/it.length*100:0)+'%');el.querySelector('b').textContent=done+' / '+it.length+' takes'}catch(e){el.querySelector('b').textContent='Abrir checklist'}});
 </script>
 </body></html>
