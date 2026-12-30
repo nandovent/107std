@@ -19,7 +19,7 @@
 <body class="cenas">
 <div class="lock" role="dialog" aria-modal="true" aria-label="Acesso"><form class="lock-card" id="lock-form"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"><h1>Cenas · Baile da Virada</h1><p>Digite a senha enviada junto com o link.</p><div class="lock-row"><input id="lock-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="Senha" placeholder="Senha"><button class="btn" type="submit">Entrar</button></div><div class="lock-error" id="lock-error" role="alert"></div></form></div>
 <header class="nav proposal-nav" data-nav><div class="nav-inner">
-<a class="nav-logo" href="/projetos/" aria-label="Projetos 107 Studios"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios" width="86" height="44"></a>
+<a class="nav-logo" href="/projetos/" data-reload aria-label="Projetos 107 Studios"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios" width="86" height="44"></a>
 </div></header>
 <div class="ck-bar"><div class="wrap ck-top"><div class="ck-prog" aria-live="polite"><div class="track"><div class="fill" id="fill"></div></div><b id="ptxt">0 / 361 takes</b></div><label class="sw"><input type="checkbox" id="allmv"><span>Ver em movimento</span></label></div>
 <nav class="ck-chips wrap" aria-label="Seções"><a href="#resumo">Resumo</a><a href="#g1">Aéreas</a><a href="#g2">Chegada</a><a href="#g3">Marcas</a><a href="#g4">1 Jim Beam</a><a href="#g5">2 Kids</a><a href="#g6">3 Garden</a><a href="#g7">4 Alimentação</a><a href="#g8">5 Fogos</a><a href="#g9">6 Ramazzotti</a><a href="#g10">7 Banheiro</a><a href="#g11">Pista</a><a href="#g12">Palco</a><a href="#g13">PHE inst.</a><a href="#g14">Pílula Sol</a><a href="#g15">Pílula Ramazzotti</a><a href="#g16">Edição</a></nav></div>
@@ -52,7 +52,7 @@
 </div>
 <section class="wrap ck-notes"><div class="section-head"><span class="eyebrow">Observações</span></div><ul><li>Pílulas e PHE institucional definidas na descrição das cápsulas: Baile (Sol e Ramazzotti) e PHE (um institucional gravado no Baile e no Campeche).</li><li>Base: briefing interno do Baile da Virada 27 e os aftermovies do Baile de 2026, 2025 e 2023. Valores de ingresso e plano de mídia do briefing ficaram de fora.</li><li>Sem referência nossa: Absolut (só o letreiro), Ramazzotti, Red Bull no gelo, Coca-Cola, Garibaldi, Kids, Garden, lounge Jim Beam e carrinho Ramazzotti.</li><li>O Instagram do @obaile não foi analisado.</li></ul></section>
 </main>
-<footer class="footer"><span>© 107 Studios</span><span>Atualizado em 30/12/2026</span><a href="/projetos/">Todos os projetos</a></footer>
+<footer class="footer"><span>© 107 Studios</span><span>Atualizado em 30/12/2026</span><a href="/projetos/" data-reload>Todos os projetos</a></footer>
 <span class="ck-status" id="ck-status" role="status">Carregando…</span>
 <script>(()=>{const f=document.getElementById('lock-form'),i=document.getElementById('lock-pass'),e=document.getElementById('lock-error');if(!document.documentElement.classList.contains('locked'))return;setTimeout(()=>i.focus(),50);f.addEventListener('submit',ev=>{ev.preventDefault();if(i.value.trim()==='107'){try{sessionStorage.setItem('107-proposta','ok')}catch(_){}document.documentElement.classList.remove('locked');scrollTo(0,0)}else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}})})();</script>
 <script>

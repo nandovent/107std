@@ -19,7 +19,7 @@
 <body class="cenas">
 <div class="lock" role="dialog" aria-modal="true" aria-label="Acesso"><form class="lock-card" id="lock-form"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios"><h1>Cenas · Réveillon Campeche</h1><p>Digite a senha enviada junto com o link.</p><div class="lock-row"><input id="lock-pass" type="password" inputmode="numeric" autocomplete="off" aria-label="Senha" placeholder="Senha"><button class="btn" type="submit">Entrar</button></div><div class="lock-error" id="lock-error" role="alert"></div></form></div>
 <header class="nav proposal-nav" data-nav><div class="nav-inner">
-<a class="nav-logo" href="/projetos/" aria-label="Projetos 107 Studios"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios" width="86" height="44"></a>
+<a class="nav-logo" href="/projetos/" data-reload aria-label="Projetos 107 Studios"><img src="/assets/images/logo-vertical-offwhite.png" alt="107 Studios" width="86" height="44"></a>
 </div></header>
 <div class="ck-bar"><div class="wrap ck-top"><div class="ck-prog" aria-live="polite"><div class="track"><div class="fill" id="fill"></div></div><b id="ptxt">0 / 333 takes</b></div><label class="sw"><input type="checkbox" id="allmv"><span>Ver em movimento</span></label></div>
 <nav class="ck-chips wrap" aria-label="Seções"><a href="#resumo">Resumo</a><a href="#c1">Aéreas</a><a href="#c2">Chegada</a><a href="#c3">Marcas</a><a href="#c4">1 Bares</a><a href="#c5">2 Alimentação</a><a href="#c6">3 Fogos</a><a href="#c7">4 Absolut</a><a href="#c8">5 Banheiro</a><a href="#c9">Pessoas</a><a href="#c10">Palco</a><a href="#c11">PHE inst.</a><a href="#c12">Pílula Jim Beam</a><a href="#c13">Pílula CB Skin</a><a href="#c14">Edição</a></nav></div>
@@ -52,7 +52,7 @@
 </div>
 <section class="wrap ck-notes"><div class="section-head"><span class="eyebrow">Observações</span></div><ul><li>Pílulas e PHE institucional definidas na descrição das cápsulas: Campeche (CB Skin e Jim Beam) e PHE (um institucional gravado no Campeche e no Baile).</li><li>Base: briefing interno do Réveillon Campeche 27. Valores de ingresso, plano de mídia e orçamento ficaram de fora.</li><li>Referências: aftermovies e pílulas do Imagina na Praia (2023 a 2025), aftermovies do Baile da Virada (2023, 2025 e 2026), vídeos de patrocinadores da Bye (Jim Beam, Sol e CB Skin).</li><li>Sem referência nossa: Ramazzotti, Heineken, Coca-Cola, GoGood, pratos do chef Narbal, estrutura do Casa di Praia.</li></ul></section>
 </main>
-<footer class="footer"><span>© 107 Studios</span><span>Atualizado em 30/12/2026</span><a href="/projetos/">Todos os projetos</a></footer>
+<footer class="footer"><span>© 107 Studios</span><span>Atualizado em 30/12/2026</span><a href="/projetos/" data-reload>Todos os projetos</a></footer>
 <span class="ck-status" id="ck-status" role="status">Carregando…</span>
 <script>(()=>{const f=document.getElementById('lock-form'),i=document.getElementById('lock-pass'),e=document.getElementById('lock-error');if(!document.documentElement.classList.contains('locked'))return;setTimeout(()=>i.focus(),50);f.addEventListener('submit',ev=>{ev.preventDefault();if(i.value.trim()==='107'){try{sessionStorage.setItem('107-proposta','ok')}catch(_){}document.documentElement.classList.remove('locked');scrollTo(0,0)}else{e.textContent='Senha incorreta.';f.classList.remove('shake');void f.offsetWidth;f.classList.add('shake');i.select()}})})();</script>
 <script>
