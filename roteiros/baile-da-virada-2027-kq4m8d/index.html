@@ -277,6 +277,19 @@ body.rel-open{overflow:hidden}
 .como li::marker{color:var(--orange);font-weight:900}
 .como b{color:var(--cream);font-weight:800}
 .como em{font-style:normal;color:var(--cream)}
+.refs.gifs{flex-wrap:wrap;gap:10px 8px;align-items:flex-start}
+.refs figure.gf{width:auto;max-width:100%;display:flex;flex-direction:column}
+.refs figure.gf a{display:block;line-height:0}
+.refs figure.gf img{height:160px;width:auto;max-width:100%;object-fit:cover;border-radius:10px;background:#000;display:block}
+.refs figure.gf figcaption{width:0;min-width:100%;white-space:normal;text-align:left;font-size:11px;line-height:1.25;margin-top:4px;overflow:visible}
+.refs figure.gf figcaption b{color:var(--orange);margin-right:4px}
+.refs figure.gf figcaption i{display:block;font-style:normal;opacity:.7}
+.refs figure.gf.nov{width:90px}
+.gf-no{display:flex;flex-direction:column;gap:6px;width:90px;height:160px;align-items:center;justify-content:center;border:1px dashed var(--border);border-radius:10px;color:var(--muted);font:800 11px/1 Montserrat,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+.gf-no b{font-size:22px;color:var(--cream)}
+.row:has(.refs.gifs){grid-template-columns:minmax(0,1fr)}
+.refs figure.gf figcaption i{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:600px){.refs figure.gf img{height:130px}.refs figure.gf.nov{width:80px}.gf-no{width:80px;height:130px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v=21" defer></script>
