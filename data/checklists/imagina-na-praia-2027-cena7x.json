@@ -2502,7 +2502,7 @@
    "id": "na:ms7_0",
    "group": "Não feito",
    "text": "Panorâmica da pista e do palco",
-   "done": false,
+   "done": true,
    "boxes": [
     "ms7_0",
     "ms7_1"
