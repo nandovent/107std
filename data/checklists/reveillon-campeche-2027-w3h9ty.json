@@ -2640,7 +2640,7 @@
    "id": "na:c8-3-0",
    "group": "Não feito",
    "text": "Brindes com a marca",
-   "done": false,
+   "done": true,
    "boxes": [
     "c8-3-0"
    ]
