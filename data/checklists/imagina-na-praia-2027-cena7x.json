@@ -3609,7 +3609,7 @@
    "id": "na:mi3_0",
    "group": "Não feito",
    "text": "Camiseta",
-   "done": false,
+   "done": true,
    "boxes": [
     "mi3_0",
     "mi3_1"
