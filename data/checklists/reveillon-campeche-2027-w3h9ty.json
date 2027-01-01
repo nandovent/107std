@@ -2765,7 +2765,7 @@
    "id": "na:c9-11-0",
    "group": "Não feito",
    "text": "Crianças com os recreadores",
-   "done": false,
+   "done": true,
    "boxes": [
     "c9-11-0",
     "c9-11-1",
