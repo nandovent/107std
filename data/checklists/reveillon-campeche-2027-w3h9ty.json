@@ -2403,7 +2403,7 @@
    "id": "na:c5-4-0",
    "group": "Não feito",
    "text": "Tábua de frutos do mar",
-   "done": true,
+   "done": false,
    "boxes": [
     "c5-4-0",
     "c5-4-1"
