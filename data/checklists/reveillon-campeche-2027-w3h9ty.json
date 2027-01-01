@@ -2869,7 +2869,7 @@
    "id": "na:c11-0-0",
    "group": "Não feito",
    "text": "Aérea da estrutura de dia",
-   "done": false,
+   "done": true,
    "boxes": [
     "c11-0-0"
    ]
