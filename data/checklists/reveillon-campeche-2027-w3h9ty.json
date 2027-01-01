@@ -2629,7 +2629,7 @@
    "id": "na:c8-2-0",
    "group": "Não feito",
    "text": "Sampling CB Skin",
-   "done": false,
+   "done": true,
    "boxes": [
     "c8-2-0",
     "c8-2-1",
