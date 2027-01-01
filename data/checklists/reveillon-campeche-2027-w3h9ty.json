@@ -2296,7 +2296,7 @@
    "id": "na:c3-15-0",
    "group": "Não feito",
    "text": "Coca-Cola e soft drinks",
-   "done": false,
+   "done": true,
    "boxes": [
     "c3-15-0"
    ]
