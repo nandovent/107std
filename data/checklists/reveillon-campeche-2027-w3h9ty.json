@@ -2590,7 +2590,7 @@
    "id": "na:c7-2-0",
    "group": "Não feito",
    "text": "Carrinho em plano aberto",
-   "done": false,
+   "done": true,
    "boxes": [
     "c7-2-0"
    ]
