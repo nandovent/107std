@@ -3116,7 +3116,7 @@
    "id": "na:h_24A1",
    "group": "Não feito",
    "text": "Praia vista de cima, de dia",
-   "done": false,
+   "done": true,
    "boxes": [
     "h_24A1"
    ]
