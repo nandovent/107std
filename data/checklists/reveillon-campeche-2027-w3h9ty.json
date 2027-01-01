@@ -2019,7 +2019,7 @@
    "id": "na:c1-0-0",
    "group": "Não feito",
    "text": "Praia do Campeche vista de cima, de dia",
-   "done": false,
+   "done": true,
    "boxes": [
     "c1-0-0",
     "c1-0-1"
