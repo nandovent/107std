@@ -1,0 +1,3673 @@
+{
+ "groups": [
+  "Aéreas e locação",
+  "Chegada e credenciamento",
+  "Marcas",
+  "1 · Bares dos patrocinadores",
+  "2 · Alimentação VIP by Chef Narbal Correa",
+  "3 · Queima de fogos, baixo ruído",
+  "4 · Carrinho Absolut",
+  "5 · Banheiro feminino Cotton Baby",
+  "Pessoas, casais e famílias",
+  "Palco e atrações",
+  "PHE institucional (Campeche e Baile)",
+  "Pílula Jim Beam (40 s)",
+  "Pílula CB Skin (40 s)",
+  "Planos para a edição",
+  "Não feito"
+ ],
+ "items": [
+  {
+   "id": "c1-0-0",
+   "group": "Aéreas e locação",
+   "text": "Praia do Campeche vista de cima, de dia, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-0-1",
+   "group": "Aéreas e locação",
+   "text": "Praia do Campeche vista de cima, de dia, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-1-0",
+   "group": "Aéreas e locação",
+   "text": "Festa à noite vista do drone, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-1-1",
+   "group": "Aéreas e locação",
+   "text": "Festa à noite vista do drone, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-2-0",
+   "group": "Aéreas e locação",
+   "text": "Multidão vista de cima, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-3-0",
+   "group": "Aéreas e locação",
+   "text": "Fachada e entrada do Casa di Praia, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-3-1",
+   "group": "Aéreas e locação",
+   "text": "Fachada e entrada do Casa di Praia, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-4-0",
+   "group": "Aéreas e locação",
+   "text": "Pés na areia e mar, take 1",
+   "done": false
+  },
+  {
+   "id": "c1-4-1",
+   "group": "Aéreas e locação",
+   "text": "Pés na areia e mar, take 2",
+   "done": false
+  },
+  {
+   "id": "c1-5-0",
+   "group": "Aéreas e locação",
+   "text": "Pista de bike e terreno ao lado, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-0-0",
+   "group": "Chegada e credenciamento",
+   "text": "Portal de entrada, plano aberto à noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-0-1",
+   "group": "Chegada e credenciamento",
+   "text": "Portal de entrada, plano aberto à noite, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-1-0",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 1",
+   "done": true
+  },
+  {
+   "id": "c2-1-1",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-1-2",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseiras penduradas e sendo colocadas, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-2-0",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close nas mãos, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-2-1",
+   "group": "Chegada e credenciamento",
+   "text": "Pulseira em close nas mãos, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-3-0",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-3-1",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-3-2",
+   "group": "Chegada e credenciamento",
+   "text": "Wind banners GoGood, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-4-0",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-4-1",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 2",
+   "done": false
+  },
+  {
+   "id": "c2-4-2",
+   "group": "Chegada e credenciamento",
+   "text": "Backdrop da festa com gente posando, take 3",
+   "done": false
+  },
+  {
+   "id": "c2-5-0",
+   "group": "Chegada e credenciamento",
+   "text": "Copo do evento em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c2-5-1",
+   "group": "Chegada e credenciamento",
+   "text": "Copo do evento em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-0-0",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-0-1",
+   "group": "Marcas",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-1-0",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-1-1",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-1-2",
+   "group": "Marcas",
+   "text": "Jim Beam: copo do patrocinador em close, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-2-0",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-2-1",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-2-2",
+   "group": "Marcas",
+   "text": "Jim Beam: bartender preparando o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-3-0",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-3-1",
+   "group": "Marcas",
+   "text": "Jim Beam: equipe mostrando a garrafa, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-4-0",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-4-1",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-4-2",
+   "group": "Marcas",
+   "text": "Jim Beam: pessoas brindando com o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-5-0",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-5-1",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-5-2",
+   "group": "Marcas",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-6-0",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-6-1",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-6-2",
+   "group": "Marcas",
+   "text": "Beefeater: garrafa e gin tônica pronto, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-7-0",
+   "group": "Marcas",
+   "text": "Beefeater: pessoas com o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-7-1",
+   "group": "Marcas",
+   "text": "Beefeater: pessoas com o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-8-0",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-8-1",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-8-2",
+   "group": "Marcas",
+   "text": "Ramazzotti (médio): spritz em taça, take 3",
+   "done": false
+  },
+  {
+   "id": "c3-9-0",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-9-1",
+   "group": "Marcas",
+   "text": "Ramazzotti: garrafa de frente no bar, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-10-0",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-10-1",
+   "group": "Marcas",
+   "text": "Red Bull (médio): lata na mão, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-11-0",
+   "group": "Marcas",
+   "text": "Red Bull: lata gelada ou no drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-11-1",
+   "group": "Marcas",
+   "text": "Red Bull: lata gelada ou no drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-12-0",
+   "group": "Marcas",
+   "text": "Absolut (carrinho): garrafa e drink pronto, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-12-1",
+   "group": "Marcas",
+   "text": "Absolut (carrinho): garrafa e drink pronto, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-13-0",
+   "group": "Marcas",
+   "text": "Heineken (cerveja do open bar): garrafa ou copo, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-13-1",
+   "group": "Marcas",
+   "text": "Heineken (cerveja do open bar): garrafa ou copo, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-14-0",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 1",
+   "done": false
+  },
+  {
+   "id": "c3-14-1",
+   "group": "Marcas",
+   "text": "Espumante Garibaldi: taça servida, take 2",
+   "done": false
+  },
+  {
+   "id": "c3-15-0",
+   "group": "Marcas",
+   "text": "Coca-Cola e soft drinks, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-0-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-0-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-0-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Foto ampla do espaço ambientado, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-1-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-1-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-1-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Backdrop da marca, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-2-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-2-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-2-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar com drinks, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-3-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-3-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-3-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Copos de cada marca, take 3",
+   "done": false
+  },
+  {
+   "id": "c4-4-0",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 1",
+   "done": false
+  },
+  {
+   "id": "c4-4-1",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 2",
+   "done": false
+  },
+  {
+   "id": "c4-4-2",
+   "group": "1 · Bares dos patrocinadores",
+   "text": "Bar match, avental e bags, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-0-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-0-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-0-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Apresentação das mesas de frios, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-1-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-1-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-1-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha de entradas, 21h à 1h, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-2-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Frutas e queijos com mel direto do favo, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-2-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Frutas e queijos com mel direto do favo, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-3-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-3-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-3-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Live display de ostras e Oyster Man, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-4-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Tábua de frutos do mar, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-4-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Tábua de frutos do mar, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-5-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-5-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-5-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha quente e volantes, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-6-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da sorte (lentilhas), 22h às 2h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-6-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da sorte (lentilhas), 22h às 2h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-7-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Doces a partir das 23h30, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-7-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Doces a partir das 23h30, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-8-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da energia, 2h às 3h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-8-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Ilha da energia, 2h às 3h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-9-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Café da madrugada, 4h às 5h, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-9-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Café da madrugada, 4h às 5h, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-10-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-10-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 2",
+   "done": false
+  },
+  {
+   "id": "c5-10-2",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Garçom servindo e apresentando os pratos, take 3",
+   "done": false
+  },
+  {
+   "id": "c5-11-0",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Chef Narbal e equipe, take 1",
+   "done": false
+  },
+  {
+   "id": "c5-11-1",
+   "group": "2 · Alimentação VIP by Chef Narbal Correa",
+   "text": "Chef Narbal e equipe, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-0-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-0-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-0-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos abrindo no céu, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-1-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos distantes e horizonte, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-1-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fogos distantes e horizonte, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-2-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-2-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-2-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Casal se beijando com fogos atrás, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-3-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-3-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-3-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Taças erguidas e fagulha, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-4-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-4-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-4-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Família ou casal olhando o céu, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-5-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Pessoas filmando os fogos com o celular, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-5-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Pessoas filmando os fogos com o celular, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-6-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 1",
+   "done": false
+  },
+  {
+   "id": "c6-6-1",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 2",
+   "done": false
+  },
+  {
+   "id": "c6-6-2",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Contagem regressiva e gritos, take 3",
+   "done": false
+  },
+  {
+   "id": "c6-7-0",
+   "group": "3 · Queima de fogos, baixo ruído",
+   "text": "Fim da queima: faíscas e fumaça, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-0-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-0-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c7-0-2",
+   "group": "4 · Carrinho Absolut",
+   "text": "Barman fazendo o drink, take 3",
+   "done": false
+  },
+  {
+   "id": "c7-1-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Drinks em taças, barman de avental, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-1-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Drinks em taças, barman de avental, take 2",
+   "done": false
+  },
+  {
+   "id": "c7-2-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Carrinho em plano aberto, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-3-0",
+   "group": "4 · Carrinho Absolut",
+   "text": "Pessoa recebendo e provando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c7-3-1",
+   "group": "4 · Carrinho Absolut",
+   "text": "Pessoa recebendo e provando o drink, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-0-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-0-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Promotora distribuindo o lenço íntimo, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-1-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-1-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Display completo e organizado, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-2-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 1",
+   "done": false
+  },
+  {
+   "id": "c8-2-1",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 2",
+   "done": false
+  },
+  {
+   "id": "c8-2-2",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Sampling CB Skin, take 3",
+   "done": false
+  },
+  {
+   "id": "c8-3-0",
+   "group": "5 · Banheiro feminino Cotton Baby",
+   "text": "Brindes com a marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-0-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-0-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-0-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas rindo e abraçadas, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-1-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-1-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-1-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher sorrindo com o copo, perto da câmera, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-2-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-2-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-2-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Braços pro alto e galera dançando, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-3-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-3-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-3-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher dançando, cabelo em movimento, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-4-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Homem dançando ou mexendo no cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-4-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Homem dançando ou mexendo no cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-5-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-5-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-5-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Casal abraçado ou dançando, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-6-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-6-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-6-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Brinde de copos entre amigos, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-7-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher bebendo com canudo, olhando de lado, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-7-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Mulher bebendo com canudo, olhando de lado, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-8-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Grupo de branco posando, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-8-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Grupo de branco posando, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-9-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas no mar com copos, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-9-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Amigas no mar com copos, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-10-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Pai ou mãe com criança no colo, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-10-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Pai ou mãe com criança no colo, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-11-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 1",
+   "done": false
+  },
+  {
+   "id": "c9-11-1",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 2",
+   "done": false
+  },
+  {
+   "id": "c9-11-2",
+   "group": "Pessoas, casais e famílias",
+   "text": "Crianças com os recreadores, take 3",
+   "done": false
+  },
+  {
+   "id": "c9-12-0",
+   "group": "Pessoas, casais e famílias",
+   "text": "Língua pra fora ou careta, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-0-0",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up, DJ Guile, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-0-1",
+   "group": "Palco e atrações",
+   "text": "21h00 · Warm-up, DJ Guile, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-1-0",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-1-1",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-1-2",
+   "group": "Palco e atrações",
+   "text": "22h às 23h15 · Tentação, samba, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-2-0",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-2-1",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-2-2",
+   "group": "Palco e atrações",
+   "text": "23h15 às 0h30 · DJ Guile, virada, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-3-0",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-3-1",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-3-2",
+   "group": "Palco e atrações",
+   "text": "0h30 às 1h45 · Tentação, pagode, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-4-0",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-4-1",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-4-2",
+   "group": "Palco e atrações",
+   "text": "1h45 às 3h · Sorriso Beats, open format, take 3",
+   "done": false
+  },
+  {
+   "id": "c10-5-0",
+   "group": "Palco e atrações",
+   "text": "3h às 4h · DJ Tuca (Oculto), open format, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-5-1",
+   "group": "Palco e atrações",
+   "text": "3h às 4h · DJ Tuca (Oculto), open format, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-6-0",
+   "group": "Palco e atrações",
+   "text": "4h às 5h · Lange, eletrônico, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-6-1",
+   "group": "Palco e atrações",
+   "text": "4h às 5h · Lange, eletrônico, take 2",
+   "done": false
+  },
+  {
+   "id": "c10-7-0",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 1",
+   "done": false
+  },
+  {
+   "id": "c10-7-1",
+   "group": "Palco e atrações",
+   "text": "Pista cheia vista do fundo, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-0-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Aérea da estrutura de dia, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-1-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Aérea da estrutura à noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-2-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Multidão vista de cima, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-2-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Multidão vista de cima, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-3-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista cheia em grande angular, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-3-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista cheia em grande angular, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-4-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Palco com luz e público, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-4-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Palco com luz e público, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-5-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-5-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-5-2",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Montagem da estrutura, take 3",
+   "done": false
+  },
+  {
+   "id": "c11-6-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-6-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-6-2",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Equipe PHE e staff trabalhando, take 3",
+   "done": false
+  },
+  {
+   "id": "c11-7-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fila e fluxo de gente na entrada, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-7-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fila e fluxo de gente na entrada, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-8-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Bares e cozinhas movimentados, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-8-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Bares e cozinhas movimentados, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-9-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Estacionamento e chegada dos carros, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-10-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Relógio ou telão da contagem regressiva, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-11-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fogos da virada em plano aberto, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-11-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Fogos da virada em plano aberto, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-12-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Abraços e brindes na virada, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-12-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Abraços e brindes na virada, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-13-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Logo da PHE em uso, take 1",
+   "done": false
+  },
+  {
+   "id": "c11-13-1",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Logo da PHE em uso, take 2",
+   "done": false
+  },
+  {
+   "id": "c11-14-0",
+   "group": "PHE institucional (Campeche e Baile)",
+   "text": "Pista esvaziando ao fim da noite, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-0-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bares e lounge Jim Beam, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-0-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bares e lounge Jim Beam, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-1-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Close do rótulo na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-1-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Close do rótulo na mão, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-2-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no gelo ou balde, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-3-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Abrindo a lata ou garrafa, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-4-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-4-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-4-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo no copo oficial do evento, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-5-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no bar com cenografia, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-5-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto no bar com cenografia, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-6-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Copo da marca em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-7-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Letreiro ou stand da marca, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-7-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Letreiro ou stand da marca, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-8-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Inflável ou peça gigante do produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-9-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto na lente tubo, efeito vórtice, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-10-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Linha de produtos alinhada na bancada, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-10-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Linha de produtos alinhada na bancada, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-11-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Copo cheio ou respingando, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-12-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bartender preparando o drink, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-13-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-13-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-13-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo com o produto colado, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-14-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dupla ou casal com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-14-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dupla ou casal com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-15-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Brinde com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-15-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Brinde com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-16-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo o produto pra alguém, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-16-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Servindo o produto pra alguém, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-17-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto em primeiro plano, amigos ao fundo, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-17-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto em primeiro plano, amigos ao fundo, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-18-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Produto erguido no meio da galera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-19-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Bebendo direto do produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-20-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Dançando com o produto na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-21-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Staff da marca mostrando o produto pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-22-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-22-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-22-2",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 3",
+   "done": false
+  },
+  {
+   "id": "c12-22-3",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 4",
+   "done": false
+  },
+  {
+   "id": "c12-23-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Casal se beijando ou dançando junto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-24-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Câmera de cima ou de baixo na galera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-25-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Pista cheia em movimento, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-26-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "DJ no palco, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-27-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Detalhes: pulseira, copo, body paint, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-27-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Detalhes: pulseira, copo, body paint, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-28-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Passada rápida em pessoas, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-29-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Amigos olhando pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-30-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Fogos no céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-31-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Mulher jogando o cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-31-1",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Mulher jogando o cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c12-32-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Cabelo em movimento na dança, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-33-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Língua pra fora ou careta, grande angular, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-34-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Apontando ou mandando beijo pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-35-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Pés e pernas dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-36-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Galera na grade, mãos pro alto, take 1",
+   "done": false
+  },
+  {
+   "id": "c12-37-0",
+   "group": "Pílula Jim Beam (40 s)",
+   "text": "Homem mexendo no cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-0-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto de frente, logo visível, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-0-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto de frente, logo visível, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-1-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Linha de produtos alinhada, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-2-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Embalagem em close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-2-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Embalagem em close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-3-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto na mão, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-3-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto na mão, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-4-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto no ambiente do banheiro, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-4-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Produto no ambiente do banheiro, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-5-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Promotora entregando o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-5-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Promotora entregando o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-6-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-6-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-6-2",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher recebendo ou experimentando, take 3",
+   "done": false
+  },
+  {
+   "id": "c13-7-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher mostrando o produto pra câmera, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-7-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher mostrando o produto pra câmera, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-8-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas juntas com o produto, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-8-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas juntas com o produto, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-9-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Brinde ou leque CB Skin na mão, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-10-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas se arrumando no espelho, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-10-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Amigas se arrumando no espelho, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-11-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Movimento e fila do banheiro, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-12-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-12-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-12-2",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Rosto sorrindo ou gargalhando, close, take 3",
+   "done": false
+  },
+  {
+   "id": "c13-13-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher jogando o cabelo, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-13-1",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Mulher jogando o cabelo, take 2",
+   "done": false
+  },
+  {
+   "id": "c13-14-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Pista com mulheres dançando, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-15-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Detalhes: pulseira, copo, brilho, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-16-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Passada rápida em rostos, take 1",
+   "done": false
+  },
+  {
+   "id": "c13-17-0",
+   "group": "Pílula CB Skin (40 s)",
+   "text": "Fogos no céu, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-0-0",
+   "group": "Planos para a edição",
+   "text": "Letreiro e logo do evento, limpos, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-0-1",
+   "group": "Planos para a edição",
+   "text": "Letreiro e logo do evento, limpos, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-1-0",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-1-1",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-1-2",
+   "group": "Planos para a edição",
+   "text": "Placas e painéis dos patrocinadores, de frente, take 3",
+   "done": false
+  },
+  {
+   "id": "c14-2-0",
+   "group": "Planos para a edição",
+   "text": "Câmera atravessando o letreiro, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-3-0",
+   "group": "Planos para a edição",
+   "text": "Pessoa sozinha em plano fixo, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-3-1",
+   "group": "Planos para a edição",
+   "text": "Pessoa sozinha em plano fixo, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-4-0",
+   "group": "Planos para a edição",
+   "text": "Produto sozinho girando, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-4-1",
+   "group": "Planos para a edição",
+   "text": "Produto sozinho girando, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-5-0",
+   "group": "Planos para a edição",
+   "text": "Pista em plano fixo e longo, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-5-1",
+   "group": "Planos para a edição",
+   "text": "Pista em plano fixo e longo, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-6-0",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-6-1",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-6-2",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 3",
+   "done": false
+  },
+  {
+   "id": "c14-6-3",
+   "group": "Planos para a edição",
+   "text": "Gesto cobrindo a lente, take 4",
+   "done": false
+  },
+  {
+   "id": "c14-7-0",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-7-1",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-7-2",
+   "group": "Planos para a edição",
+   "text": "Chicote entre retratos, take 3",
+   "done": false
+  },
+  {
+   "id": "c14-8-0",
+   "group": "Planos para a edição",
+   "text": "Voo ou travelling pela pista, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-9-0",
+   "group": "Planos para a edição",
+   "text": "Foco que chega, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-9-1",
+   "group": "Planos para a edição",
+   "text": "Foco que chega, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-10-0",
+   "group": "Planos para a edição",
+   "text": "Câmera deslizando com primeiro plano, take 1",
+   "done": false
+  },
+  {
+   "id": "c14-10-1",
+   "group": "Planos para a edição",
+   "text": "Câmera deslizando com primeiro plano, take 2",
+   "done": false
+  },
+  {
+   "id": "c14-11-0",
+   "group": "Planos para a edição",
+   "text": "Do dia para a noite, enquadramento fixo, take 1",
+   "done": false
+  },
+  {
+   "id": "na:c1-0-0",
+   "group": "Não feito",
+   "text": "Praia do Campeche vista de cima, de dia",
+   "done": false,
+   "boxes": [
+    "c1-0-0",
+    "c1-0-1"
+   ]
+  },
+  {
+   "id": "na:c1-1-0",
+   "group": "Não feito",
+   "text": "Festa à noite vista do drone",
+   "done": false,
+   "boxes": [
+    "c1-1-0",
+    "c1-1-1"
+   ]
+  },
+  {
+   "id": "na:c1-2-0",
+   "group": "Não feito",
+   "text": "Multidão vista de cima",
+   "done": false,
+   "boxes": [
+    "c1-2-0"
+   ]
+  },
+  {
+   "id": "na:c1-3-0",
+   "group": "Não feito",
+   "text": "Fachada e entrada do Casa di Praia",
+   "done": false,
+   "boxes": [
+    "c1-3-0",
+    "c1-3-1"
+   ]
+  },
+  {
+   "id": "na:c1-4-0",
+   "group": "Não feito",
+   "text": "Pés na areia e mar",
+   "done": false,
+   "boxes": [
+    "c1-4-0",
+    "c1-4-1"
+   ]
+  },
+  {
+   "id": "na:c1-5-0",
+   "group": "Não feito",
+   "text": "Pista de bike e terreno ao lado",
+   "done": false,
+   "boxes": [
+    "c1-5-0"
+   ]
+  },
+  {
+   "id": "na:c2-0-0",
+   "group": "Não feito",
+   "text": "Portal de entrada, plano aberto à noite",
+   "done": false,
+   "boxes": [
+    "c2-0-0",
+    "c2-0-1"
+   ]
+  },
+  {
+   "id": "na:c2-1-0",
+   "group": "Não feito",
+   "text": "Pulseiras penduradas e sendo colocadas",
+   "done": false,
+   "boxes": [
+    "c2-1-0",
+    "c2-1-1",
+    "c2-1-2"
+   ]
+  },
+  {
+   "id": "na:c2-2-0",
+   "group": "Não feito",
+   "text": "Pulseira em close nas mãos",
+   "done": false,
+   "boxes": [
+    "c2-2-0",
+    "c2-2-1"
+   ]
+  },
+  {
+   "id": "na:c2-3-0",
+   "group": "Não feito",
+   "text": "Wind banners GoGood",
+   "done": false,
+   "boxes": [
+    "c2-3-0",
+    "c2-3-1",
+    "c2-3-2"
+   ]
+  },
+  {
+   "id": "na:c2-4-0",
+   "group": "Não feito",
+   "text": "Backdrop da festa com gente posando",
+   "done": false,
+   "boxes": [
+    "c2-4-0",
+    "c2-4-1",
+    "c2-4-2"
+   ]
+  },
+  {
+   "id": "na:c2-5-0",
+   "group": "Não feito",
+   "text": "Copo do evento em close",
+   "done": false,
+   "boxes": [
+    "c2-5-0",
+    "c2-5-1"
+   ]
+  },
+  {
+   "id": "na:c3-0-0",
+   "group": "Não feito",
+   "text": "Jim Beam (destaque máximo): linha de garrafas alinhada",
+   "done": false,
+   "boxes": [
+    "c3-0-0",
+    "c3-0-1"
+   ]
+  },
+  {
+   "id": "na:c3-1-0",
+   "group": "Não feito",
+   "text": "Jim Beam: copo do patrocinador em close",
+   "done": false,
+   "boxes": [
+    "c3-1-0",
+    "c3-1-1",
+    "c3-1-2"
+   ]
+  },
+  {
+   "id": "na:c3-2-0",
+   "group": "Não feito",
+   "text": "Jim Beam: bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "c3-2-0",
+    "c3-2-1",
+    "c3-2-2"
+   ]
+  },
+  {
+   "id": "na:c3-3-0",
+   "group": "Não feito",
+   "text": "Jim Beam: equipe mostrando a garrafa",
+   "done": false,
+   "boxes": [
+    "c3-3-0",
+    "c3-3-1"
+   ]
+  },
+  {
+   "id": "na:c3-4-0",
+   "group": "Não feito",
+   "text": "Jim Beam: pessoas brindando com o drink",
+   "done": false,
+   "boxes": [
+    "c3-4-0",
+    "c3-4-1",
+    "c3-4-2"
+   ]
+  },
+  {
+   "id": "na:c3-5-0",
+   "group": "Não feito",
+   "text": "Beefeater (destaque alto): taça vermelha em primeiro plano",
+   "done": false,
+   "boxes": [
+    "c3-5-0",
+    "c3-5-1",
+    "c3-5-2"
+   ]
+  },
+  {
+   "id": "na:c3-6-0",
+   "group": "Não feito",
+   "text": "Beefeater: garrafa e gin tônica pronto",
+   "done": false,
+   "boxes": [
+    "c3-6-0",
+    "c3-6-1",
+    "c3-6-2"
+   ]
+  },
+  {
+   "id": "na:c3-7-0",
+   "group": "Não feito",
+   "text": "Beefeater: pessoas com o drink",
+   "done": false,
+   "boxes": [
+    "c3-7-0",
+    "c3-7-1"
+   ]
+  },
+  {
+   "id": "na:c3-8-0",
+   "group": "Não feito",
+   "text": "Ramazzotti (médio): spritz em taça",
+   "done": false,
+   "boxes": [
+    "c3-8-0",
+    "c3-8-1",
+    "c3-8-2"
+   ]
+  },
+  {
+   "id": "na:c3-9-0",
+   "group": "Não feito",
+   "text": "Ramazzotti: garrafa de frente no bar",
+   "done": false,
+   "boxes": [
+    "c3-9-0",
+    "c3-9-1"
+   ]
+  },
+  {
+   "id": "na:c3-10-0",
+   "group": "Não feito",
+   "text": "Red Bull (médio): lata na mão",
+   "done": false,
+   "boxes": [
+    "c3-10-0",
+    "c3-10-1"
+   ]
+  },
+  {
+   "id": "na:c3-11-0",
+   "group": "Não feito",
+   "text": "Red Bull: lata gelada ou no drink",
+   "done": false,
+   "boxes": [
+    "c3-11-0",
+    "c3-11-1"
+   ]
+  },
+  {
+   "id": "na:c3-12-0",
+   "group": "Não feito",
+   "text": "Absolut (carrinho): garrafa e drink pronto",
+   "done": false,
+   "boxes": [
+    "c3-12-0",
+    "c3-12-1"
+   ]
+  },
+  {
+   "id": "na:c3-13-0",
+   "group": "Não feito",
+   "text": "Heineken (cerveja do open bar): garrafa ou copo",
+   "done": false,
+   "boxes": [
+    "c3-13-0",
+    "c3-13-1"
+   ]
+  },
+  {
+   "id": "na:c3-14-0",
+   "group": "Não feito",
+   "text": "Espumante Garibaldi: taça servida",
+   "done": false,
+   "boxes": [
+    "c3-14-0",
+    "c3-14-1"
+   ]
+  },
+  {
+   "id": "na:c3-15-0",
+   "group": "Não feito",
+   "text": "Coca-Cola e soft drinks",
+   "done": false,
+   "boxes": [
+    "c3-15-0"
+   ]
+  },
+  {
+   "id": "na:c4-0-0",
+   "group": "Não feito",
+   "text": "Foto ampla do espaço ambientado",
+   "done": false,
+   "boxes": [
+    "c4-0-0",
+    "c4-0-1",
+    "c4-0-2"
+   ]
+  },
+  {
+   "id": "na:c4-1-0",
+   "group": "Não feito",
+   "text": "Backdrop da marca",
+   "done": false,
+   "boxes": [
+    "c4-1-0",
+    "c4-1-1",
+    "c4-1-2"
+   ]
+  },
+  {
+   "id": "na:c4-2-0",
+   "group": "Não feito",
+   "text": "Bar com drinks",
+   "done": false,
+   "boxes": [
+    "c4-2-0",
+    "c4-2-1",
+    "c4-2-2"
+   ]
+  },
+  {
+   "id": "na:c4-3-0",
+   "group": "Não feito",
+   "text": "Copos de cada marca",
+   "done": false,
+   "boxes": [
+    "c4-3-0",
+    "c4-3-1",
+    "c4-3-2"
+   ]
+  },
+  {
+   "id": "na:c4-4-0",
+   "group": "Não feito",
+   "text": "Bar match, avental e bags",
+   "done": false,
+   "boxes": [
+    "c4-4-0",
+    "c4-4-1",
+    "c4-4-2"
+   ]
+  },
+  {
+   "id": "na:c5-0-0",
+   "group": "Não feito",
+   "text": "Apresentação das mesas de frios",
+   "done": false,
+   "boxes": [
+    "c5-0-0",
+    "c5-0-1",
+    "c5-0-2"
+   ]
+  },
+  {
+   "id": "na:c5-1-0",
+   "group": "Não feito",
+   "text": "Ilha de entradas, 21h à 1h",
+   "done": false,
+   "boxes": [
+    "c5-1-0",
+    "c5-1-1",
+    "c5-1-2"
+   ]
+  },
+  {
+   "id": "na:c5-2-0",
+   "group": "Não feito",
+   "text": "Frutas e queijos com mel direto do favo",
+   "done": false,
+   "boxes": [
+    "c5-2-0",
+    "c5-2-1"
+   ]
+  },
+  {
+   "id": "na:c5-3-0",
+   "group": "Não feito",
+   "text": "Live display de ostras e Oyster Man",
+   "done": false,
+   "boxes": [
+    "c5-3-0",
+    "c5-3-1",
+    "c5-3-2"
+   ]
+  },
+  {
+   "id": "na:c5-4-0",
+   "group": "Não feito",
+   "text": "Tábua de frutos do mar",
+   "done": false,
+   "boxes": [
+    "c5-4-0",
+    "c5-4-1"
+   ]
+  },
+  {
+   "id": "na:c5-5-0",
+   "group": "Não feito",
+   "text": "Ilha quente e volantes",
+   "done": false,
+   "boxes": [
+    "c5-5-0",
+    "c5-5-1",
+    "c5-5-2"
+   ]
+  },
+  {
+   "id": "na:c5-6-0",
+   "group": "Não feito",
+   "text": "Ilha da sorte (lentilhas), 22h às 2h",
+   "done": false,
+   "boxes": [
+    "c5-6-0",
+    "c5-6-1"
+   ]
+  },
+  {
+   "id": "na:c5-7-0",
+   "group": "Não feito",
+   "text": "Doces a partir das 23h30",
+   "done": false,
+   "boxes": [
+    "c5-7-0",
+    "c5-7-1"
+   ]
+  },
+  {
+   "id": "na:c5-8-0",
+   "group": "Não feito",
+   "text": "Ilha da energia, 2h às 3h",
+   "done": false,
+   "boxes": [
+    "c5-8-0",
+    "c5-8-1"
+   ]
+  },
+  {
+   "id": "na:c5-9-0",
+   "group": "Não feito",
+   "text": "Café da madrugada, 4h às 5h",
+   "done": false,
+   "boxes": [
+    "c5-9-0",
+    "c5-9-1"
+   ]
+  },
+  {
+   "id": "na:c5-10-0",
+   "group": "Não feito",
+   "text": "Garçom servindo e apresentando os pratos",
+   "done": false,
+   "boxes": [
+    "c5-10-0",
+    "c5-10-1",
+    "c5-10-2"
+   ]
+  },
+  {
+   "id": "na:c5-11-0",
+   "group": "Não feito",
+   "text": "Chef Narbal e equipe",
+   "done": false,
+   "boxes": [
+    "c5-11-0",
+    "c5-11-1"
+   ]
+  },
+  {
+   "id": "na:c6-0-0",
+   "group": "Não feito",
+   "text": "Fogos abrindo no céu",
+   "done": false,
+   "boxes": [
+    "c6-0-0",
+    "c6-0-1",
+    "c6-0-2"
+   ]
+  },
+  {
+   "id": "na:c6-1-0",
+   "group": "Não feito",
+   "text": "Fogos distantes e horizonte",
+   "done": false,
+   "boxes": [
+    "c6-1-0",
+    "c6-1-1"
+   ]
+  },
+  {
+   "id": "na:c6-2-0",
+   "group": "Não feito",
+   "text": "Casal se beijando com fogos atrás",
+   "done": false,
+   "boxes": [
+    "c6-2-0",
+    "c6-2-1",
+    "c6-2-2"
+   ]
+  },
+  {
+   "id": "na:c6-3-0",
+   "group": "Não feito",
+   "text": "Taças erguidas e fagulha",
+   "done": false,
+   "boxes": [
+    "c6-3-0",
+    "c6-3-1",
+    "c6-3-2"
+   ]
+  },
+  {
+   "id": "na:c6-4-0",
+   "group": "Não feito",
+   "text": "Família ou casal olhando o céu",
+   "done": false,
+   "boxes": [
+    "c6-4-0",
+    "c6-4-1",
+    "c6-4-2"
+   ]
+  },
+  {
+   "id": "na:c6-5-0",
+   "group": "Não feito",
+   "text": "Pessoas filmando os fogos com o celular",
+   "done": false,
+   "boxes": [
+    "c6-5-0",
+    "c6-5-1"
+   ]
+  },
+  {
+   "id": "na:c6-6-0",
+   "group": "Não feito",
+   "text": "Contagem regressiva e gritos",
+   "done": false,
+   "boxes": [
+    "c6-6-0",
+    "c6-6-1",
+    "c6-6-2"
+   ]
+  },
+  {
+   "id": "na:c6-7-0",
+   "group": "Não feito",
+   "text": "Fim da queima: faíscas e fumaça",
+   "done": false,
+   "boxes": [
+    "c6-7-0"
+   ]
+  },
+  {
+   "id": "na:c7-0-0",
+   "group": "Não feito",
+   "text": "Barman fazendo o drink",
+   "done": false,
+   "boxes": [
+    "c7-0-0",
+    "c7-0-1",
+    "c7-0-2"
+   ]
+  },
+  {
+   "id": "na:c7-1-0",
+   "group": "Não feito",
+   "text": "Drinks em taças, barman de avental",
+   "done": false,
+   "boxes": [
+    "c7-1-0",
+    "c7-1-1"
+   ]
+  },
+  {
+   "id": "na:c7-2-0",
+   "group": "Não feito",
+   "text": "Carrinho em plano aberto",
+   "done": false,
+   "boxes": [
+    "c7-2-0"
+   ]
+  },
+  {
+   "id": "na:c7-3-0",
+   "group": "Não feito",
+   "text": "Pessoa recebendo e provando o drink",
+   "done": false,
+   "boxes": [
+    "c7-3-0",
+    "c7-3-1"
+   ]
+  },
+  {
+   "id": "na:c8-0-0",
+   "group": "Não feito",
+   "text": "Promotora distribuindo o lenço íntimo",
+   "done": false,
+   "boxes": [
+    "c8-0-0",
+    "c8-0-1"
+   ]
+  },
+  {
+   "id": "na:c8-1-0",
+   "group": "Não feito",
+   "text": "Display completo e organizado",
+   "done": false,
+   "boxes": [
+    "c8-1-0",
+    "c8-1-1"
+   ]
+  },
+  {
+   "id": "na:c8-2-0",
+   "group": "Não feito",
+   "text": "Sampling CB Skin",
+   "done": false,
+   "boxes": [
+    "c8-2-0",
+    "c8-2-1",
+    "c8-2-2"
+   ]
+  },
+  {
+   "id": "na:c8-3-0",
+   "group": "Não feito",
+   "text": "Brindes com a marca",
+   "done": false,
+   "boxes": [
+    "c8-3-0"
+   ]
+  },
+  {
+   "id": "na:c9-0-0",
+   "group": "Não feito",
+   "text": "Amigas rindo e abraçadas",
+   "done": false,
+   "boxes": [
+    "c9-0-0",
+    "c9-0-1",
+    "c9-0-2"
+   ]
+  },
+  {
+   "id": "na:c9-1-0",
+   "group": "Não feito",
+   "text": "Mulher sorrindo com o copo, perto da câmera",
+   "done": false,
+   "boxes": [
+    "c9-1-0",
+    "c9-1-1",
+    "c9-1-2"
+   ]
+  },
+  {
+   "id": "na:c9-2-0",
+   "group": "Não feito",
+   "text": "Braços pro alto e galera dançando",
+   "done": false,
+   "boxes": [
+    "c9-2-0",
+    "c9-2-1",
+    "c9-2-2"
+   ]
+  },
+  {
+   "id": "na:c9-3-0",
+   "group": "Não feito",
+   "text": "Mulher dançando, cabelo em movimento",
+   "done": false,
+   "boxes": [
+    "c9-3-0",
+    "c9-3-1",
+    "c9-3-2"
+   ]
+  },
+  {
+   "id": "na:c9-4-0",
+   "group": "Não feito",
+   "text": "Homem dançando ou mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "c9-4-0",
+    "c9-4-1"
+   ]
+  },
+  {
+   "id": "na:c9-5-0",
+   "group": "Não feito",
+   "text": "Casal abraçado ou dançando",
+   "done": false,
+   "boxes": [
+    "c9-5-0",
+    "c9-5-1",
+    "c9-5-2"
+   ]
+  },
+  {
+   "id": "na:c9-6-0",
+   "group": "Não feito",
+   "text": "Brinde de copos entre amigos",
+   "done": false,
+   "boxes": [
+    "c9-6-0",
+    "c9-6-1",
+    "c9-6-2"
+   ]
+  },
+  {
+   "id": "na:c9-7-0",
+   "group": "Não feito",
+   "text": "Mulher bebendo com canudo, olhando de lado",
+   "done": false,
+   "boxes": [
+    "c9-7-0",
+    "c9-7-1"
+   ]
+  },
+  {
+   "id": "na:c9-8-0",
+   "group": "Não feito",
+   "text": "Grupo de branco posando",
+   "done": false,
+   "boxes": [
+    "c9-8-0",
+    "c9-8-1"
+   ]
+  },
+  {
+   "id": "na:c9-9-0",
+   "group": "Não feito",
+   "text": "Amigas no mar com copos",
+   "done": false,
+   "boxes": [
+    "c9-9-0",
+    "c9-9-1"
+   ]
+  },
+  {
+   "id": "na:c9-10-0",
+   "group": "Não feito",
+   "text": "Pai ou mãe com criança no colo",
+   "done": false,
+   "boxes": [
+    "c9-10-0",
+    "c9-10-1"
+   ]
+  },
+  {
+   "id": "na:c9-11-0",
+   "group": "Não feito",
+   "text": "Crianças com os recreadores",
+   "done": false,
+   "boxes": [
+    "c9-11-0",
+    "c9-11-1",
+    "c9-11-2"
+   ]
+  },
+  {
+   "id": "na:c9-12-0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta",
+   "done": false,
+   "boxes": [
+    "c9-12-0"
+   ]
+  },
+  {
+   "id": "na:c10-0-0",
+   "group": "Não feito",
+   "text": "21h00 · Warm-up, DJ Guile",
+   "done": false,
+   "boxes": [
+    "c10-0-0",
+    "c10-0-1"
+   ]
+  },
+  {
+   "id": "na:c10-1-0",
+   "group": "Não feito",
+   "text": "22h às 23h15 · Tentação, samba",
+   "done": false,
+   "boxes": [
+    "c10-1-0",
+    "c10-1-1",
+    "c10-1-2"
+   ]
+  },
+  {
+   "id": "na:c10-2-0",
+   "group": "Não feito",
+   "text": "23h15 às 0h30 · DJ Guile, virada",
+   "done": false,
+   "boxes": [
+    "c10-2-0",
+    "c10-2-1",
+    "c10-2-2"
+   ]
+  },
+  {
+   "id": "na:c10-3-0",
+   "group": "Não feito",
+   "text": "0h30 às 1h45 · Tentação, pagode",
+   "done": false,
+   "boxes": [
+    "c10-3-0",
+    "c10-3-1",
+    "c10-3-2"
+   ]
+  },
+  {
+   "id": "na:c10-4-0",
+   "group": "Não feito",
+   "text": "1h45 às 3h · Sorriso Beats, open format",
+   "done": false,
+   "boxes": [
+    "c10-4-0",
+    "c10-4-1",
+    "c10-4-2"
+   ]
+  },
+  {
+   "id": "na:c10-5-0",
+   "group": "Não feito",
+   "text": "3h às 4h · DJ Tuca (Oculto), open format",
+   "done": false,
+   "boxes": [
+    "c10-5-0",
+    "c10-5-1"
+   ]
+  },
+  {
+   "id": "na:c10-6-0",
+   "group": "Não feito",
+   "text": "4h às 5h · Lange, eletrônico",
+   "done": false,
+   "boxes": [
+    "c10-6-0",
+    "c10-6-1"
+   ]
+  },
+  {
+   "id": "na:c10-7-0",
+   "group": "Não feito",
+   "text": "Pista cheia vista do fundo",
+   "done": false,
+   "boxes": [
+    "c10-7-0",
+    "c10-7-1"
+   ]
+  },
+  {
+   "id": "na:c11-0-0",
+   "group": "Não feito",
+   "text": "Aérea da estrutura de dia",
+   "done": false,
+   "boxes": [
+    "c11-0-0"
+   ]
+  },
+  {
+   "id": "na:c11-1-0",
+   "group": "Não feito",
+   "text": "Aérea da estrutura à noite",
+   "done": false,
+   "boxes": [
+    "c11-1-0"
+   ]
+  },
+  {
+   "id": "na:c11-2-0",
+   "group": "Não feito",
+   "text": "Multidão vista de cima",
+   "done": false,
+   "boxes": [
+    "c11-2-0",
+    "c11-2-1"
+   ]
+  },
+  {
+   "id": "na:c11-3-0",
+   "group": "Não feito",
+   "text": "Pista cheia em grande angular",
+   "done": false,
+   "boxes": [
+    "c11-3-0",
+    "c11-3-1"
+   ]
+  },
+  {
+   "id": "na:c11-4-0",
+   "group": "Não feito",
+   "text": "Palco com luz e público",
+   "done": false,
+   "boxes": [
+    "c11-4-0",
+    "c11-4-1"
+   ]
+  },
+  {
+   "id": "na:c11-5-0",
+   "group": "Não feito",
+   "text": "Montagem da estrutura",
+   "done": false,
+   "boxes": [
+    "c11-5-0",
+    "c11-5-1",
+    "c11-5-2"
+   ]
+  },
+  {
+   "id": "na:c11-6-0",
+   "group": "Não feito",
+   "text": "Equipe PHE e staff trabalhando",
+   "done": false,
+   "boxes": [
+    "c11-6-0",
+    "c11-6-1",
+    "c11-6-2"
+   ]
+  },
+  {
+   "id": "na:c11-7-0",
+   "group": "Não feito",
+   "text": "Fila e fluxo de gente na entrada",
+   "done": false,
+   "boxes": [
+    "c11-7-0",
+    "c11-7-1"
+   ]
+  },
+  {
+   "id": "na:c11-8-0",
+   "group": "Não feito",
+   "text": "Bares e cozinhas movimentados",
+   "done": false,
+   "boxes": [
+    "c11-8-0",
+    "c11-8-1"
+   ]
+  },
+  {
+   "id": "na:c11-9-0",
+   "group": "Não feito",
+   "text": "Estacionamento e chegada dos carros",
+   "done": false,
+   "boxes": [
+    "c11-9-0"
+   ]
+  },
+  {
+   "id": "na:c11-10-0",
+   "group": "Não feito",
+   "text": "Relógio ou telão da contagem regressiva",
+   "done": false,
+   "boxes": [
+    "c11-10-0"
+   ]
+  },
+  {
+   "id": "na:c11-11-0",
+   "group": "Não feito",
+   "text": "Fogos da virada em plano aberto",
+   "done": false,
+   "boxes": [
+    "c11-11-0",
+    "c11-11-1"
+   ]
+  },
+  {
+   "id": "na:c11-12-0",
+   "group": "Não feito",
+   "text": "Abraços e brindes na virada",
+   "done": false,
+   "boxes": [
+    "c11-12-0",
+    "c11-12-1"
+   ]
+  },
+  {
+   "id": "na:c11-13-0",
+   "group": "Não feito",
+   "text": "Logo da PHE em uso",
+   "done": false,
+   "boxes": [
+    "c11-13-0",
+    "c11-13-1"
+   ]
+  },
+  {
+   "id": "na:c11-14-0",
+   "group": "Não feito",
+   "text": "Pista esvaziando ao fim da noite",
+   "done": false,
+   "boxes": [
+    "c11-14-0"
+   ]
+  },
+  {
+   "id": "na:c12-0-0",
+   "group": "Não feito",
+   "text": "Bares e lounge Jim Beam",
+   "done": false,
+   "boxes": [
+    "c12-0-0",
+    "c12-0-1"
+   ]
+  },
+  {
+   "id": "na:c12-1-0",
+   "group": "Não feito",
+   "text": "Close do rótulo na mão",
+   "done": false,
+   "boxes": [
+    "c12-1-0",
+    "c12-1-1"
+   ]
+  },
+  {
+   "id": "na:c12-2-0",
+   "group": "Não feito",
+   "text": "Produto no gelo ou balde",
+   "done": false,
+   "boxes": [
+    "c12-2-0"
+   ]
+  },
+  {
+   "id": "na:c12-3-0",
+   "group": "Não feito",
+   "text": "Abrindo a lata ou garrafa",
+   "done": false,
+   "boxes": [
+    "c12-3-0"
+   ]
+  },
+  {
+   "id": "na:c12-4-0",
+   "group": "Não feito",
+   "text": "Servindo no copo oficial do evento",
+   "done": false,
+   "boxes": [
+    "c12-4-0",
+    "c12-4-1",
+    "c12-4-2"
+   ]
+  },
+  {
+   "id": "na:c12-5-0",
+   "group": "Não feito",
+   "text": "Produto no bar com cenografia",
+   "done": false,
+   "boxes": [
+    "c12-5-0",
+    "c12-5-1"
+   ]
+  },
+  {
+   "id": "na:c12-6-0",
+   "group": "Não feito",
+   "text": "Copo da marca em close",
+   "done": false,
+   "boxes": [
+    "c12-6-0"
+   ]
+  },
+  {
+   "id": "na:c12-7-0",
+   "group": "Não feito",
+   "text": "Letreiro ou stand da marca",
+   "done": false,
+   "boxes": [
+    "c12-7-0",
+    "c12-7-1"
+   ]
+  },
+  {
+   "id": "na:c12-8-0",
+   "group": "Não feito",
+   "text": "Inflável ou peça gigante do produto",
+   "done": false,
+   "boxes": [
+    "c12-8-0"
+   ]
+  },
+  {
+   "id": "na:c12-9-0",
+   "group": "Não feito",
+   "text": "Produto na lente tubo, efeito vórtice",
+   "done": false,
+   "boxes": [
+    "c12-9-0"
+   ]
+  },
+  {
+   "id": "na:c12-10-0",
+   "group": "Não feito",
+   "text": "Linha de produtos alinhada na bancada",
+   "done": false,
+   "boxes": [
+    "c12-10-0",
+    "c12-10-1"
+   ]
+  },
+  {
+   "id": "na:c12-11-0",
+   "group": "Não feito",
+   "text": "Copo cheio ou respingando",
+   "done": false,
+   "boxes": [
+    "c12-11-0"
+   ]
+  },
+  {
+   "id": "na:c12-12-0",
+   "group": "Não feito",
+   "text": "Bartender preparando o drink",
+   "done": false,
+   "boxes": [
+    "c12-12-0"
+   ]
+  },
+  {
+   "id": "na:c12-13-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo com o produto colado",
+   "done": false,
+   "boxes": [
+    "c12-13-0",
+    "c12-13-1",
+    "c12-13-2"
+   ]
+  },
+  {
+   "id": "na:c12-14-0",
+   "group": "Não feito",
+   "text": "Dupla ou casal com o produto",
+   "done": false,
+   "boxes": [
+    "c12-14-0",
+    "c12-14-1"
+   ]
+  },
+  {
+   "id": "na:c12-15-0",
+   "group": "Não feito",
+   "text": "Brinde com o produto",
+   "done": false,
+   "boxes": [
+    "c12-15-0",
+    "c12-15-1"
+   ]
+  },
+  {
+   "id": "na:c12-16-0",
+   "group": "Não feito",
+   "text": "Servindo o produto pra alguém",
+   "done": false,
+   "boxes": [
+    "c12-16-0",
+    "c12-16-1"
+   ]
+  },
+  {
+   "id": "na:c12-17-0",
+   "group": "Não feito",
+   "text": "Produto em primeiro plano, amigos ao fundo",
+   "done": false,
+   "boxes": [
+    "c12-17-0",
+    "c12-17-1"
+   ]
+  },
+  {
+   "id": "na:c12-18-0",
+   "group": "Não feito",
+   "text": "Produto erguido no meio da galera",
+   "done": false,
+   "boxes": [
+    "c12-18-0"
+   ]
+  },
+  {
+   "id": "na:c12-19-0",
+   "group": "Não feito",
+   "text": "Bebendo direto do produto",
+   "done": false,
+   "boxes": [
+    "c12-19-0"
+   ]
+  },
+  {
+   "id": "na:c12-20-0",
+   "group": "Não feito",
+   "text": "Dançando com o produto na mão",
+   "done": false,
+   "boxes": [
+    "c12-20-0"
+   ]
+  },
+  {
+   "id": "na:c12-21-0",
+   "group": "Não feito",
+   "text": "Staff da marca mostrando o produto pra câmera",
+   "done": false,
+   "boxes": [
+    "c12-21-0"
+   ]
+  },
+  {
+   "id": "na:c12-22-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo ou gargalhando, close",
+   "done": false,
+   "boxes": [
+    "c12-22-0",
+    "c12-22-1",
+    "c12-22-2",
+    "c12-22-3"
+   ]
+  },
+  {
+   "id": "na:c12-23-0",
+   "group": "Não feito",
+   "text": "Casal se beijando ou dançando junto",
+   "done": false,
+   "boxes": [
+    "c12-23-0"
+   ]
+  },
+  {
+   "id": "na:c12-24-0",
+   "group": "Não feito",
+   "text": "Câmera de cima ou de baixo na galera",
+   "done": false,
+   "boxes": [
+    "c12-24-0"
+   ]
+  },
+  {
+   "id": "na:c12-25-0",
+   "group": "Não feito",
+   "text": "Pista cheia em movimento",
+   "done": false,
+   "boxes": [
+    "c12-25-0"
+   ]
+  },
+  {
+   "id": "na:c12-26-0",
+   "group": "Não feito",
+   "text": "DJ no palco",
+   "done": false,
+   "boxes": [
+    "c12-26-0"
+   ]
+  },
+  {
+   "id": "na:c12-27-0",
+   "group": "Não feito",
+   "text": "Detalhes: pulseira, copo, body paint",
+   "done": false,
+   "boxes": [
+    "c12-27-0",
+    "c12-27-1"
+   ]
+  },
+  {
+   "id": "na:c12-28-0",
+   "group": "Não feito",
+   "text": "Passada rápida em pessoas",
+   "done": false,
+   "boxes": [
+    "c12-28-0"
+   ]
+  },
+  {
+   "id": "na:c12-29-0",
+   "group": "Não feito",
+   "text": "Amigos olhando pra câmera",
+   "done": false,
+   "boxes": [
+    "c12-29-0"
+   ]
+  },
+  {
+   "id": "na:c12-30-0",
+   "group": "Não feito",
+   "text": "Fogos no céu",
+   "done": false,
+   "boxes": [
+    "c12-30-0"
+   ]
+  },
+  {
+   "id": "na:c12-31-0",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo",
+   "done": false,
+   "boxes": [
+    "c12-31-0",
+    "c12-31-1"
+   ]
+  },
+  {
+   "id": "na:c12-32-0",
+   "group": "Não feito",
+   "text": "Cabelo em movimento na dança, close",
+   "done": false,
+   "boxes": [
+    "c12-32-0"
+   ]
+  },
+  {
+   "id": "na:c12-33-0",
+   "group": "Não feito",
+   "text": "Língua pra fora ou careta, grande angular",
+   "done": false,
+   "boxes": [
+    "c12-33-0"
+   ]
+  },
+  {
+   "id": "na:c12-34-0",
+   "group": "Não feito",
+   "text": "Apontando ou mandando beijo pra câmera",
+   "done": false,
+   "boxes": [
+    "c12-34-0"
+   ]
+  },
+  {
+   "id": "na:c12-35-0",
+   "group": "Não feito",
+   "text": "Pés e pernas dançando",
+   "done": false,
+   "boxes": [
+    "c12-35-0"
+   ]
+  },
+  {
+   "id": "na:c12-36-0",
+   "group": "Não feito",
+   "text": "Galera na grade, mãos pro alto",
+   "done": false,
+   "boxes": [
+    "c12-36-0"
+   ]
+  },
+  {
+   "id": "na:c12-37-0",
+   "group": "Não feito",
+   "text": "Homem mexendo no cabelo",
+   "done": false,
+   "boxes": [
+    "c12-37-0"
+   ]
+  },
+  {
+   "id": "na:c13-0-0",
+   "group": "Não feito",
+   "text": "Produto de frente, logo visível",
+   "done": false,
+   "boxes": [
+    "c13-0-0",
+    "c13-0-1"
+   ]
+  },
+  {
+   "id": "na:c13-1-0",
+   "group": "Não feito",
+   "text": "Linha de produtos alinhada",
+   "done": false,
+   "boxes": [
+    "c13-1-0"
+   ]
+  },
+  {
+   "id": "na:c13-2-0",
+   "group": "Não feito",
+   "text": "Embalagem em close",
+   "done": false,
+   "boxes": [
+    "c13-2-0",
+    "c13-2-1"
+   ]
+  },
+  {
+   "id": "na:c13-3-0",
+   "group": "Não feito",
+   "text": "Produto na mão, close",
+   "done": false,
+   "boxes": [
+    "c13-3-0",
+    "c13-3-1"
+   ]
+  },
+  {
+   "id": "na:c13-4-0",
+   "group": "Não feito",
+   "text": "Produto no ambiente do banheiro",
+   "done": false,
+   "boxes": [
+    "c13-4-0",
+    "c13-4-1"
+   ]
+  },
+  {
+   "id": "na:c13-5-0",
+   "group": "Não feito",
+   "text": "Promotora entregando o produto",
+   "done": false,
+   "boxes": [
+    "c13-5-0",
+    "c13-5-1"
+   ]
+  },
+  {
+   "id": "na:c13-6-0",
+   "group": "Não feito",
+   "text": "Mulher recebendo ou experimentando",
+   "done": false,
+   "boxes": [
+    "c13-6-0",
+    "c13-6-1",
+    "c13-6-2"
+   ]
+  },
+  {
+   "id": "na:c13-7-0",
+   "group": "Não feito",
+   "text": "Mulher mostrando o produto pra câmera",
+   "done": false,
+   "boxes": [
+    "c13-7-0",
+    "c13-7-1"
+   ]
+  },
+  {
+   "id": "na:c13-8-0",
+   "group": "Não feito",
+   "text": "Amigas juntas com o produto",
+   "done": false,
+   "boxes": [
+    "c13-8-0",
+    "c13-8-1"
+   ]
+  },
+  {
+   "id": "na:c13-9-0",
+   "group": "Não feito",
+   "text": "Brinde ou leque CB Skin na mão",
+   "done": false,
+   "boxes": [
+    "c13-9-0"
+   ]
+  },
+  {
+   "id": "na:c13-10-0",
+   "group": "Não feito",
+   "text": "Amigas se arrumando no espelho",
+   "done": false,
+   "boxes": [
+    "c13-10-0",
+    "c13-10-1"
+   ]
+  },
+  {
+   "id": "na:c13-11-0",
+   "group": "Não feito",
+   "text": "Movimento e fila do banheiro",
+   "done": false,
+   "boxes": [
+    "c13-11-0"
+   ]
+  },
+  {
+   "id": "na:c13-12-0",
+   "group": "Não feito",
+   "text": "Rosto sorrindo ou gargalhando, close",
+   "done": false,
+   "boxes": [
+    "c13-12-0",
+    "c13-12-1",
+    "c13-12-2"
+   ]
+  },
+  {
+   "id": "na:c13-13-0",
+   "group": "Não feito",
+   "text": "Mulher jogando o cabelo",
+   "done": false,
+   "boxes": [
+    "c13-13-0",
+    "c13-13-1"
+   ]
+  },
+  {
+   "id": "na:c13-14-0",
+   "group": "Não feito",
+   "text": "Pista com mulheres dançando",
+   "done": false,
+   "boxes": [
+    "c13-14-0"
+   ]
+  },
+  {
+   "id": "na:c13-15-0",
+   "group": "Não feito",
+   "text": "Detalhes: pulseira, copo, brilho",
+   "done": false,
+   "boxes": [
+    "c13-15-0"
+   ]
+  },
+  {
+   "id": "na:c13-16-0",
+   "group": "Não feito",
+   "text": "Passada rápida em rostos",
+   "done": false,
+   "boxes": [
+    "c13-16-0"
+   ]
+  },
+  {
+   "id": "na:c13-17-0",
+   "group": "Não feito",
+   "text": "Fogos no céu",
+   "done": false,
+   "boxes": [
+    "c13-17-0"
+   ]
+  },
+  {
+   "id": "na:c14-0-0",
+   "group": "Não feito",
+   "text": "Letreiro e logo do evento, limpos",
+   "done": false,
+   "boxes": [
+    "c14-0-0",
+    "c14-0-1"
+   ]
+  },
+  {
+   "id": "na:c14-1-0",
+   "group": "Não feito",
+   "text": "Placas e painéis dos patrocinadores, de frente",
+   "done": false,
+   "boxes": [
+    "c14-1-0",
+    "c14-1-1",
+    "c14-1-2"
+   ]
+  },
+  {
+   "id": "na:c14-2-0",
+   "group": "Não feito",
+   "text": "Câmera atravessando o letreiro",
+   "done": false,
+   "boxes": [
+    "c14-2-0"
+   ]
+  },
+  {
+   "id": "na:c14-3-0",
+   "group": "Não feito",
+   "text": "Pessoa sozinha em plano fixo",
+   "done": false,
+   "boxes": [
+    "c14-3-0",
+    "c14-3-1"
+   ]
+  },
+  {
+   "id": "na:c14-4-0",
+   "group": "Não feito",
+   "text": "Produto sozinho girando",
+   "done": false,
+   "boxes": [
+    "c14-4-0",
+    "c14-4-1"
+   ]
+  },
+  {
+   "id": "na:c14-5-0",
+   "group": "Não feito",
+   "text": "Pista em plano fixo e longo",
+   "done": false,
+   "boxes": [
+    "c14-5-0",
+    "c14-5-1"
+   ]
+  },
+  {
+   "id": "na:c14-6-0",
+   "group": "Não feito",
+   "text": "Gesto cobrindo a lente",
+   "done": false,
+   "boxes": [
+    "c14-6-0",
+    "c14-6-1",
+    "c14-6-2",
+    "c14-6-3"
+   ]
+  },
+  {
+   "id": "na:c14-7-0",
+   "group": "Não feito",
+   "text": "Chicote entre retratos",
+   "done": false,
+   "boxes": [
+    "c14-7-0",
+    "c14-7-1",
+    "c14-7-2"
+   ]
+  },
+  {
+   "id": "na:c14-8-0",
+   "group": "Não feito",
+   "text": "Voo ou travelling pela pista",
+   "done": false,
+   "boxes": [
+    "c14-8-0"
+   ]
+  },
+  {
+   "id": "na:c14-9-0",
+   "group": "Não feito",
+   "text": "Foco que chega",
+   "done": false,
+   "boxes": [
+    "c14-9-0",
+    "c14-9-1"
+   ]
+  },
+  {
+   "id": "na:c14-10-0",
+   "group": "Não feito",
+   "text": "Câmera deslizando com primeiro plano",
+   "done": false,
+   "boxes": [
+    "c14-10-0",
+    "c14-10-1"
+   ]
+  },
+  {
+   "id": "na:c14-11-0",
+   "group": "Não feito",
+   "text": "Do dia para a noite, enquadramento fixo",
+   "done": false,
+   "boxes": [
+    "c14-11-0"
+   ]
+  }
+ ],
+ "syncItems": true
+}
