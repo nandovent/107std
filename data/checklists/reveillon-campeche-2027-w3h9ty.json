@@ -3670,7 +3670,5 @@
   }
  ],
  "syncItems": true,
- "notes": {
-  "na:teste-api": "teste"
- }
+ "notes": {}
 }
