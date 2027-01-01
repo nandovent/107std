@@ -2464,7 +2464,7 @@
    "id": "na:c5-10-0",
    "group": "Não feito",
    "text": "Garçom servindo e apresentando os pratos",
-   "done": false,
+   "done": true,
    "boxes": [
     "c5-10-0",
     "c5-10-1",
