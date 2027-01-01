@@ -2441,7 +2441,7 @@
    "id": "na:ms1_0",
    "group": "Não feito",
    "text": "Público saindo para a praia",
-   "done": false,
+   "done": true,
    "boxes": [
     "ms1_0",
     "ms1_1"
