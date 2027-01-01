@@ -2549,7 +2549,7 @@
    "id": "na:c6-6-0",
    "group": "Não feito",
    "text": "Contagem regressiva e gritos",
-   "done": false,
+   "done": true,
    "boxes": [
     "c6-6-0",
     "c6-6-1",
