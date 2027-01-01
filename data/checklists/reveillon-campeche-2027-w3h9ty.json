@@ -2276,7 +2276,7 @@
    "id": "na:c3-13-0",
    "group": "Não feito",
    "text": "Heineken (cerveja do open bar): garrafa ou copo",
-   "done": false,
+   "done": true,
    "boxes": [
     "c3-13-0",
     "c3-13-1"
