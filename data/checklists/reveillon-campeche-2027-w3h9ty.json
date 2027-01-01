@@ -2266,7 +2266,7 @@
    "id": "na:c3-12-0",
    "group": "Não feito",
    "text": "Absolut (carrinho): garrafa e drink pronto",
-   "done": false,
+   "done": true,
    "boxes": [
     "c3-12-0",
     "c3-12-1"
