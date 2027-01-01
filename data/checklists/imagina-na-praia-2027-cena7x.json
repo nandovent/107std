@@ -3589,7 +3589,7 @@
    "id": "na:mi1_0",
    "group": "Não feito",
    "text": "Bucket hat",
-   "done": false,
+   "done": true,
    "boxes": [
     "mi1_0",
     "mi1_1"
