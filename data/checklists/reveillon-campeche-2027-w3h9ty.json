@@ -2108,7 +2108,7 @@
    "id": "na:c2-3-0",
    "group": "Não feito",
    "text": "Wind banners GoGood",
-   "done": false,
+   "done": true,
    "boxes": [
     "c2-3-0",
     "c2-3-1",
