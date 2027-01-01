@@ -2774,7 +2774,7 @@
    "id": "na:a_24A12",
    "group": "Não feito",
    "text": "Festa à noite vista do drone",
-   "done": false,
+   "done": true,
    "boxes": [
     "a_24A12"
    ]
