@@ -2968,7 +2968,7 @@
    "id": "na:c11-10-0",
    "group": "Não feito",
    "text": "Relógio ou telão da contagem regressiva",
-   "done": false,
+   "done": true,
    "boxes": [
     "c11-10-0"
    ]
