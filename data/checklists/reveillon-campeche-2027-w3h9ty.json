@@ -2599,7 +2599,7 @@
    "id": "na:c7-3-0",
    "group": "Não feito",
    "text": "Pessoa recebendo e provando o drink",
-   "done": false,
+   "done": true,
    "boxes": [
     "c7-3-0",
     "c7-3-1"
