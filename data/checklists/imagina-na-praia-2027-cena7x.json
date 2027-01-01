@@ -2410,7 +2410,7 @@
    "id": "na:at2_0",
    "group": "Não feito",
    "text": "Ativação da Instax",
-   "done": false,
+   "done": true,
    "boxes": [
     "at2_0",
     "at2_1"
