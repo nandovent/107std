@@ -2959,7 +2959,7 @@
    "id": "na:c11-9-0",
    "group": "Não feito",
    "text": "Estacionamento e chegada dos carros",
-   "done": false,
+   "done": true,
    "boxes": [
     "c11-9-0"
    ]
