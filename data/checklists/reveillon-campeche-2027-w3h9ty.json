@@ -2755,7 +2755,7 @@
    "id": "na:c9-10-0",
    "group": "Não feito",
    "text": "Pai ou mãe com criança no colo",
-   "done": false,
+   "done": true,
    "boxes": [
     "c9-10-0",
     "c9-10-1"
