@@ -2256,7 +2256,7 @@
    "id": "na:c3-11-0",
    "group": "Não feito",
    "text": "Red Bull: lata gelada ou no drink",
-   "done": true,
+   "done": false,
    "boxes": [
     "c3-11-0",
     "c3-11-1"
