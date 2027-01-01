@@ -3686,7 +3686,7 @@
    "id": "na:pP5_0_0",
    "group": "Não feito",
    "text": "Copo da marca em close",
-   "done": false,
+   "done": true,
    "boxes": [
     "pP5_0_0",
     "pP5_1_0",
