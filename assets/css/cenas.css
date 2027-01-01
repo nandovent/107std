@@ -291,3 +291,14 @@ body.rel-open{overflow:hidden}
 .lc-m a,.lc-m button{flex:1 1 120px;text-align:center;padding:13px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--cream);font:800 11px/1 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .lc-m a:hover,.lc-m button:hover{border-color:var(--orange)}
 @media(max-width:420px){.lc-go{display:none}.local summary:after{content:"▾";color:var(--orange);font-size:16px}}
+.tk-note{display:block;width:100%;margin-top:10px}
+.dj>.tk-note{grid-column:1/-1;margin-top:0}
+.tk-note-l{display:block;font:800 9px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.has-note>.tk-note .tk-note-l,.has-note .tk-note .tk-note-l{color:var(--orange)}
+.tk-note textarea{display:block;width:100%;min-height:38px;box-sizing:border-box;resize:none;overflow:hidden;padding:9px 12px;border-radius:12px;border:1px solid var(--border);background:var(--black);color:var(--cream);font:500 13px/1.35 Montserrat,sans-serif}
+.tk-note textarea::placeholder{color:var(--gray);opacity:.8}
+.tk-note textarea:focus{outline:none;border-color:var(--orange)}
+.has-note .tk-note textarea{border-color:var(--orange)}
+.na .tk-note{opacity:1;filter:none}
+.rel-nota{display:block;margin-top:2px;font-size:12px;line-height:1.35;opacity:.8;font-style:italic}
+@media print{.tk-note textarea{border:0;background:none;color:#000}}

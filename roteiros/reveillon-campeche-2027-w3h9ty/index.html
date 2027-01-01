@@ -304,6 +304,17 @@ body.rel-open{overflow:hidden}
 .lc-m a,.lc-m button{flex:1 1 120px;text-align:center;padding:13px 14px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--cream);font:800 11px/1 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none}
 .lc-m a:hover,.lc-m button:hover{border-color:var(--orange)}
 @media(max-width:420px){.lc-go{display:none}.local summary:after{content:"▾";color:var(--orange);font-size:16px}}
+.tk-note{display:block;width:100%;margin-top:10px}
+.dj>.tk-note{grid-column:1/-1;margin-top:0}
+.tk-note-l{display:block;font:800 9px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:5px}
+.has-note>.tk-note .tk-note-l,.has-note .tk-note .tk-note-l{color:var(--orange)}
+.tk-note textarea{display:block;width:100%;min-height:38px;box-sizing:border-box;resize:none;overflow:hidden;padding:9px 12px;border-radius:12px;border:1px solid var(--border);background:var(--black);color:var(--cream);font:500 13px/1.35 Montserrat,sans-serif}
+.tk-note textarea::placeholder{color:var(--gray);opacity:.8}
+.tk-note textarea:focus{outline:none;border-color:var(--orange)}
+.has-note .tk-note textarea{border-color:var(--orange)}
+.na .tk-note{opacity:1;filter:none}
+.rel-nota{display:block;margin-top:2px;font-size:12px;line-height:1.35;opacity:.8;font-style:italic}
+@media print{.tk-note textarea{border:0;background:none;color:#000}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 <script src="/assets/js/site.js?v=21" defer></script>
@@ -384,14 +395,23 @@ const call=async b=>{const r=await fetch(URL_,{method:b?'POST':'GET',cache:'no-s
 units.forEach(u=>{const b=document.createElement('button');b.type='button';b.className='na-btn';b.textContent='Não feito';b.title='Esta cena não aconteceu no evento';b.setAttribute('aria-pressed','false');
   (u.el.querySelector('.tk-b,.tk-body,.row-t')||u.el).appendChild(b);u.btn=b;
   b.addEventListener('click',e=>{e.preventDefault();e.stopPropagation();const on=!u.el.classList.contains('na');send({op:'toggle',id:u.key,done:on});if(last){const i=last.items.find(x=>x.id===u.key);if(i){i.done=on;apply(last)}}})});
+const PH='Algo importante sobre esta cena',PHNA='Por que não foi feito?';
+units.forEach(u=>{const w=document.createElement('div');w.className='tk-note';const ta=document.createElement('textarea');ta.rows=1;ta.maxLength=600;ta.placeholder=PH;ta.setAttribute('aria-label','Descrição da cena: '+((u.el.querySelector('.tk-t,.row-n,.dj-n')||{}).textContent||'').trim());ta.dataset.dirty='0';
+  const lb=document.createElement('span');lb.className='tk-note-l';lb.textContent='Descrição';w.appendChild(lb);w.appendChild(ta);(u.el.querySelector('.tk-b,.tk-body,.row-t')||u.el).appendChild(w);u.ta=ta;
+  u.grow=()=>{if(ta.scrollHeight>0){ta.style.height='auto';ta.style.height=Math.min(ta.scrollHeight+2,180)+'px'}};
+  let t;const flush=()=>{clearTimeout(t);if(ta.dataset.dirty!=='1')return;const sent=ta.value;send({op:'note',id:u.key,text:sent},()=>{if(ta.value===sent)ta.dataset.dirty='0'})};
+  ta.addEventListener('input',()=>{ta.dataset.dirty='1';u.grow();clearTimeout(t);t=setTimeout(flush,800)});
+  ta.addEventListener('blur',flush);
+  ['click','keydown','keyup','pointerdown','touchstart'].forEach(ev=>ta.addEventListener(ev,e=>e.stopPropagation()))});
 function apply(d){
   last=d;const m=new Map(d.items.map(i=>[i.id,i]));applying=true;
   boxes.forEach(b=>{const i=m.get(b.id);if(i)b.checked=!!i.done});
   names.forEach(n=>{const i=m.get(n.id);if(i&&document.activeElement!==n&&n.value!==i.text){n.value=i.text;n.dispatchEvent(new Event('input',{bubbles:true}))}});
-  units.forEach(u=>{const on=!!(m.get(u.key)&&m.get(u.key).done);u.el.classList.toggle('na',on);u.bx.forEach(b=>{if(on)b.checked=true;b.disabled=on});u.btn.textContent=on?'Desfazer':'Não feito';u.btn.setAttribute('aria-pressed',on)});
+  units.forEach(u=>{const on=!!(m.get(u.key)&&m.get(u.key).done);u.el.classList.toggle('na',on);u.bx.forEach(b=>{if(on)b.checked=true;b.disabled=on});u.btn.textContent=on?'Desfazer':'Não feito';u.btn.setAttribute('aria-pressed',on);
+    if(u.ta){const n=(d.notes||{})[u.key]||'';u.ta.placeholder=on?PHNA:PH;u.el.classList.toggle('has-note',!!n);if(document.activeElement!==u.ta&&u.ta.dataset.dirty!=='1'&&u.ta.value!==n){u.ta.value=n;u.grow()}}});
   if(boxes[0])boxes[0].dispatchEvent(new Event('change',{bubbles:true}));applying=false;
 }
-function send(b){pending++;say('Salvando…');queue=queue.then(async()=>{try{const d=await call(b);pending--;if(!pending){apply(d);say('Salvo para toda a equipe')}}catch(e){pending--;say('Não salvou. Confira a internet.');try{apply(await call())}catch(_){}}})}
+function send(b,ok){pending++;say('Salvando…');queue=queue.then(async()=>{try{const d=await call(b);if(ok)ok();pending--;if(!pending){apply(d);say('Salvo para toda a equipe')}}catch(e){pending--;say('Não salvou. Confira a internet.');try{apply(await call())}catch(_){}}})}
 document.addEventListener('change',e=>{if(applying)return;const t=e.target;
   if(t.matches&&t.matches('input[type=checkbox][data-q]'))send({op:'toggle',id:t.id,done:t.checked});
   else if(t.matches&&t.matches('input[id^="sp"][type=text]'))send({op:'setText',id:t.id,text:t.value})});
@@ -403,19 +423,19 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 function rows(){return units.map(u=>{const na=u.el.classList.contains('na'),total=u.bx.length,done=na?0:u.bx.filter(b=>b.checked).length;
   const nome=((u.el.querySelector('.tk-t,.row-n,.dj-n')||{}).textContent||'(sem nome)').trim();
   const g=u.el.closest('.grp'),grupo=(((g&&g.querySelector('h3'))||(u.el.closest('section')||{querySelector:()=>null}).querySelector('h2')||{}).textContent||'').trim();
-  return{grupo,nome,total,done,s:na?'nao':done===total?'feita':done?'parcial':'pend'}})}
+  return{grupo,nome,total,done,nota:((u.ta&&u.ta.value)||((last&&last.notes)||{})[u.key]||'').trim(),s:na?'nao':done===total?'feita':done?'parcial':'pend'}})}
 function groupBy(a){const o=new Map();a.forEach(r=>{if(!o.has(r.grupo))o.set(r.grupo,[]);o.get(r.grupo).push(r)});return o}
 function summary(r){const c=k=>r.filter(x=>x.s===k).length,t=(k)=>r.filter(x=>x.s===k).reduce((a,x)=>a+x.done,0);
   return{feitas:c('feita'),nao:c('nao'),pend:r.filter(x=>x.s==='pend'||x.s==='parcial').length,total:r.length,takes:r.reduce((a,x)=>a+x.done,0),takesTotal:r.reduce((a,x)=>a+x.total,0)}}
 const title=()=>((document.querySelector('.page-head h1')||document.querySelector('h1')||{}).textContent||document.title).replace(/\s+/g,' ').trim();
 function html(){const r=rows(),s=summary(r);
   const sec=(t,k,cls)=>{const list=r.filter(x=>k.includes(x.s));let o=`<h3 class="${cls}">${t} <span>${list.length}</span></h3>`;if(!list.length)return o+'<p class="rel-vazio">Nenhuma.</p>';
-    groupBy(list).forEach((v,g)=>{o+=`<h4>${esc(g||'Geral')}</h4><ul>`+v.map(x=>`<li>${esc(x.nome)}${x.s==='parcial'?` <em>${x.done}/${x.total} takes</em>`:''}</li>`).join('')+'</ul>'});return o};
+    groupBy(list).forEach((v,g)=>{o+=`<h4>${esc(g||'Geral')}</h4><ul>`+v.map(x=>`<li>${esc(x.nome)}${x.s==='parcial'?` <em>${x.done}/${x.total} takes</em>`:''}${x.nota?`<small class="rel-nota">${x.s==='nao'?'Motivo':'Descrição'}: ${esc(x.nota)}</small>`:''}</li>`).join('')+'</ul>'});return o};
   return `<div class="rel-sum"><div><b>${s.feitas}</b><small>cenas feitas</small></div><div><b>${s.nao}</b><small>não feitas</small></div><div><b>${s.pend}</b><small>pendentes</small></div><div><b>${s.takes}/${s.takesTotal}</b><small>takes gravados</small></div></div>`+sec('Feitas',['feita'],'ok')+sec('Não feitas (marcadas, não aconteceram no evento)',['nao'],'no')+sec('Pendentes (sem marcação ou incompletas)',['pend','parcial'],'pe')}
 function text(){const r=rows(),s=summary(r);let o=`RELATÓRIO DE CENAS · ${title()}\nGerado em ${new Date().toLocaleString('pt-BR')}\n\nCenas feitas: ${s.feitas} · Não feitas: ${s.nao} · Pendentes: ${s.pend} · Takes gravados: ${s.takes}/${s.takesTotal}\n`;
-  [['FEITAS',['feita']],['NÃO FEITAS (não aconteceram no evento)',['nao']],['PENDENTES',['pend','parcial']]].forEach(([t,k])=>{const list=r.filter(x=>k.includes(x.s));o+=`\n${t} (${list.length})\n`;groupBy(list).forEach((v,g)=>{o+=`\n${g||'Geral'}\n`+v.map(x=>`- ${x.nome}${x.s==='parcial'?` (${x.done}/${x.total} takes)`:''}`).join('\n')+'\n'})});return o}
+  [['FEITAS',['feita']],['NÃO FEITAS (não aconteceram no evento)',['nao']],['PENDENTES',['pend','parcial']]].forEach(([t,k])=>{const list=r.filter(x=>k.includes(x.s));o+=`\n${t} (${list.length})\n`;groupBy(list).forEach((v,g)=>{o+=`\n${g||'Geral'}\n`+v.map(x=>`- ${x.nome}${x.s==='parcial'?` (${x.done}/${x.total} takes)`:''}${x.nota?`\n  ${x.s==='nao'?'Motivo':'Descrição'}: ${x.nota.replace(/\s*\n\s*/g,' ')}`:''}`).join('\n')+'\n'})});return o}
 function csv(){const q=v=>'"'+String(v).replace(/"/g,'""')+'"',lab={feita:'Feita',nao:'Não feita',parcial:'Pendente (incompleta)',pend:'Pendente'};
-  return '\ufeff'+['Bloco,Cena,Situação,Takes gravados,Takes previstos'].concat(rows().map(x=>[q(x.grupo),q(x.nome),q(lab[x.s]),x.done,x.total].join(','))).join('\r\n')}
+  return '\ufeff'+['Bloco,Cena,Situação,Takes gravados,Takes previstos,Descrição'].concat(rows().map(x=>[q(x.grupo),q(x.nome),q(lab[x.s]),x.done,x.total,q(x.nota)].join(','))).join('\r\n')}
 let ov;function open(){if(!ov){ov=document.createElement('div');ov.id='rel';ov.className='rel';ov.hidden=true;ov.innerHTML='<div class="rel-card" role="dialog" aria-modal="true" aria-label="Relatório de cenas"><div class="rel-h"><div><span class="eyebrow">Relatório</span><h2></h2><small class="rel-d"></small></div><div class="rel-a"><button type="button" class="btn" data-a="copy">Copiar texto</button><button type="button" class="btn ghost" data-a="csv">Baixar planilha</button><button type="button" class="btn ghost" data-a="print">Imprimir ou PDF</button><button type="button" class="btn ghost" data-a="x">Fechar</button></div></div><div class="rel-b"></div></div>';document.body.appendChild(ov);
   ov.addEventListener('click',e=>{const a=e.target.dataset&&e.target.dataset.a;if(e.target===ov||a==='x'){ov.hidden=true;document.body.classList.remove('rel-open')}
    else if(a==='copy'){const t=text();(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say('Relatório copiado'),()=>{const x=document.createElement('textarea');x.value=t;document.body.appendChild(x);x.select();document.execCommand('copy');x.remove();say('Relatório copiado')})}

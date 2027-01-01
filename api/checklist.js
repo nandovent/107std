@@ -95,6 +95,12 @@ function apply(state,body){
     const texts=(Array.isArray(body.texts)?body.texts:[]).map(t=>String(t||'').trim().slice(0,280)).filter(Boolean).slice(0,50);
     if(!texts.length||!state.groups.includes(body.group)||state.items.length+texts.length>300)return false;
     texts.forEach((text,n)=>state.items.push({id:`a${Date.now().toString(36)}${n}${Math.random().toString(36).slice(2,6)}`,group:body.group,text,done:false}));
+  }else if(body.op==='note'){
+    // descrição livre por cena (chave = id da cena). Fica em state.notes, separada das marcações.
+    const id=String(body.id||'');if(!/^[A-Za-z0-9_:.-]{1,100}$/.test(id))return false;
+    if(!state.notes||typeof state.notes!=='object')state.notes={};
+    const text=String(body.text||'').trim().slice(0,600);
+    if(text)state.notes[id]=text;else delete state.notes[id];
   }else return false;
   return true;
 }
