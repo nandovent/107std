@@ -2639,7 +2639,7 @@
    "id": "na:a_25A18",
    "group": "Não feito",
    "text": "Garrafa no balde de gelo",
-   "done": false,
+   "done": true,
    "boxes": [
     "a_25A18"
    ]
