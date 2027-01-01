@@ -3633,7 +3633,7 @@
    "id": "na:pP1_0_0",
    "group": "Não feito",
    "text": "Produto no gelo ou balde",
-   "done": false,
+   "done": true,
    "boxes": [
     "pP1_0_0",
     "pP1_1_0",
