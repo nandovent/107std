@@ -2512,7 +2512,7 @@
    "id": "na:ms8_0",
    "group": "Não feito",
    "text": "Paisagem da Barra da Lagoa",
-   "done": false,
+   "done": true,
    "boxes": [
     "ms8_0",
     "ms8_1"
