@@ -2612,7 +2612,7 @@
    "id": "na:a_25A12",
    "group": "Não feito",
    "text": "Celular mostrando a foto da ativação",
-   "done": true,
+   "done": false,
    "boxes": [
     "a_25A12"
    ]
