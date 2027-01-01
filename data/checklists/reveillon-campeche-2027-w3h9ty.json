@@ -2928,7 +2928,7 @@
    "id": "na:c11-6-0",
    "group": "Não feito",
    "text": "Equipe PHE e staff trabalhando",
-   "done": false,
+   "done": true,
    "boxes": [
     "c11-6-0",
     "c11-6-1",
