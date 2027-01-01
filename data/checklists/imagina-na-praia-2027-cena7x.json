@@ -3599,7 +3599,7 @@
    "id": "na:mi2_0",
    "group": "Não feito",
    "text": "Sacolinha",
-   "done": false,
+   "done": true,
    "boxes": [
     "mi2_0",
     "mi2_1"
