@@ -2305,7 +2305,7 @@
    "id": "na:c4-0-0",
    "group": "Não feito",
    "text": "Foto ampla do espaço ambientado",
-   "done": false,
+   "done": true,
    "boxes": [
     "c4-0-0",
     "c4-0-1",
