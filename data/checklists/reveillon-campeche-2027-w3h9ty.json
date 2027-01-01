@@ -2745,7 +2745,7 @@
    "id": "na:c9-9-0",
    "group": "Não feito",
    "text": "Amigas no mar com copos",
-   "done": false,
+   "done": true,
    "boxes": [
     "c9-9-0",
     "c9-9-1"
