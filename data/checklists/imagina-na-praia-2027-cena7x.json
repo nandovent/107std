@@ -3722,7 +3722,7 @@
    "id": "na:pP8_0_0",
    "group": "Não feito",
    "text": "Produto na lente tubo, efeito vórtice",
-   "done": false,
+   "done": true,
    "boxes": [
     "pP8_0_0",
     "pP8_1_0",
