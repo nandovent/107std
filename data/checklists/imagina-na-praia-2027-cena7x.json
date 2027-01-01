@@ -2603,7 +2603,7 @@
    "id": "na:a_25A11",
    "group": "Não feito",
    "text": "Impressora de foto instantânea",
-   "done": true,
+   "done": false,
    "boxes": [
     "a_25A11"
    ]
