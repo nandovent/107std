@@ -2939,7 +2939,7 @@
    "id": "na:c11-7-0",
    "group": "Não feito",
    "text": "Fila e fluxo de gente na entrada",
-   "done": false,
+   "done": true,
    "boxes": [
     "c11-7-0",
     "c11-7-1"
